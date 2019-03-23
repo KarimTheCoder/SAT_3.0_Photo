@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "462262579837",
+    "firebase_url": "https://sat-vocabulary-f54ae.firebaseio.com",
+    "project_id": "sat-vocabulary-f54ae",
+    "storage_bucket": "sat-vocabulary-f54ae.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:462262579837:android:ea94a72c89cf1e0d",
+        "android_client_info": {
+          "package_name": "com.fortitude.shamsulkarim.sat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "462262579837-qlifj2p42mci6ji7a6qqffijtfs1a13q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcOY-6uyYY6lQo60FysYTToSzphjuUB0w"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

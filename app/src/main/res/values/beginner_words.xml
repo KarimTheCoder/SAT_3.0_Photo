@@ -1,0 +1,1049 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="beginner_words">
+
+        <item> "Abjure"  </item>
+        <item> "Abrogate"  </item>
+        <item> "Adjudicate"  </item>
+        <item> "Afford"  </item>
+        <item> "Anachronism"  </item>
+        <item> "Anemic"  </item>
+        <item> "Antic"  </item>
+        <item> "Aplomb"  </item>
+        <item> "Apothegm"  </item>
+        <item> "Approbatory"  </item>
+        <item> "Appurtenant"  </item>
+        <item> "Arrogate"  </item>
+        <item> "Artifice"  </item>
+        <item> "Artlessness"  </item>
+        <item> "Asperity"  </item>
+        <item> "Assiduous"  </item>
+        <item> "Atavism"  </item>
+        <item> "Baleful"  </item>
+        <item> "Bastardize"  </item>
+        <item> "Bemoan"  </item>
+        <item> "Bowdlerize"  </item>
+        <item> "Bristle"  </item>
+        <item> "Broadside"  </item>
+        <item> "Bromide"  </item>
+        <item> "Brook"  </item>
+        <item> "Browbeat"  </item>
+        <item> "Callow"  </item>
+        <item> "Canard"  </item>
+        <item> "Cede"  </item>
+        <item> "Celerity"  </item>
+        <item> "Charlatan"  </item>
+        <item> "Chimera"  </item>
+        <item> "Complaisant"  </item>
+        <item> "Complicit"  </item>
+        <item> "Conflagration"  </item>
+        <item> "Conflate"  </item>
+        <item> "Cosseted"  </item>
+        <item> "Coterminous"  </item>
+        <item> "Crestfallen"  </item>
+        <item> "Crystallize"  </item>
+        <item> "Debonair"  </item>
+        <item> "Decry"  </item>
+        <item> "Deign"  </item>
+        <item> "Demonstrative"  </item>
+        <item> "Denouement"  </item>
+        <item> "Desiccated"  </item>
+        <item> "Desideratum"  </item>
+        <item> "Despot"  </item>
+        <item> "Despotic"  </item>
+        <item> "Discursive"  </item>
+        <item> "Disingenuous"  </item>
+        <item> "Dispensation"  </item>
+        <item> "Dissemble"  </item>
+        <item> "Dissipate"  </item>
+        <item> "Dissolution"  </item>
+        <item> "Doleful"  </item>
+        <item> "Dolorous"  </item>
+        <item> "Doughty"  </item>
+        <item> "Dovetail"  </item>
+        <item> "Duplicity"  </item>
+        <item> "Ebullient"  </item>
+        <item> "Effrontery"  </item>
+        <item> "Elegiac"  </item>
+        <item> "Embryonic"  </item>
+        <item> "Enamor"  </item>
+        <item> "Encumber"  </item>
+        <item> "Enjoin"  </item>
+        <item> "Enormity"  </item>
+        <item> "Enthrall"  </item>
+        <item> "Epigram"  </item>
+        <item> "Epiphany"  </item>
+        <item> "Eponym"  </item>
+        <item> "Equitable"  </item>
+        <item> "Ersatz"  </item>
+        <item> "Ethereal"  </item>
+        <item> "Evanescent"  </item>
+        <item> "Exemplar"  </item>
+        <item> "Exorbitant"  </item>
+        <item> "Extrapolate"  </item>
+        <item> "Fecund"  </item>
+        <item> "Firebrand"  </item>
+        <item> "Flippant"  </item>
+        <item> "Flummox"  </item>
+        <item> "Gaffe"  </item>
+        <item> "Graft"  </item>
+        <item> "Gumption"  </item>
+        <item> "Hagiographic"  </item>
+        <item> "Hail"  </item>
+        <item> "Hauteur"  </item>
+        <item> "Hoodwink"  </item>
+        <item> "Hubris"  </item>
+        <item> "Illustrious"  </item>
+        <item> "Immure"  </item>
+        <item> "Imperious"  </item>
+        <item> "Impervious"  </item>
+        <item> "Importune"  </item>
+        <item> "Impugn"  </item>
+        <item> "Inanity"  </item>
+        <item> "Inchoate"  </item>
+        <item> "Incontrovertible"  </item>
+        <item> "Ineffable"  </item>
+        <item> "Ineluctable"  </item>
+        <item> "Inequity"  </item>
+        <item> "Infelicitous"  </item>
+        <item> "Inimitable"  </item>
+        <item> "Insouciance"  </item>
+        <item> "Internecine"  </item>
+        <item> "Intimation"  </item>
+        <item> "Inure"  </item>
+        <item> "Inviolable"  </item>
+        <item> "Inviolate"  </item>
+        <item> "Irrefutable"  </item>
+        <item> "Lacerate"  </item>
+        <item> "Lachrymose"  </item>
+        <item> "Litany"  </item>
+        <item> "Loath"  </item>
+        <item> "Lugubrious"  </item>
+        <item> "Machinate"  </item>
+        <item> "Magisterial"  </item>
+        <item> "Malingerer"  </item>
+        <item> "Mendicant"  </item>
+        <item> "Meteoric"  </item>
+        <item> "Modicum"  </item>
+        <item> "Mordant"  </item>
+        <item> "Moribund"  </item>
+        <item> "Noisome"  </item>
+        <item> "Nonchalant"  </item>
+        <item> "Oblique"  </item>
+        <item> "Obstreperous"  </item>
+        <item> "Obtain"  </item>
+        <item> "Obtuse"  </item>
+        <item> "Officious"  </item>
+        <item> "Ossify"  </item>
+        <item> "Palatable"  </item>
+        <item> "Palaver"  </item>
+        <item> "Panegyric"  </item>
+        <item> "Patent"  </item>
+        <item> "Pecuniary"  </item>
+        <item> "Pellucid"  </item>
+        <item> "Percipient"  </item>
+        <item> "Philistine"  </item>
+        <item> "Phlegmatic"  </item>
+        <item> "Pith"  </item>
+        <item> "Plucky"  </item>
+
+    </string-array>
+
+    <string-array name="beginner_translation">
+
+        <item> "To give up a belief or an activity"  </item>
+        <item> "To end or cancel (something) in a formal and official way"  </item>
+        <item> "To make decision about who is right in a dispute"  </item>
+        <item> "To provide with an opportunity"  </item>
+        <item> "A person or a thing that seems to belong to the past and not to fit in the present"  </item>
+        <item> "Not strong, forceful, or impressive"  </item>
+        <item> "Very playful, funny, or silly"  </item>
+        <item> "Confidence and skill shown especially in a difficult situation"  </item>
+        <item> "A short, pithy instructive saying"  </item>
+        <item> "Expressing praise or approval"  </item>
+        <item> "Annexed or belonging to a more important property"  </item>
+        <item> "Take or claim (something) without justification"  </item>
+        <item> "Dishonest or insincere behavior or speech that is meant to deceive someone"  </item>
+        <item> "The quality of innocence"  </item>
+        <item> "Harshness of behavior or speech that expresses bitterness or anger"  </item>
+        <item> "Showing hard work and care that is brought about by attention to detail"  </item>
+        <item> "A reappearance of an earlier characteristic"  </item>
+        <item> "Threatening harm or evil"  </item>
+        <item> "An act that degrade or corrupts something"  </item>
+        <item> "To say that you are unhappy about (something)"  </item>
+        <item> "To change (a book, play, movie, etc.) by removing parts that could offend people"  </item>
+        <item> "React in an offended or angry manner"  </item>
+        <item> "A very strong and harsh spoken or written attack"  </item>
+        <item> "A statement that is intended to make people feel happier or calmer but that is not original or effective"  </item>
+        <item> "A body of running water smaller than a river"  </item>
+        <item> "To use threats or angry speech to make (someone) do or accept something"  </item>
+        <item> "Immature, lacking in life experience"  </item>
+        <item> "A belief or rumor that is not true"  </item>
+        <item> "To give control of (something) to another person, group, government, etc."  </item>
+        <item> "Speed, rapidity"  </item>
+        <item> "A person who falsely pretends to know or be something in order to deceive people"  </item>
+        <item> "A creation of a person’s mind; something that is not real"  </item>
+        <item> "Willing or eager to please other people"  </item>
+        <item> "Helping to commit a crime or do wrong in some way"  </item>
+        <item> "A large destructive fire"  </item>
+        <item> "Combine (two or more sets of information, texts, ideas, etc.) into one"  </item>
+        <item> "To give (someone) a lot of care and attention"  </item>
+        <item> "Having the same boundaries or extent in space, time, or meaning"  </item>
+        <item> "Sad and disappointed"  </item>
+        <item> "Cause to take on a definite and clear shape"  </item>
+        <item> "Dressing and acting in an appealing and sophisticated way"  </item>
+        <item> "To say publicly and forcefully that you regard (something) as bad, wrong, etc"  </item>
+        <item> "To do something that you think you should not have to do because you are too important"  </item>
+        <item> "Freely and openly showing emotion or feelings"  </item>
+        <item> "The final part of something (such as a book, a play, or a series of events)"  </item>
+        <item> "To dry up"  </item>
+        <item> "Something that is needed or wanted"  </item>
+        <item> "A ruler who has total power and who often uses that power in cruel and unfair ways"  </item>
+        <item> "Characteristic of an absolute ruler, typically in a cruel or oppressive way"  </item>
+        <item> "Talking or writing about many different things in a way that is not highly organized"  </item>
+        <item> "Giving the false appearance of being honest or sincere"  </item>
+        <item> "Permission to break a law or an official promise you have made"  </item>
+        <item> "To hide your true feelings, opinions, etc"  </item>
+        <item> "To use all or a lot of (something, such as money or time) in a foolish way"  </item>
+        <item> "The process of making something slowly end or disappear"  </item>
+        <item> "Very sad"  </item>
+        <item> "Feeling or expressing great sorrow or distress"  </item>
+        <item> "Brave, strong, and determined"  </item>
+        <item> "To fit together in a pleasing or satisfying way"  </item>
+        <item> "Dishonest behavior that is meant to trick someone"  </item>
+        <item> "Lively and enthusiastic"  </item>
+        <item> "A very confident attitude or way of behaving that is shocking or rude"  </item>
+        <item> "Expressing sorrow"  </item>
+        <item> "In an early stage of development"  </item>
+        <item> "To cause (someone) to be loved or admired"  </item>
+        <item> "To make (someone or something) hold or carry something heavy"  </item>
+        <item> "To direct or order (someone) to do something"  </item>
+        <item> "An act of extreme evilness"  </item>
+        <item> "To hold the attention of (someone) by being very exciting, interesting, or beautiful"  </item>
+        <item> "A short and clever poem or saying"  </item>
+        <item> "A moment in which you suddenly see or understand something in a new or very clear way"  </item>
+        <item> "A person after whom a discovery, invention, place, etc., is named or thought to be named."  </item>
+        <item> "Fair to all parties as dictated by reason and conscience"  </item>
+        <item> "Not real or genuine; phony"  </item>
+        <item> "Very delicate"  </item>
+        <item> "Lasting a very short time"  </item>
+        <item> "An admired person or thing that is considered an example that deserves to be copied"  </item>
+        <item> "Going far beyond what is fair, reasonable, or expected"  </item>
+        <item> "To form an opinion or to make an estimate about something from known facts"  </item>
+        <item> "Producing or able to produce many babies, young animals, or plants"  </item>
+        <item> "Someone who deliberately creates trouble"  </item>
+        <item> "Lacking proper respect or seriousness"  </item>
+        <item> "To confuse"  </item>
+        <item> "A mistake made in a social situation"  </item>
+        <item> "Corruption, usually through bribery"  </item>
+        <item> "Courage and confidence"  </item>
+        <item> "Excessively flattering toward someone's life or work"  </item>
+        <item> "Enthusiastically acclaim or celebrate something"  </item>
+        <item> "Overbearing pride evidenced by a superior manner toward inferiors"  </item>
+        <item> "To deceive or trick someone"  </item>
+        <item> "Exaggerated pride or self-confidence"  </item>
+        <item> "Admired and respected very much because a lot was achieved"  </item>
+        <item> "To enclose, usually in walls"  </item>
+        <item> "Having or showing arrogant superiority to and disdain of those one views as unworthy"  </item>
+        <item> "Not bothered or affected by something"  </item>
+        <item> "To ask (someone) for something or to do something in a repeated or annoying way"  </item>
+        <item> "To criticize (a person's character, intentions, etc.) by suggesting that someone is not honest and should not be trusted"  </item>
+        <item> "Very silly or stupid"  </item>
+        <item> "Not completely formed or developed yet"  </item>
+        <item> "Not able to be doubted or questioned"  </item>
+        <item> "Too great, powerful, beautiful, etc"  </item>
+        <item> "Not able to be avoided or changed"  </item>
+        <item> "Unfair treatment"  </item>
+        <item> "Inappropriate"  </item>
+        <item> "Impossible to copy or imitate"  </item>
+        <item> "A feeling of not worrying about anything"  </item>
+        <item> "(of conflict) within a group or organization"  </item>
+        <item> "An indication or hint"  </item>
+        <item> "To make accustomed to something unpleasant"  </item>
+        <item> "Never to be broken, infringed, or dishonored"  </item>
+        <item> "Not harmed or changed"  </item>
+        <item> "Impossible to deny or disprove"  </item>
+        <item> "To cut or tear deeply or roughly"  </item>
+        <item> "Showing sorrow"  </item>
+        <item> "A long list of complaints, problems, etc."  </item>
+        <item> "Not wanting or willing to do something"  </item>
+        <item> "Excessively mournful"  </item>
+        <item> "To plan or plot especially to do harm"  </item>
+        <item> "Having or showing great authority."  </item>
+        <item> "Someone avoid their duty by pretending to be sick or incapacitated"  </item>
+        <item> "A very poor person who lives by begging"  </item>
+        <item> "Very sudden or fast"  </item>
+        <item> "A small amount"  </item>
+        <item> "Expressing harsh criticism especially in a way that is funny"  </item>
+        <item> "No longer active or effective"  </item>
+        <item> "Very unpleasant or disgusting"  </item>
+        <item> "Relaxed and calm in a way that shows that you do not care or are not worried about anything"  </item>
+        <item> "Not direct"  </item>
+        <item> "Difficult to control and often noisy"  </item>
+        <item> "To gain or get something usually by effort"  </item>
+        <item> "Not able to think clearly or to understand what is obvious or simple"  </item>
+        <item> "Used to describe an annoying person who tries to tell other people what to do in a way that is not wanted or needed"  </item>
+        <item> "To become or to cause something to become hard like bone"  </item>
+        <item> "Pleasant or acceptable to someone"  </item>
+        <item> "Speak (about unimportant matters) rapidly and incessantly"  </item>
+        <item> "A formal expression of praise"  </item>
+        <item> "Glaringly obvious"  </item>
+        <item> "Relating to or involving money"  </item>
+        <item> "Transparently clear; easily understandable"  </item>
+        <item> "Having good insight or understanding; perceptive"  </item>
+        <item> "Smug and ignorant towards artistic and cultural values"  </item>
+        <item> "Showing little emotion"  </item>
+        <item> "The most essential part of something"  </item>
+        <item> "Having or showing a lot of courage or determination"  </item>
+
+    </string-array>
+
+    <string-array name="beginner_grammar">
+
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+
+    </string-array>
+
+    <string-array name="beginner_pronunciation">
+
+        <item> "Ab·jure"  </item>
+        <item> "ab·ro·gate"  </item>
+        <item> "Ad·ju·di·cate"  </item>
+        <item> "af·ford"  </item>
+        <item> "Anach·ro·nism"  </item>
+        <item> "Ane·mic"  </item>
+        <item> "An·tic"  </item>
+        <item> "Aplomb"  </item>
+        <item> "Ap·o·thegm"  </item>
+        <item> "Ap·pro·ba·tory"  </item>
+        <item> "Ap·pur·te·nant"  </item>
+        <item> "Ar·ro·gate"  </item>
+        <item> "Ar·ti·fice"  </item>
+        <item> "Art·less·ness"  </item>
+        <item> "As·per·i·ty"  </item>
+        <item> "As·sid·u·ous"  </item>
+        <item> "At·a·vism"  </item>
+        <item> "Bale·ful"  </item>
+        <item> "Bas·tard·iza·tion"  </item>
+        <item> "Be·moan"  </item>
+        <item> "Bowd·ler·ize"  </item>
+        <item> "Bris·tle"  </item>
+        <item> "Broad·side"  </item>
+        <item> "Bro·mide"  </item>
+        <item> "Brook"  </item>
+        <item> "Brow·beat"  </item>
+        <item> "Cal·low"  </item>
+        <item> "Ca·nard"  </item>
+        <item> "Cede"  </item>
+        <item> "Ce·ler·i·ty"  </item>
+        <item> "Char·la·tan"  </item>
+        <item> "Chi·me·ra"  </item>
+        <item> "Com·plai·sant"  </item>
+        <item> "Com·plic·it"  </item>
+        <item> "Con·fla·gra·tion"  </item>
+        <item> "Con·flate"  </item>
+        <item> "Cos·set·ed"  </item>
+        <item> "Co·ter·mi·nous"  </item>
+        <item> "Crest·fall·en"  </item>
+        <item> "Crys·tal·lize"  </item>
+        <item> "Deb·o·nair"  </item>
+        <item> "De·cry"  </item>
+        <item> "Deign"  </item>
+        <item> "Dem·on·strate"  </item>
+        <item> "De·mon·stra·tive"  </item>
+        <item> "Des·ic·cate"  </item>
+        <item> "De·sid·er·a·tum"  </item>
+        <item> "Des·pot"  </item>
+        <item> "Des·pot·ic"  </item>
+        <item> "Dis·cur·sive"  </item>
+        <item> "Dis·in·gen·u·ous"  </item>
+        <item> "Dis·pen·sa·tion"  </item>
+        <item> "Dis·sem·ble"  </item>
+        <item> "Dis·si·pate"  </item>
+        <item> "Dis·so·lu·tion"  </item>
+        <item> "Dole·ful"  </item>
+        <item> "Do·lor·ous"  </item>
+        <item> "Dough·ty"  </item>
+        <item> "Dove·tail"  </item>
+        <item> "Du·plic·i·ty"  </item>
+        <item> "Ebul·lient"  </item>
+        <item> "Ef·fron·tery"  </item>
+        <item> "Ele·gi·ac"  </item>
+        <item> "Em·bry·on·ic"  </item>
+        <item> "En·am·or"  </item>
+        <item> "En·cum·ber"  </item>
+        <item> "En·join"  </item>
+        <item> "Enor·mi·ty"  </item>
+        <item> "En·thrall"  </item>
+        <item> "Ep·i·gram"  </item>
+        <item> "Epiph·a·ny"  </item>
+        <item> "Ep·onym"  </item>
+        <item> "Eq·ui·ta·ble"  </item>
+        <item> "Er·satz"  </item>
+        <item> "Ethe·re·al"  </item>
+        <item> "Ev·a·nes·cent"  </item>
+        <item> "Ex·em·plar"  </item>
+        <item> "Ex·or·bi·tant"  </item>
+        <item> "Ex·trap·o·late"  </item>
+        <item> "Fe·cund"  </item>
+        <item> "Fire·brand"  </item>
+        <item> "Flip·pant"  </item>
+        <item> "Flum·mox"  </item>
+        <item> "Gaffe"  </item>
+        <item> "Graft"  </item>
+        <item> "Gump·tion"  </item>
+        <item> "Ha·gio·graph·ic"  </item>
+        <item> "Hail"  </item>
+        <item> "Hau·teur"  </item>
+        <item> "Hood·wink"  </item>
+        <item> "Hu·bris"  </item>
+        <item> "Il·lus·tri·ous"  </item>
+        <item> "Im·mure"  </item>
+        <item> "Im·pe·ri·ous"  </item>
+        <item> "Im·per·vi·ous"  </item>
+        <item> "Im·por·tune"  </item>
+        <item> "Im·pugn"  </item>
+        <item> "Inan·i·ty"  </item>
+        <item> "In·cho·ate"  </item>
+        <item> "In·con·tro·vert·ible "  </item>
+        <item> "In·ef·fa·ble"  </item>
+        <item> "In·eluc·ta·ble"  </item>
+        <item> "In·eq·ui·ty"  </item>
+        <item> "In·fe·lic·i·tous"  </item>
+        <item> "In·im·i·ta·ble"  </item>
+        <item> "In·sou·ci·ance"  </item>
+        <item> "In·ter·ne·cine"  </item>
+        <item> "In·ti·ma·tion"  </item>
+        <item> "In·ure"  </item>
+        <item> "In·vi·o·la·ble"  </item>
+        <item> "In·vi·o·late"  </item>
+        <item> "Ir·re·fut·able"  </item>
+        <item> "Lac·er·ate"  </item>
+        <item> "Lach·ry·mose"  </item>
+        <item> "Lit·a·ny"  </item>
+        <item> "Loath"  </item>
+        <item> "Lu·gu·bri·ous"  </item>
+        <item> "Mach·i·nate"  </item>
+        <item> "Mag·is·te·ri·al"  </item>
+        <item> "Ma·lin·ger"  </item>
+        <item> "Men·di·cant"  </item>
+        <item> "Me·te·or·ic"  </item>
+        <item> "Mo·di·cum"  </item>
+        <item> "Mor·dant"  </item>
+        <item> "Mor·i·bund"  </item>
+        <item> "Noi·some"  </item>
+        <item> "Non·cha·lant"  </item>
+        <item> "Oblique"  </item>
+        <item> "Ob·strep·er·ous"  </item>
+        <item> "Ob·tain"  </item>
+        <item> "Ob·tuse"  </item>
+        <item> "Of·fi·cious"  </item>
+        <item> "Os·si·fy"  </item>
+        <item> "Pal·at·able"  </item>
+        <item> "Pa·lav·er"  </item>
+        <item> "Pan·e·gy·ric"  </item>
+        <item> "Pat·ent"  </item>
+        <item> "Pe·cu·ni·ary"  </item>
+        <item> "Pel·lu·cid"  </item>
+        <item> "Per·cip·i·ent"  </item>
+        <item> "Phi·lis·tine"  </item>
+        <item> "Phleg·mat·ic"  </item>
+        <item> "Pith"  </item>
+        <item> "Plucky"  </item>
+
+    </string-array>
+
+    <string-array name="beginner_example1">
+
+        <item> "As part of my religious faith, I abjure meat and only eat vegetables and fruits."  </item>
+        <item> "While the United States abolished slavery back in 1865, some countries have yet to abrogate it."  </item>
+        <item> "Both parents are trying to adjudicate the disagreement between both sisters about who is the tallest."  </item>
+        <item> "The sun affords warmth to the earth."  </item>
+        <item> "Soon physical books will be completely replaced by e-books and will represent nothing more than an anachronism."  </item>
+        <item> "It was an anemic performance from a usually intelligent actor."  </item>
+        <item> "Because the antics of the political candidates are so disturbing I will not be voting for any of them."  </item>
+        <item> "Even though Jenny was nervous about dancing in her first recital, she executed her steps with aplomb and received a standing ovation from the audience."  </item>
+        <item> "Her mother endlessly repeated the apothegm “cleanliness is next to godliness”"  </item>
+        <item> "The accent is OK, but only lacked an approbatory certificate by nation till now."  </item>
+        <item> "A store selling tents, sleeping bags, and all manner of appurtenant equipment for a week of roughing it"  </item>
+        <item> "They've arrogated to themselves the power to change the rules arbitrarily."  </item>
+        <item> "The company’s artifice centers on lowering their prices to the point that no other company can compete."  </item>
+        <item> "She received many compliments on her artlessness."  </item>
+        <item> "Whenever the principal talks to me it is with an abrupt asperity that makes me wonder if she even likes children."  </item>
+        <item> "Because Jane took assiduous notes, she outperformed every student in the class. "  </item>
+        <item> "1. Atavism is a return to a previous way of doing, saying, or seeing things. It can be casual, like wearing retro clothing and listening to vinyl records, or committed, like living in a straw hut without electricity."  </item>
+        <item> "With a baleful stare, the gang member pointed his gun at the unarmed police officer. "  </item>
+        <item> "It's a shame to see how Hollywood has bastardized the novel."  </item>
+        <item> "Because Helen’s injury did not seem to be healing, she began to bemoan her treatment."  </item>
+        <item> "The writer has to bowdlerize his offensive article if he wants it published in the Christian magazine. "  </item>
+        <item> "Because my daughter is disabled, I tend to bristle when people make fun of individuals with disabilities."  </item>
+        <item> "The Prime Minister delivered a broadside at her critics."  </item>
+        <item> "A newspaper editorial offering the timeworn bromide that people should settle their differences peacefully"  </item>
+        <item> " Our guide said that the path we were walking on was a dried up brook which fills up with water in the winter months. "  </item>
+        <item> "The con man browbeat James into giving him the keys to the vault. "  </item>
+        <item> "When Sarah was a callow young girl, she believed she could get pregnant simply by kissing a boy."  </item>
+        <item> "To get back at her ex-boyfriend, Jane made up a canard about him selling drugs."  </item>
+        <item> "When Matt became terminally ill, he had no choice but to cede control of his company to his daughter."  </item>
+        <item> "Alex should never drink liquor because the alcohol moves through his body with a celerity that makes him act foolish in minutes."  </item>
+        <item> "Simply by wearing a pilot’s uniform, the charlatan convinced everyone that he had the right to be inside the cockpit"  </item>
+        <item> "Religious unity remained as much a chimera as ever."  </item>
+        <item> "Even though our maid was complaisant and willingly performed her duties, I knew she was unhappy with her job."  </item>
+        <item> "He was complicit in the cover-up."  </item>
+        <item> "A conflagration in 1947 reduced 90 percent of the houses to ashes."  </item>
+        <item> "She succeeded in conflating the three plays to produce a fresh new work."  </item>
+        <item> "Our kind of travel is definitely not suitable for people who expect to be cosseted."  </item>
+        <item> "The little town of Richland is coterminous with the parish of Richland as they share the same border."  </item>
+        <item> "When my husband learned his rival had gotten the promotion he wanted, he was crestfallen."  </item>
+        <item> "Our ideas began to crystallize into a definite plan."  </item>
+        <item> "On the day of his wedding, my brother looked debonair in his tuxedo. "  </item>
+        <item> "People who prefer physical newspapers decry the high-tech advances that have put many traditional newspaper publishers out of business."  </item>
+        <item> "Even when the millionaire lost all his money, he still would not deign to cook his own supper."  </item>
+        <item> "Everyone at the table was uncomfortable when the demonstrative couple would not stop kissing during Christmas dinner."  </item>
+        <item> "While I do not want to ruin the story for you, you should know the hero’s brother dies in the denouement."  </item>
+        <item> "We passed the desiccated corpse of a brigand hanging on a gibbet."  </item>
+        <item> "The report on the hospital mentions such desideratum as a supply of clean laundry."  </item>
+        <item> "According to the media, the despot has taken money from the treasury to build his massive mansion."  </item>
+        <item> "Many employees have resigned in order to escape the rule of their despotic manager."  </item>
+        <item> "Confused by the question, the politician gave only a discursive response to the reporter."  </item>
+        <item> "While Jamie’s request for forgiveness seemed sincere, it really was the most disingenuous apology I had ever heard."  </item>
+        <item> "In our church, women who have abortions are not given a dispensation of forgiveness."  </item>
+        <item> "Even though Evelyn knew she was madly in love with Robert, she still felt she had to dissemble her true feelings to avoid being hurt."  </item>
+        <item> "According to meteorologists, the storm will dissipate after a few hours and make way for the sunshine."  </item>
+        <item> "He inherited but then dissipated, his father's fortune after the dissolution of the marriage"  </item>
+        <item> "Because Jane has not received any news of her missing son, she has been doleful to the point of not being able to eat or sleep."  </item>
+        <item> "The doctor believes Francine will be less dolorous after she takes the antidepressants for a few weeks."  </item>
+        <item> "She has been for many years a doughty campaigner for women's rights."  </item>
+        <item> "Their results dovetail nicely with ours."  </item>
+        <item> "Even though the robbers were supposed to be working as a team, each one used duplicity to try and steal from the others."  </item>
+        <item> "While my friend Sarah always seems to be depressed, her husband Mark is generally ebullient."  </item>
+        <item> "I was shocked by the mugger’s effrontery to kiss me after grabbing my bag. "  </item>
+        <item> "The military band played a stirring but elegiac tribute during the general’s burial ceremony."  </item>
+        <item> "I have an idea for a book, but it is still in its embryonic stage and I need to put a lot more thought into it before it is ready."  </item>
+        <item> "When Amber lost her temper, she did not enamor herself to the police officer."  </item>
+        <item> "The controlling stepfather took his daughter’s cellphone in an attempt to encumber her social life."  </item>
+        <item> "The angry man wanted the judge to grant an injunction to enjoin his ex-wife from selling their vacation home. "  </item>
+        <item> "The young man will probably stop laughing when he learns the enormity of the criminal charges against him."  </item>
+        <item> "I was completely enthralled by the handsome actor. "  </item>
+        <item> "At his daughter’s wedding, Jason shared a heartwarming epigram he had written."  </item>
+        <item> "During my physics class yesterday, I had an epiphany and finally understood the theory we had been discussing for a week."  </item>
+        <item> "Down's syndrome is an eponym for the English physician John down."  </item>
+        <item> "There is no way you can be equitable in your hiring policies if you continue to employ your wife’s relatives."  </item>
+        <item> "Unfortunately, the ersatz candy I made at home did not taste as good as the store bought product."  </item>
+        <item> "This composer’s music has an ethereal quality that brings a sense of peace over anyone who listens to it. "  </item>
+        <item> "Rainbows are evanescent because they do not stay around for long periods of time."  </item>
+        <item> "One of a teacher’s primary tasks is to teach young people to become exemplary citizens."  </item>
+        <item> "Exorbitant housing prices have created an acute shortage of affordable housing for the poor."  </item>
+        <item> "You can't really extrapolate a trend from such a small sample."  </item>
+        <item> "The airline is looking for fecund individuals who can complete many tasks in a short period of time."  </item>
+        <item> "A firebrand was responsible for starting a riot after the results of the controversial verdict were released."  </item>
+        <item> "My flippant response earned me an angry glance from my instructor. "  </item>
+        <item> "If you are not familiar with certain technical terms, the engineering article may flummox you."  </item>
+        <item> "I made a real gaffe - I called his new wife 'Judy' which is the name of his ex-wife."  </item>
+        <item> "Though he denied the graft allegations, a judge ruled that the politician was indeed guilty of corrupt business practices fueled by his position of power."  </item>
+        <item> "Not many of the dieters had the gumption to stick with the plan, but there were a few who didn’t quit."  </item>
+        <item> "Several chapters in the hagiography were dedicated to the Irish St. Patrick."  </item>
+        <item> "The policeman was hailed by the mayor for saving a baby from a burning apartment building."  </item>
+        <item> "The famous actor is filled with hauteur and refuses to work for anything less than ten million dollars."  </item>
+        <item> "After the hurricane, many dishonest individuals tried to hoodwink generous people into donating to fake charities."  </item>
+        <item> "Feeling unbeatable because of her hubris, Carolyn did not prepare well for the contest and lost. "  </item>
+        <item> "Tom’s illustrious ancestors include a prizewinning author, an Olympic athlete, and a celebrated journalist."  </item>
+        <item> "Scientists at the research station in Alaska are immured by the frozen wastelands that surround them"  </item>
+        <item> "The emergency room doctor was an imperious man who got angry if his instructions were not followed immediately."  </item>
+        <item> "Jane’s love of shopping seems to have made her brain impervious to the idea of saving money."  </item>
+        <item> "It seems that every week Daniel makes another pathetic attempt to importune Phoebe for a date."  </item>
+        <item> "The mayor leaked news of the arrest to the media to impugn his opponent’s character."  </item>
+        <item> "Their statement was a downright inanity."  </item>
+        <item> "His dreams were senseless and inchoate."  </item>
+        <item> "We have incontrovertible evidence of what took place."  </item>
+        <item> "The beauty of a sunset is ineffable."  </item>
+        <item> "You cannot escape an ineluctable [=unavoidable] fate."  </item>
+        <item> "There are huge inequities in the distribution of research funding."  </item>
+        <item> "An infelicitous comment on the weight of the guest of honor at the banquet"  </item>
+        <item> "He was describing, in his own inimitable style/way, how to write a best-selling novel."  </item>
+        <item> "For all her apparent insouciance, she was desperately unhappy."  </item>
+        <item> "A political party that has suffered because of bitter internecine rivalries"  </item>
+        <item> "There was no intimation from his doctor that his condition was serious."  </item>
+        <item> "After living here for years I've become inured to the cold climate."  </item>
+        <item> "Everyone has an inviolable right to protection by a fair legal system."  </item>
+        <item> "The constitution proclaims that public property shall be inviolate."  </item>
+        <item> "Such irrefutable evidence is often impossible to provide at that moment."  </item>
+        <item> "Disputes on this matter lacerated their friendship."  </item>
+        <item> "Sad, moving scenes are an essential part of the lachrymose drama."  </item>
+        <item> "The team blamed its losses on a litany of injuries."  </item>
+        <item> "She was loath to admit her mistakes."  </item>
+        <item> "Why are you looking so lugubrious?"  </item>
+        <item> "A trio of courtiers who were discovered to be machinating against the queen"  </item>
+        <item> "He spoke with a magisterial tone."  </item>
+        <item> "His boss suspected him of malingering because of his frequent absences from work."  </item>
+        <item> "The rich man who deludes himself into behaving like a mendicant may conserve his fortune although he will not be very happy."  </item>
+        <item> "The company has experienced meteoric growth."  </item>
+        <item> "Only a modicum of skill is necessary to put the kit together"  </item>
+        <item> "His mordant wit appealed to students."  </item>
+        <item> "The region's heavy industry is still inefficient and moribund."  </item>
+        <item> "It's no fun having asthma and living in an area with noisome smog"  </item>
+        <item> "She faced the crowd with the nonchalant ease of an experienced speaker."  </item>
+        <item> "Mr. Golding delivered an oblique warning, talking of the danger of sudden action."  </item>
+        <item> "A room full of obstreperous children"  </item>
+        <item> "The information may be difficult to obtain."  </item>
+        <item> "I've really been very obtuse and stupid."  </item>
+        <item> "We were tired of being pushed around by officious civil servants."  </item>
+        <item> "The cartilage will ossify, becoming bone."  </item>
+        <item> "The truth is not always very palatable."  </item>
+        <item> "We could have done without all this palaver."  </item>
+        <item> "He made a speech of panegyric."  </item>
+        <item> "His explanation turned out to be a patent lie."  </item>
+        <item> "He was trying to get a pecuniary advantage for himself."  </item>
+        <item> "To force this agreement on the nation is pellucidly wrong."  </item>
+        <item> "She was a percipient interpreter of the public mood."  </item>
+        <item> "When it comes to art, the man's a philistine."  </item>
+        <item> "The taxi driver, a phlegmatic man in middle age, showed no surprise at this request."  </item>
+        <item> "The pith of his speech was focused on the importance of education."  </item>
+        <item> "The plucky schoolgirl amazed doctors by hanging on to life for nearly two months."  </item>
+
+    </string-array>
+
+    <string-array name="beginner_example2">
+
+        <item> "He tried to make his son abjure his misconception about society."  </item>
+        <item> "More cities are beginning to abrogate smoking in public places because of second-hand smoke hazards."  </item>
+        <item> "You should never adjudicate a major decision when you are under the influence of alcohol."  </item>
+        <item> "A delay that will afford us more time"  </item>
+        <item> "Since there were not laptop computers during the Civil War, the presence of a portable computer in the history film is a definite anachronism."  </item>
+        <item> "Although the woman was anemic, she made one final push in order to deliver her baby."  </item>
+        <item> "As always the fans came out in huge crowds to watch the comedian’s antics on the big screen."  </item>
+        <item> "Mark received a job offer because of his ability to handle tasks with aplomb."  </item>
+        <item> "Remember the old apothegm — buy cheap, buy twice!"  </item>
+        <item> "That plan has the approbatory of the school board"  </item>
+        <item> "Only pieces of land together with the appurtenant territorial waters are alienable parts of territory."  </item>
+        <item> "Do not arrogate wrong intentions to your friends."  </item>
+        <item> "Everybody knows Jane’s flirtation with the elderly gentlemen is simply an artifice she is using to get her bills paid."  </item>
+        <item> "I asked if she was married in all artlessness."  </item>
+        <item> "When I was a teenager, my father used asperity when he spoke with all my dates in hopes of scaring them away."  </item>
+        <item> "The assiduous students chose to work on their term paper instead of going out to play."  </item>
+        <item> "2. Atavism is the tendency to revert to ancestral type. In biology, an atavism is an evolutionary throwback, such as traits reappearing which had disappeared generations before."  </item>
+        <item> "The evil stepmother wore a baleful expression whenever she looked at her unwanted stepdaughter."  </item>
+        <item> "He spoke franglais, bastardizing both languages"  </item>
+        <item> "My husband is going to the city council to bemoan the price increase of trash services. "  </item>
+        <item> "Since the studio feels my film is too racy, it has asked me to bowdlerize the movie so it will be family-friendly."  </item>
+        <item> "The Chinese bristle at criticism of Beijing's air quality, especially from Americans."  </item>
+        <item> "She delivered a broadside against government policies."  </item>
+        <item> "Feel-good bromides create the illusion of problem-solving"  </item>
+        <item> "We watched the trout as they swam in the brook, heading downstream toward the lake."  </item>
+        <item> "We shall never allow our police to browbeat prisoners into admitting their guilt."  </item>
+        <item> "Even though Jack was a callow football player who only played one game with the junior varsity team, he still hoped to earn a spot on the varsity squad."  </item>
+        <item> "In order to sell magazines, the tabloid will knowingly print a canard that is not supported by facts."  </item>
+        <item> "Because Ann believed her new job kept her away from home too much, she decided to cede the position to her assistant."  </item>
+        <item> "When the commanding officer tells his soldiers to move, the men and women move with purposeful celerity."  </item>
+        <item> "The charlatan lied when he promised the trustworthy couple he could help them find an affordable home in the city."  </item>
+        <item> "It is obvious from all the tension in the country that racial tolerance is a chimera."  </item>
+        <item> "Because John is too complaisant in his willingness to please others, people often take advantage of him. "  </item>
+        <item> "The careers of those complicit in the cover-up were blighted"  </item>
+        <item> "Bertha vividly remembers the conflagration that consumed her childhood home."  </item>
+        <item> "Can these two definitions be conflated, or must they be kept separate?"  </item>
+        <item> "He cosseted her with flowers and champagne."  </item>
+        <item> "In this case, the small village is conterminous with the town of Daniel since they have the same northern border."  </item>
+        <item> "After the big game, the crestfallen players of the losing team were silent in their misery. "  </item>
+        <item> "The liquid will crystallize at 50 degrees centigrade."  </item>
+        <item> "Have you ever seen the movie about the innocent young woman who kills the debonair playboy after he dumps her?"  </item>
+        <item> "On the crime show, the arrogant chef killed the food critic before he could decry his new restaurant."  </item>
+        <item> "The award-winning actress is known for her snobby attitude and would never deign to appear in a low-budget film."  </item>
+        <item> "As a kid, I did not appreciate demonstrative kisses from my elderly relatives."  </item>
+        <item> "Because the book’s denouement left some unanswered questions, the author is currently writing a sequel."  </item>
+        <item> "The man tried unsuccessfully to get water from the desiccated well."  </item>
+        <item> "The desideratum for the job was someone with flexibility and experience in the field."  </item>
+        <item> "Although the despot claims to care about the people in his republic, he does not even allow them to marry without his consent."  </item>
+        <item> "Under orders from the despotic ruler, citizens were denied the freedom of speech."  </item>
+        <item> "Because he was nervous during his speech, the young boy lost his train of thought and began to speak in a discursive way."  </item>
+        <item> "While Catherine pretended to be trustworthy, she was in reality a disingenuous woman who would do whatever it took to get her way."  </item>
+        <item> "Families were shocked to learn the state had been given dispensation from a city law in order to build a prison near their subdivision."  </item>
+        <item> "Rather than answer the reporter’s questions directly, the politician chose to dissemble his responses."  </item>
+        <item> "Spreading negative rumors about your best friend is a quick way to dissipate the shared bond. "  </item>
+        <item> "Yet this final dissolution was the culmination of a long decline."  </item>
+        <item> "My mother’s eyes were doleful after my father moved out of the house."  </item>
+        <item> "During my visit with my therapist, I talked about a couple of dolorous experiences that caused me sorrow. "  </item>
+        <item> "The doughty old man battled his illness with fierce determination."  </item>
+        <item> "My vacation plans dovetail nicely with Joyce's."  </item>
+        <item> "Although the swindler used duplicity to trick his victims, he never physically harmed anyone."  </item>
+        <item> "The ebullient song was so uplifting that I danced in my chair."  </item>
+        <item> "Although I have an advanced degree in business, my boss still had the effrontery to ask me to bring him coffee."  </item>
+        <item> "When Amy looked at the elegiac greeting card, she realized how much Greg missed her."  </item>
+        <item> "Our relationship is still embryonic since we have just met, but I am sure that it will grow into a great friendship in time. "  </item>
+        <item> "The dancer will use her skillful moves to try and enamor the judging panel."  </item>
+        <item> "If I lose my money in the stock market, the loss will encumber my retire plans and force me to work late in life."  </item>
+        <item> "Since the protection order against my former wife is failing to enjoin her from breaking into my house, it is serving no purpose at all."  </item>
+        <item> "As soon as we deal with the enormity of our father’s murder, we will open the family restaurant again."  </item>
+        <item> "After consuming the witch’s love potion, the prince became enthralled by the wicked woman."  </item>
+        <item> "The critic seemed to dislike every epigram in the poetry collection except for the witty verse about love."  </item>
+        <item> "When Cora learned she had only eight months to live, she had an epiphany and decided to spend each day as though it was her last."  </item>
+        <item> "In the Middle Ages, "Brutus" was thought to be the eponym of "Britain"  </item>
+        <item> "Even though not every argument reached an equitable conclusion, their marriage lasted for almost 63 years."  </item>
+        <item> "There is no way an ersatz pizza made with soy cheese can ever compare to a real Italian pizza."  </item>
+        <item> "The bride smiled radiantly as she walked down the aisle wearing an ethereal creation of lace, seed pearls, and chiffon."  </item>
+        <item> "Your childhood years are evanescent so appreciate each moment before you have to grow up and get a job. "  </item>
+        <item> "The men and women of the armed forces are exemplary citizens who put the needs of others before their own needs."  </item>
+        <item> "The luxury hotel charges an exorbitant rate of $25 for a single cheeseburger."  </item>
+        <item> "They use an intricate formula to extrapolate how many are snakes inhabiting an area."  </item>
+        <item> "Because gifted students are more fecund than students of lower intelligence, they usually turn in better assignments than their peers."  </item>
+        <item> "Sally, 44, was left more than ￡3 million when her firebrand husband died eight years ago."  </item>
+        <item> "Everyone was shocked when the well-behaved young man made a flippant remark to his grandmother."  </item>
+        <item> "The complicated instructions could easily flummox an uneducated person."  </item>
+        <item> "Clarice made a social gaffe when she wore jeans to a formal event. "  </item>
+        <item> "Fraud and graft allegations were directed at the greedy senator who accepted bribes for his vote."  </item>
+        <item> "Marla had the gumption to speak her mind even when others stayed silent."  </item>
+        <item> "In spite of the personal hagiography it was the thought, above all, which inspired so many millions."  </item>
+        <item> "These students hail from all parts of the country."  </item>
+        <item> "Because Chad is very wealthy, he tends to look down on others with a hauteur that makes him very unlikable."  </item>
+        <item> "Stores hoodwink customers by increasing prices on items and then offering special discounts on the same products."  </item>
+        <item> "Although Michael won over twenty Olympic medals, his hubris did not isolate him from the other athletes. "  </item>
+        <item> "As the interviewer looked at Matt’s resume, she found herself impressed by the number of illustrious companies for which he had worked."  </item>
+        <item> "Immured by a controlling, possessive mother, the young woman had no outside social life"  </item>
+        <item> "Even though William is a prince in his country, he is not imperious and rarely commands others to do work for him."  </item>
+        <item> "Let us hope these thin walls are impervious to the freezing cold tonight!"  </item>
+        <item> "Even after I had politely declined and shut the door, I could hear the salesman continuing to importune me to let him demonstrate the expensive vacuum cleaner."  </item>
+        <item> "Even though I hate my ex-husband's girlfriend, I never try to impugn her character in front of my children."  </item>
+        <item> "These children are quite inanity and boring."  </item>
+        <item> "She had a child's inchoate awareness of language."  </item>
+        <item> "Her logic is utterly incontrovertible."  </item>
+        <item> "There was a spring in his step, and ineffable calmness dressing his sun-brown face."  </item>
+        <item> "The ineluctable approach of winter had many worried about the cost of heating their homes"  </item>
+        <item> "The inequities in wages paid to men and women"  </item>
+        <item> "It is infelicitous simply to throw money at these problems."  </item>
+        <item> "He entertained us in his own inimitable style."  </item>
+        <item> "He replied with characteristic insouciance: "So what?"."  </item>
+        <item> "But as we contemplate these bitter internecine struggles we should not be too unsympathetic or complacent."  </item>
+        <item> "His suicide attempt was the first intimation that he was seriously depressed."  </item>
+        <item> "Nurses soon become inured to the sight of suffering."  </item>
+        <item> "Basic law or tradition was considered inviolable."  </item>
+        <item> "We believed our love was inviolate."  </item>
+        <item> " The pictures provide irrefutable evidence of the incident."  </item>
+        <item> "His fingers were badly lacerated by the broken glass."  </item>
+        <item> "Tended to become lachrymose when he was drunk"  </item>
+        <item> "He has a litany of grievances against his former employer."  </item>
+        <item> "I was loath to accept his claim of having climbed Mount Everest."  </item>
+        <item> "He had a long lugubrious face with drooping and soft pouches beneath the eyes."  </item>
+        <item> "The hackers machinated a way to steal credit numbers from the company's Web site"  </item>
+        <item> "He talked with the magisterial authority of the head of the family."  </item>
+        <item> "I'm sure she thinks I'm a malingerer."  </item>
+        <item> "Those unfortunate mendicants on the streets of Calcutta"  </item>
+        <item> "The scandal ended his meteoric political career."  </item>
+        <item> "There's not even a modicum of truth in her statement."  </item>
+        <item> "A wicked, mordant sense of humor has come to the fore in Blur's world."  </item>
+        <item> "The patient was moribund by the time the doctor arrived."  </item>
+        <item> "A noisome remark about my weight that stuck with me for days"  </item>
+        <item> "He was surprisingly nonchalant about winning the award."  </item>
+        <item> "She made several oblique references to the current financial situation."  </item>
+        <item> "He becomes obstreperous when he's had a few drinks."  </item>
+        <item> "We obtained a copy of the original letter."  </item>
+        <item> "Perhaps I'm being obtuse, but what has all this got to do with me?"  </item>
+        <item> "He's an officious little man and widely disliked in the company."  </item>
+        <item> "A disease that ossifies the joints"  </item>
+        <item> "The meal was barely palatable."  </item>
+        <item> "There's been a lot of palaver about feminist oversensitivity to language."  </item>
+        <item> "She delivered a panegyric on the President-elect."  </item>
+        <item> "She acted with patent disregard for the rules."  </item>
+        <item> "She denies obtaining a pecuniary advantage by deception."  </item>
+        <item> "The sky beyond the window was a pale, pellucid blue, traversed by slow-moving clouds."  </item>
+        <item> "For music and clothing I have special percipient."  </item>
+        <item> "The philistine attitude of the public resulted in the work being abandoned."  </item>
+        <item> "The British character is often said to be phlegmatic."  </item>
+        <item> "Finally got to the pith of the discussion"  </item>
+        <item> "The plucky youngster had four operations during her long battle against the illness."  </item>
+
+    </string-array>
+
+    <string-array name="beginner_example3">
+
+
+        <item> "To abjure means to give up some beliefs or actions. Although the chocolate cake is your favorite dessert, you may want to abjure it while on your diet."  </item>
+        <item> "Abrogate means to abolish or avoid. A good father would never abrogate his parental responsibilities."  </item>
+        <item> "To adjudicate is to make a decision as a judge. You might adjudicate whether someone is right or wrong in a disagreement or you may adjudicate who is the best performer in a competition."  </item>
+        <item> "To afford is to allow someone to have something pleasant or necessary. For example, the rooftop terrace affords beautiful views."  </item>
+        <item> "When something that doesn't fit in its current time, then call it an anachronism. For example, These days the habit of introducing yourself to a new neighbour with a welcome gift has become an anachronism."  </item>
+        <item> "When something is anemic they don't have much energy, they are not strong or impressive. If someone appears anemic, it’s maybe because they haven’t eaten in a couple of days."  </item>
+        <item> "Antic is a playful, silly, or ludicrous act, trick. For example, my younger son never tires of watching the kitten’s antics with the string."  </item>
+        <item> "When someone handles a tough situation with a great confidence and calmness, they handle the situation with aplomb. Because I am so awkward, I could never walk in high heels with the same aplomb as the fashion models I see on television."  </item>
+        <item> "An apothegm is a short, witty, instructive saying that often expresses a fundamental truth or general rule. For example, a common apothegm is "you can’t buy happiness"."  </item>
+        <item> "When you get approbatory for something or doing something from someone, they praise you for it or approves it. When you want to go sleep-over at your friend's house you might want to ask for your mother's approbatory first."  </item>
+        <item> "Something that is appurtenant helps or supports something else. Good physical health is appurtenant to mental well-being."  </item>
+        <item> "To arrogate is to take or claim something such as a right or a privilege in a way that is not fair or legal. When the teacher steps out of the classroom and some bossy student marches up to the chalkboard and begins scolding the other kids? The student is trying to arrogate the teacher's authority."  </item>
+        <item> "Artifice is a dishonest or insincere behaviour or speech that is meant to deceive someone. For example, I was pleased when the car salesman did not use an artifice to try and get me to purchase a defective vehicle."  </item>
+        <item> "When you want to describe someone or something that has the quality of being innocent like a child, use the artlessness. She was praised by many peoples because of her artlessness."  </item>
+        <item> "Asperity describes the harshness of a behaviour or speech that expresses bitterness or anger. Your mother might speak with you with asperity when you fail all of your classes."  </item>
+        <item> "Someone who is assiduous works hard or does things with a great care, attention, and effort. For example, if you want to become a great piano player, you must be assiduous and practice often."  </item>
+        <item> "One striking example of an atavism is the human coccyx, or tailbone, which is a relic of the mammalian tail."  </item>
+        <item> "Baleful describes something that is evil or harmful. When your neighbour's dog gives you a baleful growl every time you walk past it, it's a better idea to not try to pet it."  </item>
+        <item> "To bastardize is to corrupt or produce a poor copy of something. For example, last year I went to a restaurant that serves a bastardized version of the classic French dish. I didn't enjoy it very much."  </item>
+        <item> "Bemon means to complain and say that you are unhappy about something. For example, Because I am obsessed with healthy eating, I often bemoan my husband’s addiction to fast food."  </item>
+        <item> "To bowdlerize means to change (a book, play, movie, etc.) by removing parts that could offend people. If you do not want to offend your teacher with that profane language, you should bowdlerize the story before handing it in for a grade."  </item>
+        <item> "To bristle is to show that you are angry. If you are waiting for food at a restaurant for over an hour, It's totally logical for you to bristle at their poor service."  </item>
+        <item> "A broadside is a very strong and harsh spoken or written attack. If you had to wait for an hour at a restaurant for your food and the food tastes like garbage, you might just want to deliver an angry broadside to the restaurant manager."  </item>
+        <item> "When you are going through a tough time and someone says "When life hands you lemons, make lemonades". It's a bromide. A bromide is a popular saying or proverb that is obvious and not much of a help."  </item>
+        <item> "A brook is a body of running water smaller than a river. You may try to swim in a brook, but it is impossible because of how shallow the water is."  </item>
+        <item> "When someone uses threats or angry language to make you do or accept something, they are browbeating you. If you are a lazy kid and don't want to do your chores, your mother might just browbeat you into doing it."  </item>
+        <item> "Callow describes a young person who does not have much experience as an adult do or someone who is a complete beginner at something. For example, a callow youth or a callow baker. Since the callow baker was new to cake decorating, she did not know how to properly frost the multi-layer cake."  </item>
+        <item> "A canard is a false report or a rumour that is not true. For example, I eat plenty of apples and still get sick so I do not believe the canard about an apple a day keeping the doctor away."  </item>
+        <item> "To cede is to give up control of something such as land, position, or authority to someone else. For example, since I can no longer afford to make car payments, I am going to cede ownership of the vehicle back to my lender."  </item>
+        <item> "Celerity is a rapidity of motion or action. In order to work as a ball person during a tennis game, you must be able to run with great celerity."  </item>
+        <item> "A charlatan is a person who tries to deceive you with false claims. Or someone who pretends to be someone else, for example, a doctor or a faith healer in order to deceive people. The charlatan pretended to be a doctor so he could go into the hospital and steal prescription drugs."  </item>
+        <item> "Chimera is a creation of a person’s mind, something that is not real. For example, my little girl believes the dancing unicorn is real and not a chimera."  </item>
+        <item> "Complaisant are the people who are willing or eager to please other people. While I enjoy pleasing others, I could never be so complaisant that I would allow others to mistake my kindness for weakness."  </item>
+        <item> "Complicit describes an act of helping to commit a crime or do wrong in some way. For example, a mother who does not report the abuse is said to be complicit."  </item>
+        <item> "Conflagration is a large and destructive fire that causes destruction."  </item>
+        <item> "To conflate is to blend two or more things into one whole. To conflate art and science, teachers must design activities that blend the two."  </item>
+        <item> "An over indulging mother would cosset her child by going from buying expensive toys to boxing vegetable-free lunches. To cosset is to give too much care and attention."  </item>
+        <item> "When you want to describe things that are equal in scope, use the word coterminous. If a snowfall in America was coterminous with the snowfall in Canada, that means it caused the same amount of damage."  </item>
+        <item> "When someone is crestfallen they are very sad and depressed. When I was a kid, before every Christmas I would wait for Santa Claus to come, but I was crestfallen when my father told me he is not real."  </item>
+        <item> "At what temperature does sugar crystallize?"  </item>
+        <item> "Someone who has good manners dresses well and acts in a charming way could be considered as debonair. Everyone is excited about the idea of the handsome athlete playing a debonair spy in the new movie."  </item>
+        <item> "If you complain about something and say that you think something is bad or wrong, you decry it. What kind of person will decry the death of a dog yet laugh at the death of a human while watching movies?"  </item>
+        <item> "Deign is to do something that you think you should not have to do because you are too important. Since the immigrants are the only people who will deign to perform low-paying jobs, they are the individuals who usually pick the onion crops."  </item>
+        <item> "If someone freely and openly shows their emotions or feelings, they are demonstrative. Because Susan was raised in a family that was far from demonstrative, she is not comfortable sharing her emotions."  </item>
+        <item> "Denoument is the final part something such as a book, a movie or series of events. It's that part of every movie after the big action scene, where things get explained, and the characters tie up loose ends. For example, as in all fairy tales, the boy and the girl become a couple at the denouement."  </item>
+        <item> "To be desiccated is to be dried out or lifeless. Since the roses have become desiccated, you may wanna throw them in the trash."  </item>
+        <item> "A desideratum is something that is needed or wanted. You could use desideratum instead of using must-have. For example, a desideratum for the role of a teacher is a certification in English."  </item>
+        <item> "A despot does not allow people to have much freedom or speak out against the leadership. A despot is a ruler who has total power and who often uses that power in cruel and unfair ways. For example, a despot is a kind of ruler who would sit in his golden palace while allowing his people to die of hunger."  </item>
+        <item> "Despotic describes characteristics of a ruler who governs with an iron fist, who doesn't care about the welfare of the people. If you are a manager who likes to berate his employees for every little mistake and make them work late, you are a despotic manager."  </item>
+        <item> "Discursive is speaking or writing about various things in a way that is not much organized. Since discursive speeches or writings change topics often, they are very hard to follow. It may happen when you are drunk, mentally ill, or nervous. For example, even though John was normally a very organized person, he made a discursive speech in front of thousands of people."  </item>
+        <item> "When someone's behaviour is not honest or sincere, something that gives the false appearance of being reliable or trustworthy, it's disingenuous. For example, although most of the politicians promise to be open and honest during the election, they later became disingenuous and hid important facts from the voters."  </item>
+        <item> "The act of giving permission to break a law or an official promise you have made is called dispensation. For example, to get a divorce, Jim and Sarah would need to request a dispensation from the leader of their house of worship."  </item>
+        <item> "To dissemble is to hide your true feeling, opinion, etc. Her plan was to dissemble her intentions from her husband so she could successfully plan him a surprise party."  </item>
+        <item> "When something dissipates they drive away or disappear. Since oil and water do not mix, the oil spill will not simply dissipate into the ocean."  </item>
+        <item> "Dissolution is the act of officially ending a marriage, organization, agreement, etc. For example, if you are getting a divorce, you may announce the dissolution of your marriage."  </item>
+        <item> "To be doleful is to be down in the dumps, if you are doleful you are filled with sadness or grief. For example, the child had a doleful look on his face when he learned Santa Claus was not real."  </item>
+        <item> "If someone or something is dolorous, they are experiencing or displaying sadness or pain. Dolorous films may make you recall sad times. If you lose your puppy you may be dolorous. Jane was dolorous when her boyfriend was shipped overseas with his army unit."  </item>
+        <item> "If someone is doughty, they are brave, strong, and determined to not give up. Even the possibility of death in the jungle was not enough to scare away the doughty explorer."  </item>
+        <item> "You can also use the word dovetail to show how other things fit well together — like how your picnic plans nicely dovetail with the sunny forecast."  </item>
+        <item> "Duplicity is a dishonest behaviour that is intended to trick someone. Because Amanda is such a good liar, it is always hard to recognize her duplicity."  </item>
+        <item> "When someone or something is ebullient they are very charming and full of energy. For example, Charlie’s ebullient attitude made him a favourite in the office."  </item>
+        <item> "If you rudely behave as if you have a right to something that you have no right to, you're committing effrontery. Effrontery is a very confident attitude or way of behaving that is shocking or rude. For example, While Matt may have enjoyed dancing on top of the table, the bar owner was not pleased with his effrontery and banned him from the bar."  </item>
+        <item> "Elegiac means mournful or sad. As soon as I heard the elegiac tune in the movie, I knew a character was about to die."  </item>
+        <item> "If something is just starting to develop or come together, it can be described as embryonic. Our company is still in its embryonic stage, having just started and having a lot of room to grow and expand"  </item>
+        <item> "To enamour is to cause someone to be loved or admired. When you are enamoured by something or someone, you love it. My daughter hopes her makeover will enamour feelings from her secret crush."  </item>
+        <item> "To encumber is to make someone or something hold or carry something heavy, it could be physical or psychological. If you do not want your baby to encumber you when you jog, you should push her in the stroller instead of carrying her."  </item>
+        <item> "To enjoin is to direct or order someone to do something. If your mother tells you to stop playing music loud at night, she is enjoining you to stop doing that."  </item>
+        <item> "An enormity is something shocking, extreme, or of great importance. For example, when the hurricane struck the island nation, the residents were stunned by the enormity of the destruction."  </item>
+        <item> "To enthrall is to hold the attention of someone by being very compelling, exciting, or pretty. It is not surprising Neil became an astronaut because even as a child he was enthralled by the idea of space travel."  </item>
+        <item> "An epigram is a short and witty poem or saying. If you can refuse everything but temptation, you are agreeing with a popular epigram made famous by Oscar Wilde."  </item>
+        <item> "Epiphany is a moment in which you suddenly notice or realize something in a new or very clear way. Your "epiphany!" moment could come when you realize that you're in the wrong line of work and you need to quit your job to join the circus."  </item>
+        <item> "An eponym is either a person from whom something is named or a thing named for a person. For example, when the chef titled the dish after his favourite actor, he used the actor’s name as an eponym."  </item>
+        <item> "If your friend gives $5 and you $10 to buy a $15 pizza, you would want an equitable share of the pizza rather than an equal share. An equal share would mean that you would get half of the pizza and your friend would get another half. But equitable would mean, you would get the exact amount you paid for."  </item>
+        <item> "The ersatz version of something is a replacement or imitation and usually not as good as the original. For example, I'm allowed to eat ersatz chocolate made from carob beans, but it's a poor substitute for the real thing."  </item>
+        <item> "When something is extremely delicate and light in a way that seems too perfect for this world, call it ethereal. For example, a sleeping baby has an ethereal, angelic appearance you don’t often find in your wide-awake teenager."  </item>
+        <item> "Evanescent is something that lasts for a very short time. Even though April seemed interested in taking piano lessons now, her mother knew her interest was only evanescent and would soon disappear."  </item>
+        <item> "Exemplary is something extremely good and it is an example for others to follow. For example, married for over fifty years, my grandparents have an exemplary marriage."  </item>
+        <item> "Use the adjective exorbitant when you want to describe something that goes far beyond what is fair, reasonable, or too expensive, etc. For example, the exorbitant amount the actress paid for that dress could feed at least ten families for a whole month!"  </item>
+        <item> "When you extrapolate, you form an opinion or make an estimate about something from known facts. For example, you can extrapolate the size of the building from the measurements of an average room."  </item>
+        <item> "If someone who is intellectually productive and highly innovative, you can describe them as fecund. For example, my school librarian is a fecund woman who can tell you the location of every book without looking at a computer screen."  </item>
+        <item> "A firebrand is a person who tries to get people to become angry and to do things for a political or social cause. A firebrand at heart, the man decided to ignite outrage by leaking government documents."  </item>
+        <item> "Flippant is someone who lacks proper respect or seriousness. For example, if you act flippant towards your teacher it might get you suspended from your school."  </item>
+        <item> "When something flummoxes you, it confuses you. If you don't study for the final exam, all the questions may seem to flummox you."  </item>
+        <item> "Have you ever made a silly mistake that embarrassed you in front of others? then you made a gaffe. A gaffe is a mistake made in a social situation. For example, after the actress tripped over her dress, she realized millions of people had seen her gaffe."  </item>
+        <item> "A graft is a dishonest activity in which people with power such as political leaders use their position and influence to get money and advantages. For example, many people believe the president is guilty of graft since his personal businesses will indeed benefit from his political position."  </item>
+        <item> "When you have the gumption, you have courage and confidence. Though his job paid well, he had the gumption to ask his penny-pinching boss for a raise."  </item>
+        <item> "A hagiography is a biography that praises someone too much. Hagiographies are often about saints. For example, the author’s most famous work was a hagiography about Mother Teresa."  </item>
+        <item> "To hail someone is to speak of or welcome them with praise or enthusiasm. The town hailed their footballers as heroes when they returned with the championship trophy."  </item>
+        <item> "Hauteur is an offensive display of arrogant pride and superiority over others. For example, since April won the beauty pageant, she has pranced around the school with such hauteur that everyone has started to hate her."  </item>
+        <item> "To hoodwink is to deceive or trick someone. In the shady bar, the bartender is known for trying to hoodwink customers by passing off cheap whiskey as a premium brand."  </item>
+        <item> "When someone has hubris, they have too much pride and personal worth. For example, the leader of the cult had so much hubris he believed the government would never be able to capture him."  </item>
+        <item> "Something that's illustrious is admired and respected very much because a lot was achieved. For example, the Hollywood cemetery is filled with the remains of some of the entertainment world’s most illustrious celebrities."  </item>
+        <item> "To immure someone or something is to lock them up behind walls or some other kind of enclosed space. For example, caught robbing a bank, Jason knew the police would immure him in a jail cell for an extended period of time."  </item>
+        <item> "Imperious is someone who gives orders in a way that shows they feel superior and expects other people to obey them. For example, if my son thinks his imperious ways will be tolerated in my home, then he has a lot to learn!"  </item>
+        <item> "Impervious is something that can't be penetrated or pass through. For example, since the bank installed an impervious safe, it has not been robbed."  </item>
+        <item> "To importune is to ask someone for something in a repeated or bothersome way. For example, every Christmas, malls are crowded with children who importune Santa for their heart’s desire as they try to convince him that they have been good all year."  </item>
+        <item> "To impugn means to criticize by suggesting that someone is not honest and should not be trusted. For example, since my daughter has not passed a single math test this year, I strongly impugn her teacher’s instructional skills."  </item>
+        <item> "When someone or something totally lacks meaning or ideas, It's inanity. I was amazed at the inanity of some of her comments, she was talking about random topics and didn't make any clear points."  </item>
+        <item> "Incohate means something that starting to exist and not completely developed or finished yet. For example, an incohate building is still under construction, it is not ready to be used by the general public yet."  </item>
+        <item> "Incontrovertible is when something is undeniably true. It's an incontrovertible fact that it's very difficult to wake up in the morning."  </item>
+        <item> "When something is too great, powerful or beautiful that you can express, it's ineffable. The feeling you get when your mother prepares your favourite food is ineffable."  </item>
+        <item> "Ineluctable means something that cannot be avoided or changed. An ineluctable argument is between you and your siblings which you guys can't seem to avoid."  </item>
+        <item> "Inequity means something or a situation that is not fair. For example, when your brother doesn't give you the remote control when it's your turn to watch the TV, that's truly inequity!"  </item>
+        <item> "You can use the word "infelicitous" when something is inappropriate. It would be infelicitous to call someone lazy when you binge watch your favorite TV series all day."  </item>
+        <item> "Use inimitable when you want to say something that's so unique in it's way that cannot be copied. Like your grandmother's secret special dish that nobody can't copy."  </item>
+        <item> "Insouciance is when you don't feel like worrying or caring about anything. Your that one friend who is always out partying and not worrying about anything, you can call him an insouciance person."  </item>
+        <item> "Internecine is a battle or conflicts that happen inside a country, group or organization. An internecine meeting would be one where everyone gets mad, says really horrible things, and then suddenly leaves, plotting revenge."  </item>
+        <item> "The word intimation means a hint or an indirect suggestion. It may surprise you when your colleague suddenly decides to resign his job without any intimation."  </item>
+        <item> "To inure is to get used to something unpleasant. Like when you force yourself to wake up early every day and after awhile you get used to it and start to wake up without any difficulty and feeling energized. That is when you have become inured to waking up early."  </item>
+        <item> "Inviolable is something that can never be broken, infringed or dishonored. It's an inviolable command when your mother says go to bed by 10 pm but you stay up late playing games all night. For that, she might ground you for a week as a punishment."  </item>
+        <item> "Inviolate is something or some rule that can't be changed or harmed. For example, the inviolate love and affection you have for watching cat videos on the internet will never be changed."  </item>
+        <item> "Irrefutable is usually an evidence that cannot be denied or disproved. An irrefutable evidence could be an empty tub of ice cream. which means when you were sleeping, someone ate your ice cream last night."  </item>
+        <item> "To lacerate is to cut or hurt someone deeply and very badly. Your feelings might be lacerated when you realize your favorite TV show has been canceled."  </item>
+        <item> "Lachrymose is something that makes you cry and very sorrowful. The lachrymose feelings you get when your favorite sports team loses."  </item>
+        <item> "If you've got a whole slew of complaints to get off your chest or requests to make, you've got yourself a litany — a long, drawn-out list."  </item>
+        <item> "When you are loath to do something that means you are unwilling to do it. You may want to think about the punishment you will get if you don't do your homework when you loath to do it."  </item>
+        <item> "Anything that makes you sad, gloomy, or mournful can be called lugubrious. Rainy days are lugubrious. So are funerals and Mondays."  </item>
+        <item> "To machinate is to plan or scheme something specially to cause harm. You could machinate to play games on your elder brother's computer when he is not around."  </item>
+        <item> "Magisterial is someone who expects to be obeyed by other people. You father might me quite magisterial but not with your mother."  </item>
+        <item> "A malingerer is a person who pretends to be sick or injured in order to avoid doing work. Have you ever pretended to be sick or hurt to get out of taking a test or doing a chore? Then you, my dear, are a malingerer and should be ashamed of yourself."  </item>
+        <item> "Mendicant is someone who lives by asking people for money or food. You can find mendicants every corner of the streets these days. We should try out best to help them."  </item>
+        <item> "Meteoric is something that moves very fast like the meteors in the sky. You could say you are having a meteoric career when you are getting a third promotion in the same year."  </item>
+        <item> "You can use modicum if you want to describe something as a small amount. You might have a modicum of experience when it comes to playing chess."  </item>
+        <item> "Mordant is an ironic criticism that is meant for fun. You dad might make a mordant joke about the food at the dinner table by saying "God! the food is so cold it seems like your mother put her heart and soul into it." Of course, he will sleep on the couch tonight."  </item>
+        <item> "Moribund is something that is no longer active or effective. Remember about your old video games that you used to play all the time? Now with all the latest video games, they are moribund."  </item>
+        <item> "When you want to describe something as very unpleasant or disgusting use noisome. Your house will become very noisome if you don't take out the trash for a few weeks."  </item>
+        <item> "Nonchalant is someone who is carefree and not concerned about anything. Like when you were a kid, you were nonchalant. You didn't have to care about paying bills or do anything."  </item>
+        <item> "If something is oblique, it's not direct. When your girlfriend says I'm cold, she is obliquely asking you to give her your coat."  </item>
+        <item> "Obstreperous means someone or something that is difficult to control and noisy. Little kids can be obstreperous sometimes, breaking things, running around the house and screaming at the top of their lungs."  </item>
+        <item> "To obtain is to get something usually by difficulty. For example, it’s not easy to obtain knowledge about something without studying about it."  </item>
+        <item> "Obtuse is someone who is not able to think clearly or to understand what is obvious or simple. You can be a little obtuse with learning new English words at first but if you don't give up, you learn them anyway."  </item>
+        <item> "Do you always like to tell people what to do when you have no authority to do so? Then you my dear is being officious. Please don't be officious, nobody likes an officious person."  </item>
+        <item> "To ossify is to become very hard like bone or become something that is unable to change. for example, an opinion, rule, law etc. When a baby is born, some of their "bones" are actually soft cartilage, which allows for growth. As the child grows, these soft areas ossify into actual bone."  </item>
+        <item> "If something that is palatable, it’s acceptable to one’s sense of taste. Desserts might be more palatable to you than broccoli salad but it can help you shed some extra weight that you desperately trying to lose."  </item>
+        <item> "When someone keeps talking about nonsense and useless things, it's called palaver. Like your mom, who is always palavering about why you are always on the phone."  </item>
+        <item> "Panegyric is something such as a speech or a piece of writing that praises someone or something. Your boss might give you panegyric for all the nights you late at the office late and worked hard."  </item>
+        <item> "When something is really clear or obvious, it's patent. By the look on her face, it's patent that she liked the gift."  </item>
+        <item> "When something pecuniary, it has to do with money. When your grandmothers' antique watch has pecuniary value, it's worth money, you could sell it for cash if you weren't sentimentally attached to keeping it."  </item>
+        <item> "Use the word pellucid when you want to say that something is easy to understand or clear. It might be a good idea to stop arguing with your mother when there is pellucid anger on her face unless you want to get beat up by her."  </item>
+        <item> "Use percipient to describe someone who has a good insight or understanding of something. Your best friend who never misses a football match is sure going to be a percipient of football."  </item>
+        <item> "Philistine is a person who does not understand or care about art or culture. Do you know that one person who is never interested in going to art exhibits or cultural events? That's right, he is a philistine."  </item>
+        <item> "Phlegmatic is someone who is not easily upset, excited, or angered. Have you ever met those annoying little kids who keep asking if you have games on your phone? And if you don't get angry or duct tape them to the wall. Congratulations! You are phlegmatic."  </item>
+        <item> "Pith is the most important part of something. If you love Oreos, you would know that white cream is the pith of them."  </item>
+        <item> "Plucky is someone who is having or showing a lot of courage or determination. Like when you finally decide to go to the kitchen in the 3 am in the morning despite all the fears of being attacked by demons. You are showing a lot of courage and you are being plucky."  </item>
+
+
+    </string-array>
+
+</resources>

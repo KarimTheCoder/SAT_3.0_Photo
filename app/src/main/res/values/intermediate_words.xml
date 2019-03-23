@@ -1,0 +1,743 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="intermediate_words">
+
+        <item> "Pontificate"  </item>
+        <item> "Presentiment"  </item>
+        <item> "Primacy"  </item>
+        <item> "Probity"  </item>
+        <item> "Prognostication"  </item>
+        <item> "Prolixity"  </item>
+        <item> "Proscribe"  </item>
+        <item> "Proselytize"  </item>
+        <item> "Provident"  </item>
+        <item> "Puerile"  </item>
+        <item> "Puissant"  </item>
+        <item> "Punctilious"  </item>
+        <item> "Quail"  </item>
+        <item> "Raconteur"  </item>
+        <item> "Raillery"  </item>
+        <item> "Rapprochement"  </item>
+        <item> "Rarefied"  </item>
+        <item> "Recapitulation"  </item>
+        <item> "Recrimination"  </item>
+        <item> "Recrudesce"  </item>
+        <item> "Redoubtable"  </item>
+        <item> "Reprisal"  </item>
+        <item> "Ribald"  </item>
+        <item> "Sagacious"  </item>
+        <item> "Sardonic"  </item>
+        <item> "Self_effacing"  </item>
+        <item> "Sinecure"  </item>
+        <item> "Solecism"  </item>
+        <item> "Solicitude"  </item>
+        <item> "Splenetic"  </item>
+        <item> "Stultify"  </item>
+        <item> "Subterfuge"  </item>
+        <item> "Surfeit"  </item>
+        <item> "Surreptitious"  </item>
+        <item> "Temerity"  </item>
+        <item> "Tempestuous"  </item>
+        <item> "Trenchant"  </item>
+        <item> "Truculence"  </item>
+        <item> "Turgid"  </item>
+        <item> "Tyro"  </item>
+        <item> "Umbrage"  </item>
+        <item> "Unassailable"  </item>
+        <item> "Unflappable"  </item>
+        <item> "Unforthcoming"  </item>
+        <item> "Unprepossessing"  </item>
+        <item> "Unpropitious"  </item>
+        <item> "Unstinting"  </item>
+        <item> "Untenable"  </item>
+        <item> "Untrammeled"  </item>
+        <item> "Unviable"  </item>
+        <item> "Vaunted"  </item>
+        <item> "Verisimilitude"  </item>
+        <item> "Veritable"  </item>
+        <item> "Vitriol"  </item>
+        <item> "Vitriolic"  </item>
+        <item> "Abysmal"  </item>
+        <item> "Altruism"  </item>
+        <item> "Amply"  </item>
+        <item> "Analogous"  </item>
+        <item> "Antedated"  </item>
+        <item> "Antiquated"  </item>
+        <item> "Aphorism"  </item>
+        <item> "Appreciable"  </item>
+        <item> "Apprehensive"  </item>
+        <item> "Archaic"  </item>
+        <item> "Ascendancy"  </item>
+        <item> "Ascribe"  </item>
+        <item> "Assail"  </item>
+        <item> "Assuage"  </item>
+        <item> "Augment"  </item>
+        <item> "Autonomously"  </item>
+        <item> "Behoove"  </item>
+        <item> "Besiege"  </item>
+        <item> "Besmirch"  </item>
+        <item> "Boorish"  </item>
+        <item> "Brusquely"  </item>
+        <item> "Buck"  </item>
+        <item> "Buttress"  </item>
+        <item> "Candidness"  </item>
+        <item> "Carping"  </item>
+        <item> "Cavalier"  </item>
+        <item> "Cerebral"  </item>
+        <item> "Champion"  </item>
+        <item> "Chivalrous"  </item>
+        <item> "Clemency"  </item>
+        <item> "Coalesce"  </item>
+        <item> "Cohesive"  </item>
+        <item> "Collusion"  </item>
+        <item> "Colossal"  </item>
+        <item> "Commendable"  </item>
+        <item> "Complacent"  </item>
+        <item> "Complementary"  </item>
+        <item> "Compound"  </item>
+        <item> "Conducive"  </item>
+        <item> "Conniving"  </item>
+        <item> "Constraint"  </item>
+        <item> "Contemptuous"  </item>
+        <item> "Conundrum"  </item>
+        <item> "Convivial"  </item>
+        <item> "Convoluted"  </item>
+
+    </string-array>
+
+    <string-array name="intermediate_translation">
+
+        <item> "To speak or express your opinion about something in a way that shows that you think you are always right"  </item>
+        <item> "A feeling or belief that something is going to happen"  </item>
+        <item> "The state of being first in importance"  </item>
+        <item> "The quality of a person who is completely honest"  </item>
+        <item> "A statement about what is going to happen in the future"  </item>
+        <item> "Boring verbosity"  </item>
+        <item> "To not allow (something)"  </item>
+        <item> "To try to persuade people to join a religion, cause, or group"  </item>
+        <item> "Careful about planning for the future and saving money for the future"  </item>
+        <item> "Silly or childish especially in a way that shows a lack of seriousness or good judgment"  </item>
+        <item> "Having great power or influence"  </item>
+        <item> "Very careful about behaving properly and doing things in a correct and accurate way"  </item>
+        <item> "To feel afraid and often to show your fear in a way that can be clearly seen"  </item>
+        <item> "A person skilled in telling short interesting stories"  </item>
+        <item> "An act or instance of making fun of someone in a good-natured way"  </item>
+        <item> "The development of friendlier relations between countries or groups of people who have been enemies"  </item>
+        <item> "(of air, especially that at high altitudes) of lower pressure than usual; thin."  </item>
+        <item> "A summary (think of recap)"  </item>
+        <item> "An angry statement in which you accuse or criticize a person who has accused or criticized you"  </item>
+        <item> "To break out or happen again"  </item>
+        <item> "Causing or deserving great fear or respect"  </item>
+        <item> "Something that is done to hurt or punish someone who has hurt you or done something bad to you"  </item>
+        <item> "Referring to sex in a rude but amusing way"  </item>
+        <item> "Having or showing an ability to understand difficult ideas and situations and to make good decisions"  </item>
+        <item> "Showing disrespect or scorn for someone or something in a humorous way"  </item>
+        <item> "Reluctant to draw attention to yourself"  </item>
+        <item> "An office that involves minimal duties"  </item>
+        <item> "An impolite or improper way of behaving"  </item>
+        <item> "A feeling of excessive concern"  </item>
+        <item> "Very irritable"  </item>
+        <item> "To cause (someone or something) to become dull, slow, etc."  </item>
+        <item> "Use of tricks especially to hide, avoid, or get something"  </item>
+        <item> "An amount that is too much or more than you need"  </item>
+        <item> "Done in a secret way"  </item>
+        <item> "Fearless daring"  </item>
+        <item> "Stormy or full of strong emotions (such as anger or excitement)"  </item>
+        <item> "Very strong, clear, and effective"  </item>
+        <item> "Ready and willing to fight or quarrel "  </item>
+        <item> "Very complicated and difficult to understand"  </item>
+        <item> "Someone new to a field or activity"  </item>
+        <item> "A feeling of being offended by what someone has said or done"  </item>
+        <item> "Not able to be doubted, attacked, or questioned"  </item>
+        <item> "Not easily upset : unusually calm in difficult situations"  </item>
+        <item> "Uncooperative, not willing to give up information"  </item>
+        <item> "Creating an unfavorable or neutral first impression"  </item>
+        <item> "Not favorable or advantageous"  </item>
+        <item> "Very generous"  </item>
+        <item> "(of theories etc.) incapable of being defended or justified"  </item>
+        <item> "Not confined or limited"  </item>
+        <item> "Not able to work, survive, or succeed."  </item>
+        <item> "Highly or widely praised or boasted about"  </item>
+        <item> "The quality of seeming real"  </item>
+        <item> "Truthfully, without a doubt"  </item>
+        <item> "Mean-spirited and venomous criticism or talk"  </item>
+        <item> "Harsh and angry words"  </item>
+        <item> "Extremely bad"  </item>
+        <item> "The quality of unselfish concern for the welfare of others"  </item>
+        <item> "More than adequate"  </item>
+        <item> "Similar in some way"  </item>
+        <item> "Come before (something) in date."  </item>
+        <item> "Old-fashioned; belonging to an earlier period in time"  </item>
+        <item> "A short instructive saying about a general truth"  </item>
+        <item> "Large enough to be noticed or measured"  </item>
+        <item> "Fearful expectation"  </item>
+        <item> "Old and no longer useful"  </item>
+        <item> "A position of power in which someone can control or influence other people"  </item>
+        <item> "Attribute or credit to"  </item>
+        <item> "To attack or criticize (someone or something) in a violent or angry way"  </item>
+        <item> "To make less painful, bad"  </item>
+        <item> "To increase the size or amount of something"  </item>
+        <item> "Having the power or right to govern itself"  </item>
+        <item> "To be one's duty or obligation"  </item>
+        <item> "To overwhelm (someone) with too many questions or requests for things"  </item>
+        <item> "Damage the good name and reputation of someone"  </item>
+        <item> "Bad-mannered, rude, or insensitive"  </item>
+        <item> "Talking or behaving in a very direct, brief, and unfriendly way"  </item>
+        <item> "Resist"  </item>
+        <item> "To make stronger or defensible"  </item>
+        <item> "The quality of being honest and straightforward in attitude and speech"  </item>
+        <item> "Persistently petty and unjustified criticism"  </item>
+        <item> "Having or showing no concern for something that is important or serious"  </item>
+        <item> "Involving intelligence rather than emotions or instinct"  </item>
+        <item> "Protect or fight for as a champion"  </item>
+        <item> "Displaying respect to members of the female sex"  </item>
+        <item> "A decision not to punish someone severely"  </item>
+        <item> "To come together to form one group or mass"  </item>
+        <item> "Well integrated, forming a united whole"  </item>
+        <item> "Secret cooperation for an illegal or dishonest purpose"  </item>
+        <item> "Very large or great"  </item>
+        <item> "Deserving praise and approval"  </item>
+        <item> "Satisfied with how things are and not wanting to change them"  </item>
+        <item> "Used of two things when each adds something to the other or helps to make the other better"  </item>
+        <item> "Make more intense, stronger, or more marked"  </item>
+        <item> "Making it easy, possible, or likely for something to happen or exist"  </item>
+        <item> "Acting in a dishonest way"  </item>
+        <item> "Something that limits or restricts someone or something"  </item>
+        <item> "Feeling or showing deep hatred or disapproval "  </item>
+        <item> "A confusing or difficult problem"  </item>
+        <item> "Friendly and making you feel welcome"  </item>
+        <item> "Very complicated and difficult to understand"  </item>
+
+
+    </string-array>
+
+    <string-array name="intermediate_grammar">
+
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+
+
+    </string-array>
+
+    <string-array name="intermediate_pronunciation">
+
+        <item> "Pon·tif·i·cate"  </item>
+        <item> "Pre·sen·ti·ment"  </item>
+        <item> "Pri·ma·cy"  </item>
+        <item> "Pro·bi·ty"  </item>
+        <item> "Prog·nos·ti·ca·tion"  </item>
+        <item> "Pro·lix"  </item>
+        <item> "Pro·scribe"  </item>
+        <item> "Pros·e·ly·tize"  </item>
+        <item> "Prov·i·dent"  </item>
+        <item> "Pu·er·ile"  </item>
+        <item> "Puis·sant"  </item>
+        <item> "Punc·til·i·ous"  </item>
+        <item> "Quail"  </item>
+        <item> "Ra·con·teur"  </item>
+        <item> "Rail·lery"  </item>
+        <item> "Rap·proche·ment"  </item>
+        <item> "Rar·e·fied"  </item>
+        <item> "Re·ca·pit·u·la·tion"  </item>
+        <item> "Re·crim·i·na·tion"  </item>
+        <item> "Re·cru·desce"  </item>
+        <item> "Re·doubt·able"  </item>
+        <item> "Re·pri·sal"  </item>
+        <item> "Rib·ald "  </item>
+        <item> "Sa·ga·cious"  </item>
+        <item> "Sar·don·ic"  </item>
+        <item> "Self-ef·fac·ing"  </item>
+        <item> "Si·ne·cure "  </item>
+        <item> "So·le·cism"  </item>
+        <item> "So·lic·i·tude"  </item>
+        <item> "Sple·net·ic"  </item>
+        <item> "Stul·ti·fy"  </item>
+        <item> "Sub·ter·fuge"  </item>
+        <item> "Sur·feit"  </item>
+        <item> "Sur·rep·ti·tious"  </item>
+        <item> "Te·mer·i·ty"  </item>
+        <item> "Tem·pes·tu·ous"  </item>
+        <item> "Tren·chant"  </item>
+        <item> "Tru·cu·lence"  </item>
+        <item> "Tur·gid"  </item>
+        <item> "Ty·ro"  </item>
+        <item> "Um·brage"  </item>
+        <item> "Un·as·sail·able"  </item>
+        <item> "Un·flap·pa·ble"  </item>
+        <item> "Un·forth·com·ing"  </item>
+        <item> "Un·pre·pos·sess·ing"  </item>
+        <item> "Un·pro·pi·tious"  </item>
+        <item> "Un·stint·ing "  </item>
+        <item> "Un·ten·a·ble"  </item>
+        <item> "Un·tram·meled"  </item>
+        <item> "Un·vi·a·ble"  </item>
+        <item> "Vaunt·ed "  </item>
+        <item> "Veri·si·mil·i·tude"  </item>
+        <item> "Ver·i·ta·ble"  </item>
+        <item> "Vit·ri·ol"  </item>
+        <item> "Vit·ri·ol·ic "  </item>
+        <item> "Abys·mal"  </item>
+        <item> "Al·tru·ism"  </item>
+        <item> "Am·ply"  </item>
+        <item> "Anal·o·gous"  </item>
+        <item> "An·te·dated"  </item>
+        <item> "An·ti·quat·ed"  </item>
+        <item> "Aph·o·rism"  </item>
+        <item> "Ap·pre·cia·ble"  </item>
+        <item> "Ap·pre·hen·sive"  </item>
+        <item> "Ar·cha·ic"  </item>
+        <item> "As·cen·dan·cy"  </item>
+        <item> "As·cribe"  </item>
+        <item> "As·sail"  </item>
+        <item> "As·suage"  </item>
+        <item> "Aug·ment"  </item>
+        <item> "Au·ton·o·mous"  </item>
+        <item> "Be·hooves"  </item>
+        <item> "Be·siege"  </item>
+        <item> "Be·smirch"  </item>
+        <item> "Boor·ish"  </item>
+        <item> "Brusquely"  </item>
+        <item> "Buck"  </item>
+        <item> "But·tress"  </item>
+        <item> "Cad·did·ness"  </item>
+        <item> "Carp·ing"  </item>
+        <item> "Cav·a·lier"  </item>
+        <item> "Ce·re·bral"  </item>
+        <item> "Cham·pi·on"  </item>
+        <item> "Chiv·al·rous"  </item>
+        <item> "Clem·en·cy"  </item>
+        <item> "Co·a·lesce"  </item>
+        <item> "Co·he·sive"  </item>
+        <item> "Col·lu·sion"  </item>
+        <item> "Co·los·sal"  </item>
+        <item> "Com·mend·able"  </item>
+        <item> "Com·pla·cent"  </item>
+        <item> "Com·ple·men·ta·ry"  </item>
+        <item> "Com·pound"  </item>
+        <item> "Con·du·cive"  </item>
+        <item> "Con·niv·ing"  </item>
+        <item> "Con·straint"  </item>
+        <item> "Con·temp·tu·ous"  </item>
+        <item> "Co·nun·drum"  </item>
+        <item> "Con·viv·ial"  </item>
+        <item> "Con·vo·lut·ed"  </item>
+
+
+    </string-array>
+
+    <string-array name="intermediate_example1">
+
+        <item> "Politicians like to pontificate about falling standards."  </item>
+        <item> "I had a presentiment that he represented a danger to me."  </item>
+        <item> "The government insists on the primacy of citizens' rights."  </item>
+        <item> "Her probity and integrity are beyond question."  </item>
+        <item> "His gloomy prognostications proved to be false."  </item>
+        <item> "With great prolixity, he began to talk about all the boring things anybody could imagine."  </item>
+        <item> "In some cultures, surgery is proscribed."  </item>
+        <item> "I assured him we didn't come here to proselytize."  </item>
+        <item> "It is possible to be provident without being mean"  </item>
+        <item> "I find his sense of humor rather puerile."  </item>
+        <item> "The young man has a puissant body."  </item>
+        <item> "He was punctilious about being ready and waiting in the entrance hall exactly on time."  </item>
+        <item> "When we have gold, we are in quail; when we have none, we are in danger."  </item>
+        <item> "His grandfather was a fine raconteur."  </item>
+        <item> "Luke had to put up with a lot of raillery from his sister the first time he asked a girl for a date."  </item>
+        <item> "I hope for a rapprochement between our two countries."  </item>
+        <item> "It's difficult to breathe in the rarefied air near the mountain's peak."  </item>
+        <item> "Chapter 9 provides a valuable recapitulation of the material already presented."  </item>
+        <item> "The discussion turned into a heated debate with recriminations flying back and forth."  </item>
+        <item> "These political movements recrudesce from time to time."  </item>
+        <item> "There is a new biography of the redoubtable Winston Churchill."  </item>
+        <item> "Enemy officers suffered harsh reprisals."  </item>
+        <item> "He loves entertaining his friends with ribald stories."  </item>
+        <item> "He is a sagacious businessman."  </item>
+        <item> "The movie is a sardonic look at modern life."  </item>
+        <item> "He was the most self-effacing of men - the last thing he would have relished was a eulogy."  </item>
+        <item> "He even had a job, a sinecure, more highly - paid than his old job had been."  </item>
+        <item> "The solecism of asking one's hosts how much something in their house cost them"  </item>
+        <item> "The solicitude was shown him by his neighbors after robbery touched him deeply."  </item>
+        <item> "The newspaper publisher's splenetic editorials often struck fear into local politicians"  </item>
+        <item> "The government has been stultified by bureaucracy."  </item>
+        <item> "Journalists often use subterfuge to obtain material for stories."  </item>
+        <item> "Ended up with a surfeit of volunteers who simply got in each other's way"  </item>
+        <item> "She had a surreptitious relationship with her employee."  </item>
+        <item> "He had the temerity to call me a liar!"  </item>
+        <item> "An order was restored to the court after the judge put a stop to the defendant's tempestuous outburst"  </item>
+        <item> "The frustrated student wrote a trenchant essay about the inedible lunchroom food. "  </item>
+        <item> "Beneath his suave, polished exterior lay the truculence of a common street thug"  </item>
+        <item> "He used to make extremely dull, turgid and frankly boring speeches."  </item>
+        <item> "The 53-year-old director was no tyro in turning millions of dollars into celluloid and possibly gold."  </item>
+        <item> "She took umbrage at my remarks about her hair."  </item>
+        <item> "She replied with what she thought was unassailable logic"  </item>
+        <item> "He has a reputation for being unflappable."  </item>
+        <item> "He was very unforthcoming about what had happened."  </item>
+        <item> "Though unprepossessing to look at, he is highly intelligent"  </item>
+        <item> "Off to an unpropitious start, it doesn’t seem if the business will make enough money to keep its doors open."  </item>
+        <item> "I can't speak too highly of the unstinting help I received."  </item>
+        <item> "I find your theory is untenable and it must be rejected."  </item>
+        <item> "She looks back with amazement at the untrammeled single life she enjoyed not so long ago.  —Paul Gray"  </item>
+        <item> "Once upon a time, solar power was not viewed as an unviable energy source. "  </item>
+        <item> "China likes to vaunt its military strength, intimidating its neighbors."  </item>
+        <item> "At the required level of visual verisimilitude, computer animation is costly."  </item>
+        <item> "Even this small house was a veritable palace compared to his tent."  </item>
+        <item> "His attack on the government was pure vitriol."  </item>
+        <item> "His vitriolic speech made a lot of people angry."  </item>
+        <item> "The movie’s plot was so abysmal the critic left the theater after five minutes."  </item>
+        <item> "She's not known for her altruism."  </item>
+        <item> "He amply fulfilled the weight of expectation that they had placed on him."  </item>
+        <item> "The national debt is analogous with private debt."  </item>
+        <item> "The hot weather antedated my departure for Beidaihe."  </item>
+        <item> "It will take many years to modernize these antiquated industries."  </item>
+        <item> "When decorating, remember the familiar aphorism, less is more."  </item>
+        <item> "With an appreciable increase in the workload, many employees left the company due to the excessive mandatory overtime."  </item>
+        <item> "We'd been a little apprehensive about their visit."  </item>
+        <item> "Because my archaic computer is no longer useful to me, I am giving it away for free."  </item>
+        <item> "Jim is an arrogant man who believes he has an ascendancy that allows him to order his wife around like a slave. "  </item>
+        <item> "The doctors tried to ascribe the baby’s condition to parental negligence, but tests showed that he had a rare virus."  </item>
+        <item> "When Rebecca saw her cousin coming over she knew he was about to assail her friends with embarrassing stories of when they were kids."  </item>
+        <item> "In an effort to assuage angry customers, the store issued everyone a full refund."  </item>
+        <item> "The general has decided to augment his forces by bringing in ten thousand additional soldiers."  </item>
+        <item> "The two early races proved that autonomous vehicles worked."  </item>
+        <item> "In the interest of establishing a good relationship with my neighbors, it would behoove me to go over to their houses and introduce myself. "  </item>
+        <item> "The journalists will besiege the police chief with questions about the prisoner’s escape."  </item>
+        <item> "Because Gail wanted her supervisor’s job, she did everything in her power to besmirch the woman’s character. "  </item>
+        <item> "While it’s true that boys will be boys, Spencer and Jason’s boorish behavior during the pep rally landed them in the principal’s office. "  </item>
+        <item> "In certain cultures, it is natural for single women to be brusque when approached by men they do not know."  </item>
+        <item> "You have to learn to buck the sales patter."  </item>
+        <item> "It was decided to buttress the crumbling walls."  </item>
+        <item> "This candidness can cause problems in their relationships with their peers or loved ones."  </item>
+        <item> "During the summer months, the carping old women sit on their porches and complain about the awful kids of today."  </item>
+        <item> "Because Ted lives a cavalier life and never thinks about his future, he won't have a lot of money to live off when he retires."  </item>
+        <item> "While Joyce relies strictly on her intuition, Anthony takes a more cerebral approach to solving problems."  </item>
+        <item> "She is a lawyer who champions children's rights."  </item>
+        <item> "Although James was angry with his wife, his chivalrous nature would not allow him to call her names."  </item>
+        <item> "Although the man had admitted to stealing from the government, the president still gave him clemency and released him from his sentence."  </item>
+        <item> "Olivia stared into the distance and concentrated, hoping that all her random thoughts would somehow coalesce into one brilliant idea."  </item>
+        <item> "The members of the small police department are a cohesive team because they share the same values."  </item>
+        <item> "The collusion between the two oil companies is being investigated by the justice department."  </item>
+        <item> "When the colossal catfish was placed on the scale, it registered at two hundred pounds."  </item>
+        <item> "It is not commendable to convince my daughter to take the wheel because she does not have a license to drive. "  </item>
+        <item> "To Lynn, having a Christmas card from her children would make her complacent enough."  </item>
+        <item> "These two aims are not always mutually complementary: at times they conflict."  </item>
+        <item> "If you take this action, it will only compound your problems."  </item>
+        <item> "The declining number of available positions are conducive for the highest unemployment rate in decades."  </item>
+        <item> "Because I knew how conniving my rival was, I suspected she was not at my birthday party to be kind."  </item>
+        <item> "I felt free to speak to her without constraint."  </item>
+        <item> "Because he was often in pain, my grandfather was a contemptuous old man who looked down upon practically everyone."  </item>
+        <item> "The government has spent hundreds of millions of dollars trying to unearth a solution to the fuel conundrum."  </item>
+        <item> "Even though churches are supposed to be welcoming places of worship, the church near my apartment building is not convivial to new members."  </item>
+        <item> "Even though my brother told my parents a convoluted lie, they were still able to see the truth in his tale. "  </item>
+
+    </string-array>
+
+    <string-array name="intermediate_example2">
+
+        <item> "We had to listen to her pontificate about the best way to raise children."  </item>
+        <item> "She had a presentiment of what might lie ahead."  </item>
+        <item> "This college emphasizes the primacy of teaching over research."  </item>
+        <item> "Probity and purity will command respect everywhere."  </item>
+        <item> "At the sight of the brooding mansion, her prognostications of ill fortune grew stronger"  </item>
+        <item> "You see? How prolixity she is. Eating, eating, eating, from time to time, always eating. I hate it!"  </item>
+        <item> "The Broadcasting Act allows ministers to proscribe any channel that offends against good taste and decency."  </item>
+        <item> "Davis wanted to share his concept and proselytize his ideas."  </item>
+        <item> "Her provident measures kept us safe while we waited out the hurricane"  </item>
+        <item> "She was tired of answering these puerile questions."  </item>
+        <item> "The Greeks are still puissant players in world shipping."  </item>
+        <item> "Old-money aristocrats with a punctilious sense of propriety"  </item>
+        <item> "Don't quail pressure, for pressure is what turns rough stones into diamonds."  </item>
+        <item> "He spoke eight languages and was a noted raconteur."  </item>
+        <item> "He was gifted, on occasion, with a gentle raillery, which almost always concealed a serious meaning."  </item>
+        <item> "There're signs of rapprochement between George and his son."  </item>
+        <item> "Climbers may experience difficulty breathing in the rarefied air at high altitudes."  </item>
+        <item> "The first is simply a recapitulation of what we have already discussed."  </item>
+        <item> "The meeting ended with bitterness and recrimination."  </item>
+        <item> "The epidemic recrudesced after a short period of time."  </item>
+        <item> "His next opponent, the reigning champion, would be by far the most redoubtable adversary the young boxer had ever faced"  </item>
+        <item> "The allies threatened economic reprisals against the invading country."  </item>
+        <item> "Some of the movie's most ribald, and thus funniest, scenes were cut for showing on broadcast television"  </item>
+        <item> "The sagacious minister offered what he considered a rather clever explanation."  </item>
+        <item> "She gave him a sardonic smile."  </item>
+        <item> "He had a clear scientific mind but was self-effacing, modest, and a man of few words."  </item>
+        <item> "Political sinecures for the supporters of ministers"  </item>
+        <item> "When people say, "I looked it up on Google," they are committing a solecism."  </item>
+        <item> "I was touched by his solicitude for the boy."  </item>
+        <item> "She was splenetic when she was unhappy."  </item>
+        <item> "Mr. Taylor's present behavior stultifies his previous efforts."  </item>
+        <item> "He had a sense of subterfuge that was often nearly paralyzing."  </item>
+        <item> "Indigestion can be brought on by a surfeit of rich food."  </item>
+        <item> "A private investigator adept at taking surreptitious pictures of adulterous couples"  </item>
+        <item> "He had the temerity to ask for higher wages after only a day's work."  </item>
+        <item> "In terms of social change, the 1960s are generally considered the most tempestuous decade in recent American history"  </item>
+        <item> "Because the reporter made a trenchant comment on the president’s policies, he was banned from all presidential events."  </item>
+        <item> "One day, it might even suit the Kremlin to encourage this truculence."  </item>
+        <item> "The rest of the arts scene looks increasingly turgid by comparison."  </item>
+        <item> "Most of the people in the class were tyros like me."  </item>
+        <item> "You don't think she'll take umbrage if she isn't invited to the wedding, do you?"  </item>
+        <item> "The result gives Walsall Kipping an unassailable lead with one round of matches left."  </item>
+        <item> "Beneath his smart, generous, unflappable exterior lurks massive insecurity."  </item>
+        <item> "She was unforthcoming about her past."  </item>
+        <item> "Despite his unprepossessing appearance, he was very popular with women."  </item>
+        <item> "The unpropitious decision was made to quickly and will probably with a loss of the investment."  </item>
+        <item> "She will be remembered for her selfless/unstinting devotion to the cause."  </item>
+        <item> "His position had become untenable and he was forced to resign."  </item>
+        <item> "When his schoolmate made the last goal, the boy gave out with an untrammeled yell."  </item>
+        <item> "If the project is unviable, there is no reason for us to consider it."  </item>
+        <item> "The country's vaunted educational system is not as good as once thought."  </item>
+        <item> "These flower illustrations show the artist's concern for verisimilitude."  </item>
+        <item> "My garden had become a veritable jungle by the time I came back from holiday."  </item>
+        <item> "The vitriol he threw at members of the press knew no bounds."  </item>
+        <item> "The newspaper launched a vitriolic attack on the president."  </item>
+        <item> "There are millions of unemployed people in this abysmal job market."  </item>
+        <item> "Politicians are not necessarily motivated by pure altruism."  </item>
+        <item> "His moral conduct is amply certificated."  </item>
+        <item> "We couldn’t decide between the two tiles because they were analogous to one another."  </item>
+        <item> "That debate antedated the disclosure of the contents of the present documents."  </item>
+        <item> "He claims that the laws are antiquated and have no contemporary relevance."  </item>
+        <item> "The Olympics has another aphorism, " the most important thing is to participate."  </item>
+        <item> "The increase in salary will be appreciable."  </item>
+        <item> "With recent job cuts, Kate is apprehensive about losing her job."  </item>
+        <item> "My mother has an archaic mindset and does not believe women should work outside the home."  </item>
+        <item> "Wealthy people believe they have an ascendancy that gives them the right to criticize the lifestyles of poor people."  </item>
+        <item> "Michael desperately wanted to ascribe blame to someone else for the damage to the fender, but ultimately he accepted the responsibility."  </item>
+        <item> "Someone hacked into my computer and now all kinds of junk email and spam constantly assail my inbox."  </item>
+        <item> "While smoking may assuage stress, it will upset your overall health."  </item>
+        <item> "If you augment the image too much, the people in the photo will appear blurry."  </item>
+        <item> "Native American nations are regarded as autonomous in many respects and thus not subject to a number of state and local laws."  </item>
+        <item> "Since my grandmother is eighty years old and has a weak immune system, it would behoove her to get a flu shot."  </item>
+        <item> "The homeless people will often besiege tourists with their pleas for money."  </item>
+        <item> "The baseball star claimed he had never taken steroids and insisted the accusation was an attempt by an angry reporter to besmirch his name."  </item>
+        <item> "The comedian’s jokes were so vulgar and boorish that the only ones left in the audience were those who were too drunk to be offended."  </item>
+        <item> "The salesgirl’s brusque manner made me change my mind about shopping in the store. "  </item>
+        <item> "They are determined to buck pressure to change the law."  </item>
+        <item> "You need more facts to buttress up your argument."  </item>
+        <item> "He's also well-liked by his teammates as the media, in particular for his candidness."  </item>
+        <item> "The troubled teenager ran away from home because he was tired of listening to carping comments from his mother."  </item>
+        <item> "Since Alan had a cavalier attitude when he proposed to me, I did not take his proposal seriously."  </item>
+        <item> "Cecil Phillips thrived on the cerebral challenge of cracking Soviet codes."  </item>
+        <item> "Our senator championed the idea of lowering taxes."  </item>
+        <item> "When the chivalrous man politely asked me to dance, I immediately accepted his invitation."  </item>
+        <item> "Because she was dying of a terminal illness, the death row inmate received clemency and got to spend her last few days with her family."  </item>
+        <item> "Even though she has a multiple personality disorder, there are times when all the characteristics coalesce and we get a glimpse of the true Eva."  </item>
+        <item> "After six weeks of training together, our group bonded and became quite cohesive."  </item>
+        <item> "Before the collusion was exposed, the butler and the housekeeper had stolen over fifty thousand dollars from their employer."  </item>
+        <item> "Without a forklift, the workers won't be able to move the colossal object from the dock."  </item>
+        <item> "While commendable for what it tries to accomplish, the lunch program still must be terminated because it is too limited in scope."  </item>
+        <item> "One clueless investor got too complacent with the financial risks of funding a start-up company."  </item>
+        <item> "Two complementary exhibitions are on show at the Africa Centre."  </item>
+        <item> "Her character was compounded in equal parts of meanness and generosity."  </item>
+        <item> "Alcoholic parents are not conducive to a stable environment for the children. "  </item>
+        <item> "Because the spoiled girl really wanted to be homecoming queen, she asked her conniving girlfriends to manipulate the ballot box."  </item>
+        <item> "The children showed a little constraint in the presence of the new teacher."  </item>
+        <item> "Since my husband was not born in America, my father acts in a contemptuous manner towards him."  </item>
+        <item> "When I am faced with a conundrum, I often ask my friends for advice. "  </item>
+        <item> "If you were more convivial to your employees, they would probably stop quitting their jobs."  </item>
+        <item> "Because the medical procedure is a convoluted process, it takes a very long time to complete."  </item>
+
+
+    </string-array>
+
+    <string-array name="intermediate_example3">
+
+        <item> "To pontificate is to talk in a way that shows you think that you are always right no matter what. If you are arguing about something with your friend that you know nothing about, you are pontificating."  </item>
+        <item> "Presentiment when you feel like something is going to happen like some danger, rain, or an old friend visit."  </item>
+        <item> "If something is primacy, it is the most important. For your primacy thing to do on Sunday might be binge-watching your favorite TV shows all day."  </item>
+        <item> "When you want to say that someone is utterly honest use probity. Someone with great probity would never lie, harm, or do any bad things to people. A person with great probity would be Nelson Mandela."  </item>
+        <item> "A prognostication is a prediction about future. If your doctor makes a prognostication about your fever going away by next week, he is probably right."  </item>
+        <item> "When someone has got prolixity, they are really boring. It's not fun talking to someone who has prolixity. If you have that you need to learn how to be interesting."  </item>
+        <item> "To proscribe something means to not allow or forbid it. Your mother might proscribe you from going outside at night."  </item>
+        <item> "To proselytize is to convince someone to change their religion, beliefs, or ideas. If you and your friend are supporting two different football teams. But your friend keeps trying to convince you that his team is better than yours. He is proselytizing you."  </item>
+        <item> "Provident is someone who plans for the future carefully or saves money for the future. Buying a big flat screen TV just before the World Cup? Or do you save money just in case of rainy days? Then you are a provident person."  </item>
+        <item> "When someone or something is puerile it is often childish and lacks seriousness. Your mother might find your dad's jokes puerile that he tells at the dinner table."  </item>
+        <item> "Puissant is something or someone who is powerful or have great influence. For example, puissant can be a smartphone, president or a famous celebrity, they all are powerful and have great influence over our lives."  </item>
+        <item> "Punctilious people are perfect in an act or behave because they pay attention to details. They are the people who come well dressed to the party and never creates an awkward situation."  </item>
+        <item> "If you quail, you show your fear in a way that is visible in your face. You might quail in fear when the doctor says you have to take an injection instead of pills."  </item>
+        <item> "Raconteur is someone who is amazing at telling stories. For example, your grandparents, you can't stop listening to it when they are telling a story."  </item>
+        <item> "When you are making fun or teasing someone that wouldn't cause any offense, it's raillery. The raillery between good friends or siblings might include laughter and teasing, or a joking banter back and forth."  </item>
+        <item> "Rapprochement is the reestablishment of good relation between friends, spouses, groups or two countries. When two friends get together after a long time not talking to each other because of a fight or disagreement, it can be called rapprochement."  </item>
+        <item> "Rarefied describe the air in high elevations that has less oxygen, like the rarefied air that can be challenging to mountain climbers."  </item>
+        <item> "A recapitulation is a short summary. At the end of your presentation, you might want to give a recapitulation to make sure everyone understood your points."  </item>
+        <item> "When you criticize someone for doing something and they criticize you back. It's recrimination."  </item>
+        <item> "To recrudesce means to happen again. Your bad grades in math might recrudesce if you are not serious about it like before."  </item>
+        <item> "Redoubtable describes someone who deserves great fear or respect. Despite his intense workouts, the boxer was no match for his redoubtable competitor who held several title belts."  </item>
+        <item> "When someone hurts you and you hurt them back that's called Reprisal. It hurts when you find out your younger sibling ate all of your cookies. You might take reprisal by eating her cookies next time."  </item>
+        <item> "If someone constantly makes dirty sexual jokes in a way that's really funny. That someone is definitely a ribald person."  </item>
+        <item> "Sagacious describes someone who is really wise and insightful, for example, an old man. When you have many problems in your life, go to your sagacious grandparents. They will always have solutions to all of your problems."  </item>
+        <item> "If someone is mocking you in a humorous way, it's called being sardonic. If you want to become a comedian you have to be extremely sardonic."  </item>
+        <item> "If someone is self-effacing they don't like to draw any attention or praise. For example, if you cleaned your room also done all of your homework but you don't go around telling your siblings about that, you are a pretty self-effacing person."  </item>
+        <item> "If you have a comfortable job where you don't have to work much. Then you have a sinecure. If your father owns a company, he might give you a sinecure."  </item>
+        <item> "Ever laughed loudly at the movie theater? started eating before everyone served? Forgot your wife's birthday? If yes then you are committing solecism."  </item>
+        <item> "Solicitude is a concern that someone feels about someone's health, happiness, etc. When you are sick your parents may express solicitude by staying up all night and taking care of you."  </item>
+        <item> "When someone is very angry and annoyed, they are splenetic. Your mother might be splenetic when she realizes you didn't do any of your homework."  </item>
+        <item> "When something stultifies you, it causes you to lose spirit, excitement, or pleasure. Like when you play a video game for the first time, you are really excited about it but as you play the game for hours and hours the fun stultifies."  </item>
+        <item> "Subterfuge is the use of tricks specially to hide, avoid or a dishonest way to get something. Pinocchio’s lies and subterfuge caused his nose to grow longer and longer."  </item>
+        <item> "Surfeit is when you have too much of something. You may have to stay up late if you have a surfeit of homework to do."  </item>
+        <item> "When something is done in a surreptitious way, it's done secretly. You may have to be a little bit surreptitious, if you are going to be in the kitchen looking for food at 3 am in the morning."  </item>
+        <item> "Temerity is when you do something daringly without the fear of the danger or punishment, especially in a foolish way. For example, if you have the temerity to talk back to your mother, she might ground you for a whole week."  </item>
+        <item> "You can use tempestuous to describe anything stormy or furious. A tempestuous argument might consist of a lot of angry name calling and yelling. A relationship or weather can also be tempestuous."  </item>
+        <item> "If a person is trenchant, they are very smart in the way they think or talk. And if something is trenchant it's very strong, clear, and effective. For example, although the movie’s plot is exciting, the dialogue is boring and needs to be polished until it is more trenchant."  </item>
+        <item> "Truculence is showing a violent aggression. If you get into fights a lot, you may be accused of truculence. If that is true you better off taking anger management classes."  </item>
+        <item> "If something is difficult to understand it is turgid. For example, while learning new vocabularies some words might be turgid than others."  </item>
+        <item> "A tyro is someone who just started to learn or do something, a beginner or a new recruit. If you just starting to learn violin, you might not still play it well because you are a tyro."  </item>
+        <item> "If you take umbrage at something, you find it very offensive or insulting, it probably hurts your feelings and makes you angry."  </item>
+        <item> "When something is unassailable, it cannot be doubted, attacked, defeated, or questioned. When a soccer team is leading the game by two goals and it's almost 90 minutes of the game, they have an unassailable lead."  </item>
+        <item> "When someone is very calm and relaxed in stressful situations, they are unflappable. You have to be unflappable when working in highly-pressured environments like managing a corporate business."  </item>
+        <item> "Use the word unforthcoming to describe things that someone doesn't want to tell you about. Someone might be unforthcoming about their past, something they have done or, some information."  </item>
+        <item> "If you find someone or something unprepossessing, you don't find them very impressive or attractive at first sight. Some people might come off as unprepossessing, but they become increasingly interesting after you start talking to them."  </item>
+        <item> "When something is unpropitious, it's not favorable or advantageous. For example, wearing a fur coat on a sunny day might be considered unpropitious."  </item>
+        <item> "Use the word unstinting to describe when someone gives something (such as praise or support) in a very strong and generous way. Your teacher might give you an unstinting praise when you get an A+ on your test."  </item>
+        <item> "Untenable is something that cannot be defended or justified. If your disagreement with your mother puts you in an untenable position, you better off accepting your mistake and move on."  </item>
+        <item> "If you want to describe something completely free and unrestricted, use the word untrammeled. Don't limit yourself by other people's expectations and opinions. Go chase your dreams, travel all around the world and live an untrammeled life."  </item>
+        <item> "If something has no chance of being succeeded or developed, call it unviable. Without studying your plan to get an A+ on your test is an unviable plan."  </item>
+        <item> "If someone is vaunting about something, they are bragging, boasting, and exaggerating about how great something is. Your best friend Jeff might vaunt his good looks when he goes out on a date."  </item>
+        <item> "When something is verisimilitude, it appears real. Being sick is still a verisimilitude reason to not go to school without getting punished."  </item>
+        <item> "To describe something that is true or real, use the word veritable. You eating too much chocolate might be considered a veritable addiction."  </item>
+        <item> "Vitriol is very mean and bad criticism. Every time Sara gets upset, the mean-spirited woman lets vitriol flow from her mouth."  </item>
+        <item> "When someone is speaking in a mean way that hurts someone's feelings and makes them angry, It's vitriolic. My grandmother thinks metal is the most vitriolic music to ever exist, saying that it sounds purely evil."  </item>
+        <item> "If you want to describe something that is unimaginably bad, then call it abysmal. If you don't study for the test, you are going to earn an abysmal score on the exam."  </item>
+        <item> "Altruism refers to feelings or behaviors that show an unselfish concern for other people. If you see a stranger getting beaten up on the playground and you rush in to rescue them, you have done something unselfish to help another person, otherwise known as an act of altruism."  </item>
+        <item> "When you have something that is more than enough, then call it amply. No matter how much you eat, there is always amply space in your stomach for a little dessert."  </item>
+        <item> "When two or more things look similar, you can say they are analogous. While copying homework you might want to change it up a bit, so it doesn't look analogous."  </item>
+        <item> "When things antedate something else, they come before it or happen earlier than it does. Did the chicken antedate the egg or did the egg antedate the chicken?"  </item>
+        <item> "When something is so old that it is no longer useful, then call it antiquated. Unfortunately, the practice of mailing handwritten letters seems to have become quite antiquated."  </item>
+        <item> "Aphorism is a short phrase that expresses a true or wise idea. The popular aphorism gives advice in a manner that is both witty and concise, such as “If you want a thing done well, do it yourself.” ― Napoléon Bonaparte"  </item>
+        <item> "Use the adjective appreciable when there is a difference large enough to be noticed or measured. For example, there is an appreciable difference between listening to music at a concert and listening to music on your iPod."  </item>
+        <item> "When you have fear or anxiety about something bad is going to happen in the future, for example about a math test or job interview, you are being apprehensive."  </item>
+        <item> "To describe something that is old and no longer useful, use the adjective archaic. The original Ford Model T car is considered archaic when compared to modern vehicles."  </item>
+        <item> "When you have ascendancy over someone else, you are more powerful than them. If you have two siblings one is older than you and another younger than you. You are more likely to have ascendancy over your younger sibling than your elder sibling, got it?"  </item>
+        <item> "The verb ascribe means to give credit to. If you got a F on your math test, you might want to ascribe that to not studying enough."  </item>
+        <item> "To assail means to attack or assault someone, whether it's physical or verbal. Your boss might assail you if you come to work late, or for example, When I was a child, I had fears of monsters under my bed would assail me if I didn’t keep the light turned on."  </item>
+        <item> "When you try to assuage a bad feeling or circumstance, you try to make it away or make it less painful. You may try to assuage your loneliness by playing games and watching movies."  </item>
+        <item> "To augment is to increase the size of something, or make something bigger, better, stronger. If you want to augment your income, you may want to think about getting a second job."  </item>
+        <item> "When something functions autonomously they can function separately or independently. Teenagers should be able to live their lives autonomously and make their own decisions in preparation for their lives as adults."  </item>
+        <item> "To behoove someone to do something is to make it necessary, for their own good or others. For example, I told my daughter if she wanted to see an increase in her allowance it would behoove her to complete her chores in a timely manner."  </item>
+        <item> "To besiege means to overwhelm someone with too many questions or requests. For example, on Black Friday, customers will besiege store employees with thousands of product requests."  </item>
+        <item> "To besmirch means to cause harm or damage to the reputation of someone or something. For example, although James never meant to besmirch his wealthy family’s name, he did tarnish their reputation when he got arrested."  </item>
+        <item> "Boorish is someone who is bad-mannered, rude, or insensitive. For example, whenever we find out that our boorish neighbor is going to have a cookout, we think up excuses to be away from home."  </item>
+        <item> "When someone behaves brusquely, they talk or behave in a very direct, brief, and unfriendly way. For example, even though my doctor has been brusque with me at times, I still like him because he is generally a nice person."  </item>
+        <item> "Buck means to resist. For example, I can never buck temptation/chocolate/the urge to laugh."  </item>
+        <item> "When you buttress something, like an argument, system, or wall. It means to support and strengthen them. for example, to buttress her lecture, Sara prepared a PowerPoint presentation of fifty slides."  </item>
+        <item> "Candidness is the quality of being honest and straightforward in attitude and speech. Many people argue that Michelle Obama's candidness led many women voters to feel they had more in common with her than Hillary Clinton."  </item>
+        <item> "Carping is non-stop petty and unjustified criticism. For example, my carping mother-in-law is constantly criticizing my housekeeping skills."  </item>
+        <item> "Use the adjective cavalier to describe an attitude or manner that shows no concern for something that is important or serious. For example, Bryan will regret his cavalier attitude about studying when he fails to graduate on time."  </item>
+        <item> "A cerebral person makes decisions using his/her intelligence rather than emotions. Cerebral things are intellectual and not emotional. For example, Larry has always enjoyed studying cerebral subjects such as philosophy, world literature, humanities, and statistics."  </item>
+        <item> "To champion is to fight or support someone, belief, cause, etc. For example, my cousin is a lawyer who champions women's rights."  </item>
+        <item> "A man who behaves in an honorable or police way especially toward women can be described as chivalrous. For example, my chivalrous husband always opens doors for me."  </item>
+        <item> "Clemency is a kind or merciful treatment of someone who could be given harsh punishment. For example, my husband is always quick to give our daughter his forgiveness and clemency when she misbehaves."  </item>
+        <item> "At first, the artist’s canvas just looked like a mass of random splotches of color, but with a few brushstrokes, he made them coalesce into a beautiful landscape right before our eyes. Coalesce is when different elements of something join together and become one."  </item>
+        <item> "Use the word cohesive when you want to say, two or more things are closely united. For example, to make perfect pie dough, you must mix the ingredients until they are cohesive."  </item>
+        <item> "If someone makes secret agreements with someone for an illegal or dishonest purpose. For example, under the collusion between the crooked cops and the drug dealers, the officers receive fifteen percent of the drug profits."  </item>
+        <item> "When something is really large or great, you can describe it as colossal. The new stadium is colossal in size and can hold nearly one hundred thousand people."  </item>
+        <item> "If something is commendable it deserves praise and approval. For example, I find it commendable that the department store would agree to accept returned merchandise, 3 months after it was purchased."  </item>
+        <item> "When someone is complacent they are overly content meaning they are satisfied with how things are. For example, a slice of pizza does little to curb my hunger, but four slices would make me complacent."  </item>
+        <item> "Complementary things are different from each other but when they are added together, it somehow completes or enhances the qualities of each other. For example, if your father is complementary to your mother, they make a great couple."  </item>
+        <item> "To compound a something such as a problem or error means to make it worse. It's like putting water on a grease fire. His financial problems were compounded when he unexpectedly lost his job."  </item>
+        <item> "Conducive means to making something easy, possible, or likely for something to happen or exist. For example, daylight is highly conducive to good plant growth."  </item>
+        <item> "Someone conniving is sneaky and up to no good, someone who acts in a dishonest way. For example, Alan's wife is a conniving woman who only married him for his money."  </item>
+        <item> "A constraint is a limit or restriction. For example, traffic makes me late to work, placing a constraint on my time."  </item>
+        <item> "When you insult someone in a hateful way, you are being contemptuous. For example, the diva was contemptuous of everyone who could not afford to sit in the first-class cabin of the airplane."  </item>
+        <item> "A conundrum is a confusing or difficult problem that seems to have no solution. Although the mechanic tried to identify the conundrum with the car, he was unable to pinpoint the issue."  </item>
+        <item> "Use the word convivial to describe something or someone friendly and making you feel welcome. If you were more convivial to your employees, they would probably stop quitting their jobs."  </item>
+        <item> "If something is convoluted, it's very complicated and difficult to understand. For example, although Janice spoke slowly, I found it difficult to understand her convoluted story."  </item>
+
+    </string-array>
+
+</resources>
