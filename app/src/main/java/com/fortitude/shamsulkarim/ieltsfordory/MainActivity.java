@@ -16,10 +16,7 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.widget.ImageView;
 import android.widget.Toast;
-
 import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.profile_fragment;
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.database.ChildEventListener;
@@ -67,7 +64,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
     int cb;
     public static String practice;
     FirebaseAuth firebaseAuth = FirebaseAuth.getInstance();
-    private PublisherInterstitialAd mPublisherInterstitialAd;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

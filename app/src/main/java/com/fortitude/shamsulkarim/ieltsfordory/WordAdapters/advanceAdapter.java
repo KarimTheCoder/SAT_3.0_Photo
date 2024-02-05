@@ -15,8 +15,6 @@ import android.widget.TextView;
 import com.fortitude.shamsulkarim.ieltsfordory.AdvancedWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.Word;
-import com.google.android.gms.ads.NativeExpressAdView;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -214,19 +212,11 @@ public class advanceAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
 
                 NativeExpressAdViewHolder nativeExpressHolder =
                         (NativeExpressAdViewHolder) holder;
-                NativeExpressAdView adView =
-                        (NativeExpressAdView) words.get(position);
                 ViewGroup adCardView = (ViewGroup) nativeExpressHolder.itemView;
 
                 if (adCardView.getChildCount() > 0) {
                     adCardView.removeAllViews();
                 }
-                if (adView.getParent() != null) {
-                    ((ViewGroup) adView.getParent()).removeView(adView);
-                }
-
-                // Add the Native Express ad to the native express ad view.
-                adCardView.addView(adView);
 
 
         }

@@ -8,11 +8,6 @@ import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.view.Window;
 import android.view.WindowManager;
-
-
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -23,7 +18,6 @@ public class SplashScreen extends AppCompatActivity {
     private BeginnerWordDatabase beginnerDatabase;
     private IntermediatewordDatabase intermediateDatabase;
     private AdvancedWordDatabase advanceDatabase;
-    private PublisherInterstitialAd mPublisherInterstitialAd;
 
     private SharedPreferences sp;
     private int cb;

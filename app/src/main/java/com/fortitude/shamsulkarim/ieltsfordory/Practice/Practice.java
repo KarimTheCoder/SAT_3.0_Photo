@@ -33,11 +33,8 @@ import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.Word;
 import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.NewTrainRecyclerView;
 import com.github.clans.fab.FloatingActionButton;
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
 import com.muddzdev.styleabletoastlibrary.StyleableToast;
 import com.yarolegovich.lovelydialog.LovelyStandardDialog;
-
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -90,7 +87,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
     // DATABASE
     private List<String> bWord,aWord,iWord;
     private List<Integer> bWordDatabasePosition, aWordDatabasePosition, iWordDatabasePosition;
-    private PublisherInterstitialAd mPublisherInterstitialAd;
     private boolean isAdShown1 = false;
     //----------------------
 
@@ -142,12 +138,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
             mistakeCollector[i] = 0;
 
         }
-//
-        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3063756895");
-        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
-
-
 
     }
     //----------------------------------------------------------------------------------------------
@@ -1205,26 +1195,5 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
 
     }
 
-    private Boolean showInterstitialAd(Boolean isAdShown){
 
-        if(mPublisherInterstitialAd.isLoaded()){
-
-
-
-            if( isAdShown == false){
-
-                //if( cb != 1){
-
-                    mPublisherInterstitialAd.show();
-               // }
-
-
-
-                isAdShown = true;
-            }
-
-
-        }
-        return isAdShown;
-    }
 }

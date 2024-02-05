@@ -20,8 +20,6 @@ import android.view.WindowManager;
 
 import com.github.clans.fab.FloatingActionButton;
 import com.google.android.gms.ads.AdListener;
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.database.DatabaseReference;
@@ -49,7 +47,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
     int cb;
 
     SharedPreferences sp;
-    private PublisherInterstitialAd mPublisherInterstitialAd;
 
     // firebase
     DatabaseReference ref;
@@ -128,44 +125,14 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
 
 
-        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3063756895");
-        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
 
 
 
 
-                mPublisherInterstitialAd.setAdListener(new AdListener() {
-            @Override
-            public void onAdLoaded() {
-                // Code to be executed when an ad finishes loading.
-               // if( cb != 1){
 
-                    mPublisherInterstitialAd.show();
-              // }
 
-            }
 
-            @Override
-            public void onAdFailedToLoad(int errorCode) {
-                // Code to be executed when an ad request fails.
-            }
 
-            @Override
-            public void onAdOpened() {
-                // Code to be executed when the ad is displayed.
-            }
-
-            @Override
-            public void onAdLeftApplication() {
-                // Code to be executed when the user has left the app.
-            }
-
-            @Override
-            public void onAdClosed() {
-                // Code to be executed when when the interstitial ad is closed.
-            }
-        });
         // firebase
 
         firebaseDatabase = FirebaseDatabase.getInstance();

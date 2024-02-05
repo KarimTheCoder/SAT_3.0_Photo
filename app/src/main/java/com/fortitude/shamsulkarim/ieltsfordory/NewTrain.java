@@ -26,8 +26,6 @@ import android.widget.TextView;
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.NewTrainRecyclerView;
 import com.github.clans.fab.FloatingActionButton;
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
 import com.muddzdev.styleabletoastlibrary.StyleableToast;
 import com.yarolegovich.lovelydialog.LovelyStandardDialog;
 import java.util.ArrayList;
@@ -75,7 +73,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
     private boolean progress = false;
     private int totalMistakeCount, totalCorrects;
     private boolean soundState = true;
-    private PublisherInterstitialAd mPublisherInterstitialAd;
     private int cb;
     private boolean isAdShown1 = false;
    // private MediaPlayer pronounceAudio;
@@ -121,11 +118,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
 
         }
-
-
-        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3063756895");
-        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
 
 
 
@@ -1121,28 +1113,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
     }
 
-    private Boolean showInterstitialAd(Boolean isAdShown){
-
-        if(mPublisherInterstitialAd.isLoaded()){
-
-
-
-            if( isAdShown == false){
-
-                //if( cb != 1){
-
-                    mPublisherInterstitialAd.show();
-               // }
-
-
-
-                isAdShown = true;
-            }
-
-
-        }
-        return isAdShown;
-    }
 
 
     private int getMostMistakenWord(int[] list){
