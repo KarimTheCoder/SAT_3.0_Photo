@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.zurche:plain-pie:v0.2.4@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/475feed6744482eddbf676c9438a4845/transformed/plain-pie-v0.2.4/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/475feed6744482eddbf676c9438a4845/transformed/plain-pie-v0.2.4/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/475feed6744482eddbf676c9438a4845/transformed/plain-pie-v0.2.4/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/37e05d723bdbd33511c0d64e45675a1a/transformed/jetified-plain-pie-v0.2.4/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/37e05d723bdbd33511c0d64e45675a1a/transformed/jetified-plain-pie-v0.2.4/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/37e05d723bdbd33511c0d64e45675a1a/transformed/jetified-plain-pie-v0.2.4/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

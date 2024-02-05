@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: io.fabric.sdk.android:fabric:1.4.8@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/3d217edf57eadd027c4018a90ecfc891/transformed/fabric-1.4.8/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/3d217edf57eadd027c4018a90ecfc891/transformed/fabric-1.4.8/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/fafe5ba35e802afd0c33b17dcfd2a44a/transformed/jetified-fabric-1.4.8/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/fafe5ba35e802afd0c33b17dcfd2a44a/transformed/jetified-fabric-1.4.8/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
