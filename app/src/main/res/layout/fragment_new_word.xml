@@ -77,8 +77,7 @@
         android:layout_width="match_parent"
         android:layout_height="3dp"
         android:background="@drawable/dropshadow"
-        android:layout_below="@id/word_toolbar"
-        android:id="@+id/view17"></View>
+        android:layout_below="@id/word_toolbar"></View>
 
     <View
         android:id="@+id/bottom"

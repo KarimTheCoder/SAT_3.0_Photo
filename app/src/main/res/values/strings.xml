@@ -2,15 +2,8 @@
     <string name="app_name">SAT Vocabulary</string>
 
     <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="title_activity_practice_finished">PracticeFinishedActivity</string>
     <string name="noInternet">No internet connection. Cannot load the image</string>
-    <string name="waitingForImage">Waiting for the image to load...</string>
-    <string name="buyapptitle">GO PRO! \nACHIEVE MORE!</string>
-    <string name="buyappfeatures">Instant photo load\nNo ads\nFull offline</string>
-    <string name="removeAds">FUND THE APP\nBY REMOVING ADS</string>
-    <string name="whyremove">We need your help for further development of the app</string>
-    <string name="weakWord">WEAK\nWORD</string>
+    <string name="waitingForImage">Waiting for the image to load…</string>
     <string name="rate_string">If you are enjoying this app, please give us a rating, it will help us a lot.</string>
     <string name="default_web_client_id">000</string>
 

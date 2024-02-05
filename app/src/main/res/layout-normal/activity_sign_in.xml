@@ -2,7 +2,6 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/activity_sign_in"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#0baed1"
@@ -82,7 +81,6 @@
         android:text="Hope you have a great learning experience"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:id="@+id/textView7"
         app:layout_constraintRight_toRightOf="@+id/textView2"
         app:layout_constraintLeft_toLeftOf="@+id/textView2"
         android:layout_marginTop="8dp"
@@ -92,7 +90,6 @@
         android:textColor="@color/cardview_light_background" />
 
     <ImageView
-        android:id="@+id/imageView5"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:scaleType="fitXY"

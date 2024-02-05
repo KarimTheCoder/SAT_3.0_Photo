@@ -19,8 +19,7 @@
         >
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:id="@+id/relativeLayout3">
+            android:layout_height="wrap_content">
 
             <View
                 android:id="@+id/top_background"

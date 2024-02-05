@@ -874,16 +874,17 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
     public void onBackPressed() {
 
 
+        super.onBackPressed();
         new LovelyStandardDialog(this)
                 .setTopColorRes(R.color.colorPrimary)
                 .setButtonsColorRes(R.color.colorPrimary)
                 .setIcon(R.drawable.ic_leave)
-                .setTitle("Do you want to leave this session, "+sp.getString("userName","Boo")+"?")
+                .setTitle("Do you want to leave this session, " + sp.getString("userName", "Boo") + "?")
                 .setMessage("Leaving this session will make you lose your progress")
                 .setPositiveButton(android.R.string.ok, new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
-                        Practice.this.startActivity(new Intent(Practice.this,MainActivity.class));
+                        Practice.this.startActivity(new Intent(Practice.this, MainActivity.class));
                     }
                 })
                 .setNegativeButton(android.R.string.no, null)

@@ -25,7 +25,6 @@
 
         <RelativeLayout
             android:background="#ffffff"
-            android:id="@+id/row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
 
@@ -123,7 +122,6 @@
             <View
                 android:layout_below="@+id/top"
 
-                android:id="@+id/englishBackground"
                 android:layout_width="50dp"
                 android:layout_height="15dp"
                 ></View>

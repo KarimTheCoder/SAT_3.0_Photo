@@ -56,7 +56,6 @@
 
 
                 <View
-                    android:id="@+id/view3"
                     android:layout_width="1dp"
                     android:layout_height="1dp"
                     android:layout_marginBottom="8dp"
@@ -215,7 +214,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="difficult to stand on, move on, or hold because of being smooth, wet, icy, etc "
                 android:textColor="@color/middleColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
         </RelativeLayout>
 
@@ -262,7 +261,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="difficult to stand on, move on, or hold because of being smooth, wet, icy, etc "
                 android:textColor="@color/middleColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
         </RelativeLayout>
 
@@ -309,7 +308,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="difficult to stand on, move on, or hold because of being smooth, wet, icy, etc "
                 android:textColor="@color/middleColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
         </RelativeLayout>
 
@@ -356,7 +355,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="difficult to stand on, move on, or hold because of being smooth, wet, icy, etc "
                 android:textColor="@color/middleColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
         </RelativeLayout>
 

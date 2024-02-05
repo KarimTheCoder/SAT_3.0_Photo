@@ -76,7 +76,7 @@ public class PracticeFinished extends AppCompatActivity implements View.OnClickL
     }
     private void initialization(){
 
-        sp = getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);;
+        sp = getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
         languageId = sp.getInt("language",0);
 //        wordsCount = (TextView)findViewById(R.id.tf_word_num);
 //        mistakesCount = (TextView)findViewById(R.id.tf_wrong_num);

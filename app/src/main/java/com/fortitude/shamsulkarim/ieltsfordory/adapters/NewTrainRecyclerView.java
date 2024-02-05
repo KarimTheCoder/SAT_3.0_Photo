@@ -129,7 +129,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
         }catch (NullPointerException e){
 
-            Toast.makeText(ctx,"Network error "+e.toString(),Toast.LENGTH_SHORT).show();
+            Toast.makeText(ctx,"Network error "+ e,Toast.LENGTH_SHORT).show();
         }
 
         return false;
