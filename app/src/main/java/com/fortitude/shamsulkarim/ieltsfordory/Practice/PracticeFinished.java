@@ -17,7 +17,6 @@ import android.view.WindowManager;
 import com.fortitude.shamsulkarim.ieltsfordory.MainActivity;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.github.clans.fab.FloatingActionButton;
-import com.google.android.gms.ads.AdListener;
 import java.util.ArrayList;
 import java.util.List;
 
