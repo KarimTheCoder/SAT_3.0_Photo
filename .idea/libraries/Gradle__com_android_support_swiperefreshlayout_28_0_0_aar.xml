@@ -1,11 +1,11 @@
 <component name="libraryTable">
-  <library name="Gradle: com.android.support:swiperefreshlayout:28.0.0@aar">
+  <library name="Gradle: com.android.support:swiperefreshlayout:28.0.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/swiperefreshlayout-28.0.0.aar/d2c05291abba0e0c10ad172b14cf1c99/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/3d0f1e364e1cdc5d7073f3ec3bc72fea/transformed/swiperefreshlayout-28.0.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/swiperefreshlayout-28.0.0.aar/d2c05291abba0e0c10ad172b14cf1c99/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/swiperefreshlayout-28.0.0.aar/d2c05291abba0e0c10ad172b14cf1c99/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/3d0f1e364e1cdc5d7073f3ec3bc72fea/transformed/swiperefreshlayout-28.0.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/3d0f1e364e1cdc5d7073f3ec3bc72fea/transformed/swiperefreshlayout-28.0.0/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

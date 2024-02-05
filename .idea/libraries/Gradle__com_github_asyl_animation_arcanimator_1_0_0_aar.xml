@@ -1,10 +1,12 @@
 <component name="libraryTable">
-  <library name="Gradle: com.github.asyl.animation:arcanimator:1.0.0@aar">
+  <library name="Gradle: com.github.asyl.animation:arcanimator:1.0.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/arcanimator-1.0.0.aar/d155b3c6886eb2971beddb25f8f0197a/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/arcanimator-1.0.0.aar/d155b3c6886eb2971beddb25f8f0197a/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/cc8503192d931ceba07b6bcd148ae830/transformed/arcanimator-1.0.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/cc8503192d931ceba07b6bcd148ae830/transformed/arcanimator-1.0.0/AndroidManifest.xml" />
     </CLASSES>
-    <JAVADOC />
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.github.asyl.animation/arcanimator/1.0.0/dd3e57f093206c7a356c52569df7e05304ed785/arcanimator-1.0.0-javadoc.jar!/" />
+    </JAVADOC>
     <SOURCES>
       <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.github.asyl.animation/arcanimator/1.0.0/4331f407c4b386bab89e827924b53233562bcb9b/arcanimator-1.0.0-sources.jar!/" />
     </SOURCES>

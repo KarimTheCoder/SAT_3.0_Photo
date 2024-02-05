@@ -1,11 +1,12 @@
 <component name="libraryTable">
-  <library name="Gradle: com.android.support:support-compat:28.0.0@aar">
+  <library name="Gradle: com.android.support:support-compat:28.0.0@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-compat-28.0.0.aar/fcb1ac44b9f4096a45a709020243a052/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/c57e8e3819c0865a8012b068120420b8/transformed/support-compat-28.0.0/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-compat-28.0.0.aar/fcb1ac44b9f4096a45a709020243a052/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-compat-28.0.0.aar/fcb1ac44b9f4096a45a709020243a052/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/c57e8e3819c0865a8012b068120420b8/transformed/support-compat-28.0.0/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/c57e8e3819c0865a8012b068120420b8/transformed/support-compat-28.0.0/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/c57e8e3819c0865a8012b068120420b8/transformed/support-compat-28.0.0/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

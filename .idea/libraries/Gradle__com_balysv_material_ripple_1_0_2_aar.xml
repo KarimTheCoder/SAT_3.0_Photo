@@ -1,10 +1,13 @@
 <component name="libraryTable">
-  <library name="Gradle: com.balysv:material-ripple:1.0.2@aar">
+  <library name="Gradle: com.balysv:material-ripple:1.0.2@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-ripple-1.0.2.aar/cbab5bafcdbc81d153a2668bf7091b7f/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-ripple-1.0.2.aar/cbab5bafcdbc81d153a2668bf7091b7f/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/a7d04a978f6306c107e2b02f431c4b1b/transformed/material-ripple-1.0.2/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/a7d04a978f6306c107e2b02f431c4b1b/transformed/material-ripple-1.0.2/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/a7d04a978f6306c107e2b02f431c4b1b/transformed/material-ripple-1.0.2/AndroidManifest.xml" />
     </CLASSES>
-    <JAVADOC />
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.balysv/material-ripple/1.0.2/ed8a7ced09e531cc44a86c8f024a28302452df0c/material-ripple-1.0.2-javadoc.jar!/" />
+    </JAVADOC>
     <SOURCES>
       <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.balysv/material-ripple/1.0.2/32a619f03faaa11c33d43d4455c937346758dd98/material-ripple-1.0.2-sources.jar!/" />
     </SOURCES>

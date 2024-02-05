@@ -2,8 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/SAT 3.0 Photo.iml" filepath="$PROJECT_DIR$/SAT 3.0 Photo.iml" />
-      <module fileurl="file://$PROJECT_DIR$/app/app.iml" filepath="$PROJECT_DIR$/app/app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/SAT_3.0_Photo.iml" filepath="$PROJECT_DIR$/.idea/modules/SAT_3.0_Photo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/SAT_3.0_Photo.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/SAT_3.0_Photo.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/SAT_3.0_Photo.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/SAT_3.0_Photo.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/SAT_3.0_Photo.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/SAT_3.0_Photo.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/SAT_3.0_Photo.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/SAT_3.0_Photo.app.unitTest.iml" />
     </modules>
   </component>
 </project>
