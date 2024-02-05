@@ -183,7 +183,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
         if( alreadyclicked){
 
             if (showCycle >= FIVE_WORD_SIZE){
-                isAdShown1 = showInterstitialAd(isAdShown1);
 
                 answerCard1.setVisibility(View.VISIBLE);
                 answerCard2.setVisibility(View.VISIBLE);

@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.arimorty:floatingsearchview:2.1.1@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/20563e94107cc05116e54c67be0f9904/transformed/jetified-floatingsearchview-2.1.1/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/6463c4f83b97625abaf2b7f6fcf81b1d/transformed/jetified-floatingsearchview-2.1.1/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/20563e94107cc05116e54c67be0f9904/transformed/jetified-floatingsearchview-2.1.1/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/20563e94107cc05116e54c67be0f9904/transformed/jetified-floatingsearchview-2.1.1/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/20563e94107cc05116e54c67be0f9904/transformed/jetified-floatingsearchview-2.1.1/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/6463c4f83b97625abaf2b7f6fcf81b1d/transformed/jetified-floatingsearchview-2.1.1/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/6463c4f83b97625abaf2b7f6fcf81b1d/transformed/jetified-floatingsearchview-2.1.1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/6463c4f83b97625abaf2b7f6fcf81b1d/transformed/jetified-floatingsearchview-2.1.1/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

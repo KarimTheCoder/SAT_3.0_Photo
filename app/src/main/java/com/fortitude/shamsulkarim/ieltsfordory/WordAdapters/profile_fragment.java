@@ -194,37 +194,26 @@ public class profile_fragment extends Fragment implements View.OnClickListener {
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
 
+        int itemId = item.getItemId();
 
-        switch (item.getItemId()){
-
-            case R.id.profile_menu_settings:
-
-                try{
-
-                    getActivity().startActivity(new Intent(getActivity().getBaseContext(), NewSettingActivity.class));
-
-                }catch (NullPointerException i){
-
-                }
-
-
-                break;
-            case R.id.menu_item_rate:
-
-                Uri appUrl = Uri.parse("https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.sat");
-                Intent rateApp = new Intent(Intent.ACTION_VIEW, appUrl);
-                this.startActivity(rateApp);
-
-                break;
-            case R.id.menu_item_share:
-
-                Intent sharingIntent = new Intent(android.content.Intent.ACTION_SEND);
-                sharingIntent.setType("text/plain");
-                String shareBodyText = "https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.sat";
-                sharingIntent.putExtra(android.content.Intent.EXTRA_SUBJECT,"Learn vocabulary using this app");
-                sharingIntent.putExtra(android.content.Intent.EXTRA_TEXT, shareBodyText);
-                startActivity(Intent.createChooser(sharingIntent, "Shearing Option"));
-                return true;
+        if (itemId == R.id.profile_menu_settings) {
+            try {
+                getActivity().startActivity(new Intent(getActivity().getBaseContext(), NewSettingActivity.class));
+            } catch (NullPointerException e) {
+                // Handle NullPointerException
+            }
+        } else if (itemId == R.id.menu_item_rate) {
+            Uri appUrl = Uri.parse("https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.sat");
+            Intent rateApp = new Intent(Intent.ACTION_VIEW, appUrl);
+            this.startActivity(rateApp);
+        } else if (itemId == R.id.menu_item_share) {
+            Intent sharingIntent = new Intent(android.content.Intent.ACTION_SEND);
+            sharingIntent.setType("text/plain");
+            String shareBodyText = "https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.sat";
+            sharingIntent.putExtra(android.content.Intent.EXTRA_SUBJECT, "Learn vocabulary using this app");
+            sharingIntent.putExtra(android.content.Intent.EXTRA_TEXT, shareBodyText);
+            startActivity(Intent.createChooser(sharingIntent, "Sharing Option"));
+            return true;
         }
 
 

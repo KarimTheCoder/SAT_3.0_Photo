@@ -1,9 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.ganfra:material-spinner:1.1.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/c5243de2582d437c5cbdf7d045c70388/transformed/jetified-material-spinner-1.1.1/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/c5243de2582d437c5cbdf7d045c70388/transformed/jetified-material-spinner-1.1.1/AndroidManifest.xml" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/c5243de2582d437c5cbdf7d045c70388/transformed/jetified-material-spinner-1.1.1/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/f22c7843d1f4df725715a1b7cf83c3d6/transformed/jetified-material-spinner-1.1.1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/f22c7843d1f4df725715a1b7cf83c3d6/transformed/jetified-material-spinner-1.1.1/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/f22c7843d1f4df725715a1b7cf83c3d6/transformed/jetified-material-spinner-1.1.1/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

@@ -18,9 +18,6 @@ import com.fortitude.shamsulkarim.ieltsfordory.MainActivity;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.github.clans.fab.FloatingActionButton;
 import com.google.android.gms.ads.AdListener;
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -41,7 +38,6 @@ public class PracticeFinished extends AppCompatActivity implements View.OnClickL
     //ImageView trophy;
     int languageId;
     int cb = 0;
-    private PublisherInterstitialAd mPublisherInterstitialAd;
 
 
 
@@ -54,41 +50,8 @@ public class PracticeFinished extends AppCompatActivity implements View.OnClickL
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
         setContentView(R.layout.activity_train_finished);
 
-        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3063756895");
-        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
 
-        mPublisherInterstitialAd.setAdListener(new AdListener() {
-            @Override
-            public void onAdLoaded() {
-                // Code to be executed when an ad finishes loading.
-               // if( cb != 1){
 
-                    mPublisherInterstitialAd.show();
-               // }
-
-            }
-
-            @Override
-            public void onAdFailedToLoad(int errorCode) {
-                // Code to be executed when an ad request fails.
-            }
-
-            @Override
-            public void onAdOpened() {
-                // Code to be executed when the ad is displayed.
-            }
-
-            @Override
-            public void onAdLeftApplication() {
-                // Code to be executed when the user has left the app.
-            }
-
-            @Override
-            public void onAdClosed() {
-                // Code to be executed when when the interstitial ad is closed.
-            }
-        });
 
         initialization();
         getCounts();
