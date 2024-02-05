@@ -5,7 +5,7 @@
     android:layout_height="match_parent"
     android:background="@color/grey100"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.LearnedWords">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.LearnedFragment">
 
     <!-- TODO: Update blank fragment layout -->
 
@@ -125,7 +125,7 @@
         />
 
 
-    <com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.Fab
+    <com.fortitude.shamsulkarim.ieltsfordory.utils.Fab
         android:id="@+id/fab"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

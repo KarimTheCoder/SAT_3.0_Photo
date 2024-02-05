@@ -12,6 +12,7 @@
     <string name="whyremove">We need your help for further development of the app</string>
     <string name="weakWord">WEAK\nWORD</string>
     <string name="rate_string">If you are enjoying this app, please give us a rating, it will help us a lot.</string>
+    <string name="default_web_client_id">000</string>
 
     <string-array name="spinner_options">
 

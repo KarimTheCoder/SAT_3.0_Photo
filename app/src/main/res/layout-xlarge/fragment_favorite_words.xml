@@ -4,7 +4,7 @@
     android:layout_height="match_parent"
     android:background="@color/grey100"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.FavoriteWords">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.FavoriteFragment">
 
     <TextView
 
