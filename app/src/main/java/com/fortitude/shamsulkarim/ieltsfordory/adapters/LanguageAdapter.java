@@ -67,7 +67,7 @@ public class LanguageAdapter extends RecyclerView.Adapter<LanguageAdapter.Langua
 
             flag = (ImageView)itemView.findViewById(R.id.flag);
             languageName = (TextView)itemView.findViewById(R.id.language_name);
-            languageName.setTextColor(ctx.getResources().getColor(R.color.background_snackbar));
+            languageName.setTextColor(ctx.getColor(R.color.background_snackbar));
 
             flag.setOnClickListener(this);
             languageName.setOnClickListener(this);
@@ -76,13 +76,13 @@ public class LanguageAdapter extends RecyclerView.Adapter<LanguageAdapter.Langua
         @Override
         public void onClick(View v) {
 
-            int position = getAdapterPosition();
+            int position = getBindingAdapterPosition();
 
             if(v == flag  || v == languageName){
-             sp.edit().putInt("language",getAdapterPosition()).apply();
+             sp.edit().putInt("language",getBindingAdapterPosition()).apply();
 
 
-                StyleableToast.makeText(ctx, languages.get(getAdapterPosition()).getName()+" selected", 10, R.style.favorite).show();
+                StyleableToast.makeText(ctx, languages.get(getBindingAdapterPosition()).getName()+" selected", 10, R.style.favorite).show();
 
 
             }

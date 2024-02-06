@@ -370,7 +370,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
                 //audioPronunciation.start();
 
                tts.setLanguage(Locale.US);
-               tts.speak(word.getWord(), TextToSpeech.QUEUE_ADD, null);
+               tts.speak(word.getWord(), TextToSpeech.QUEUE_ADD, null, null);
             }
 
         }

@@ -2,7 +2,6 @@ package com.fortitude.shamsulkarim.ieltsfordory.data.model;
 
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 
-import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 

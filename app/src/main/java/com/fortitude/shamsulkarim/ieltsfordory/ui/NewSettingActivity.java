@@ -27,6 +27,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.data.databases.AdvancedWordDataba
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.BeginnerWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.IntermediatewordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
+import com.fortitude.shamsulkarim.ieltsfordory.utils.connectivity.ConnectionHelper;
 import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
@@ -302,15 +303,9 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         // Checking Network Connection
 
         try{
-            ConnectivityManager connectivityManager = (ConnectivityManager)getSystemService(Context.CONNECTIVITY_SERVICE);
-            if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-                    connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-                //we are connected to a network
-                connected = true;
-            }
-            else{
-                connected = false;
-            }
+
+            connected = ConnectionHelper.isConnectedToNetwork(this);
+
         }catch (NullPointerException n){
             Toast.makeText(this,"Connection failure", Toast.LENGTH_SHORT).show();
 

@@ -108,14 +108,14 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
         spinner = (Spinner)v.findViewById(R.id.word_spinner);
         startLearning = (FancyButton)v.findViewById(R.id.nl_start_learning);
         startLearning.setOnClickListener(this);
-        startLearning.setBackgroundColor(getResources().getColor(R.color.colorPrimary));
-        startLearning.setBorderColor(getResources().getColor(R.color.colorPrimaryDark));
-        startLearning.setFocusBackgroundColor(getResources().getColor(R.color.colorPrimary));
+        startLearning.setBackgroundColor(requireContext().getColor(R.color.colorPrimary));
+        startLearning.setBorderColor(requireContext().getColor(R.color.colorPrimaryDark));
+        startLearning.setFocusBackgroundColor(requireContext().getColor(R.color.colorPrimary));
         sv= (FloatingSearchView) v.findViewById(R.id.mSearch);
 
         toolbar = (Toolbar)v.findViewById(R.id.learned_toolbar);
         toolbar.setTitle("LEARNED");
-        toolbar.setTitleTextColor(getResources().getColor(R.color.colorPrimary));
+        toolbar.setTitleTextColor(requireContext().getColor(R.color.colorPrimary));
         setHasOptionsMenu(true);
         AppCompatActivity activity = (AppCompatActivity) getActivity();
         activity.setSupportActionBar(toolbar);
@@ -303,12 +303,12 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
 
 
         fab = (Fab)v.findViewById(R.id.fab);
-        fab.setColorNormal(getResources().getColor(R.color.colorPrimary));
-        fab.setColorPressed(getResources().getColor(R.color.colorPrimaryDark));
+        fab.setColorNormal(requireContext().getColor(R.color.colorPrimary));
+        fab.setColorPressed(requireContext().getColor(R.color.colorPrimaryDark));
         View sheetView = v.findViewById(R.id.fab_sheet);
         View overlay = v.findViewById(R.id.overlay);
-        int sheetColor = getResources().getColor(R.color.colorPrimary);
-        int fabColor = getResources().getColor(R.color.beginnerS);
+        int sheetColor = requireContext().getColor(R.color.colorPrimary);
+        int fabColor = requireContext().getColor(R.color.beginnerS);
         materialSheetFab = new MaterialSheetFab<>(fab, sheetView, overlay,
                 sheetColor, fabColor);
 

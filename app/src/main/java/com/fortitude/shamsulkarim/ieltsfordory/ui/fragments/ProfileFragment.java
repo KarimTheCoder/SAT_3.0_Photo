@@ -233,7 +233,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         wordProgress.setMax(wordSize);
         wordProgress.setProgress(learnedSize);
-        wordProgress.setProgressColor(getResources().getColor(R.color.colorPrimary));
+        wordProgress.setProgressColor(requireContext().getColor(R.color.colorPrimary));
 
 //        learnedNum.setText(""+learnedSize);
 //        learnedProgress.setMax(wordSize);

@@ -8,6 +8,7 @@ import android.database.Cursor;
 import android.net.ConnectivityManager;
 import android.net.NetworkInfo;
 
+import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.util.DisplayMetrics;
@@ -27,6 +28,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.HomeFragment;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.LearnedFragment;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.WordFragment;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.ProfileFragment;
+import com.fortitude.shamsulkarim.ieltsfordory.utils.connectivity.ConnectionHelper;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.database.ChildEventListener;
@@ -106,15 +108,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 
         try {
 
-            ConnectivityManager connectivityManager = (ConnectivityManager)getSystemService(Context.CONNECTIVITY_SERVICE);
-            if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-                    connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-                //we are connected to a network
-                connected = true;
-            }
-            else{
-                connected = false;
-            }
+            connected = ConnectionHelper.isConnectedToNetwork(this);
 
         }catch (NullPointerException n){
 
@@ -206,9 +200,9 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 //        bottomNavigation = (BottomNavigation)findViewById(R.id.BottomNavigation);
 //        bottomNavigation.setOnMenuItemClickListener(this);
 
-        homeView = (ImageView)findViewById(R.id.no_word_home);
-        wordsView = (ImageView)findViewById(R.id.words);
-        learnedView = (ImageView)findViewById(R.id.learned);
+//        homeView = (ImageView)findViewById(R.id.no_word_home);
+//        wordsView = (ImageView)findViewById(R.id.words);
+//        learnedView = (ImageView)findViewById(R.id.learned);
 //        settingsView = (ImageView)findViewById(R.id.settings);
 //        favoriteView = (ImageView)findViewById(R.id.favorite_home);
 //        bottomBarBackground = (ImageView)findViewById(R.id.bottom_bar_backgroung);
@@ -294,6 +288,25 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 
 
         }
+
+
+        getOnBackPressedDispatcher().addCallback(new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+
+                if (lastBackPressTime < System.currentTimeMillis() - 4000) {
+                    toast = Toast.makeText(getApplicationContext(), "Press back again to close this app", Toast.LENGTH_LONG);
+                    toast.show();
+                    lastBackPressTime = System.currentTimeMillis();
+
+                } else {
+                    if (toast != null) {
+                        toast.cancel();
+                    }
+                    finish();
+                }
+            }
+        });
 
 
     }
@@ -583,22 +596,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
     }
 
 
-    @Override
-    public void onBackPressed() {
-        if (this.lastBackPressTime < System.currentTimeMillis() - 4000) {
-            toast = Toast.makeText(this, "Press back again to close this app", Toast.LENGTH_LONG);
-            toast.show();
-            this.lastBackPressTime = System.currentTimeMillis();
-        } else {
-            if (toast != null) {
-                toast.cancel();
-            }
-            super.onBackPressed();
-        }
-
-
-
-    }
 
     @Override
     public void onClick(View v) {

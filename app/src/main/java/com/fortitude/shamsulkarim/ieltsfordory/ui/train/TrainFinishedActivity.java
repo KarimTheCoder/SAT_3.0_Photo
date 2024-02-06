@@ -22,6 +22,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.adapters.FavLearnedState;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.IntermediatewordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity;
+import com.fortitude.shamsulkarim.ieltsfordory.utils.connectivity.ConnectionHelper;
 import com.github.clans.fab.FloatingActionButton;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
@@ -232,15 +233,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
         try{
             // Checking Network Connection
-            ConnectivityManager connectivityManager = (ConnectivityManager)getSystemService(Context.CONNECTIVITY_SERVICE);
-            if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-                    connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-                //we are connected to a network
-                connected = true;
-            }
-            else{
-                connected = false;
-            }
+            connected = ConnectionHelper.isConnectedToNetwork(this);
 
         }catch (NullPointerException e){
 
@@ -266,8 +259,8 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
     private void stylize(){
 
 
-        home.setColorPressed(getResources().getColor(R.color.colorPrimary));
-        home.setColorNormal(getResources().getColor(R.color.grey100));
+        home.setColorPressed(getColor(R.color.colorPrimary));
+        home.setColorNormal(getColor(R.color.grey100));
 //        trainAgain.setFocusBackgroundColor(getResources().getColor(R.color.colorPrimaryDark));
 //        trainAgain.setBackgroundColor(getResources().getColor(R.color.colorPrimary));
 //        trainAgain.setTextColor(getResources().getColor(R.color.grey100));

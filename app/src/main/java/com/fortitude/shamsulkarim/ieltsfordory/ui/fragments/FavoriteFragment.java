@@ -65,8 +65,8 @@ public class FavoriteFragment extends Fragment  {
         View v = inflater.inflate(R.layout.fragment_favorite_words,container,false);
 
         fab = (FloatingActionButton)v.findViewById(R.id.fab_favorite);
-        fab.setColorNormal(getResources().getColor(R.color.colorPrimary));
-        fab.setColorPressed(getResources().getColor(R.color.colorPrimaryDark));
+        fab.setColorNormal(requireContext().getColor(R.color.colorPrimary));
+        fab.setColorPressed(requireContext().getColor(R.color.colorPrimaryDark));
 
         fabY = fab.getY();
 
@@ -80,7 +80,7 @@ public class FavoriteFragment extends Fragment  {
 
         Toolbar toolbar= (Toolbar)v.findViewById(R.id.favoriteToolbar);
         toolbar.setTitle("FAVORITE");
-        toolbar.setTitleTextColor(getResources().getColor(R.color.beginnerS));
+        toolbar.setTitleTextColor(requireContext().getColor(R.color.beginnerS));
         AppCompatActivity activity = (AppCompatActivity) getActivity();
         activity.setSupportActionBar(toolbar);
 

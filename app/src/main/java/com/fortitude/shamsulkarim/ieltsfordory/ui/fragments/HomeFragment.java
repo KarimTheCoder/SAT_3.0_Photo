@@ -114,8 +114,8 @@ public class HomeFragment extends Fragment implements View.OnClickListener{
         beginnerPie.setMaxPercentage(100);
         beginnerPie.setPercentage(beginnerPercentage);
 
-        homeProgress.setProgressBackgroundColor(getResources().getColor(R.color.deepGrey));
-        homeProgress.setProgressColor(getResources().getColor(R.color.colorPrimary));
+        homeProgress.setProgressBackgroundColor(requireContext().getColor(R.color.deepGrey));
+        homeProgress.setProgressColor(requireContext().getColor(R.color.colorPrimary));
         homeProgress.setMax(advaceWordSize+intermediateWordSize+beginnerWordSize);
         homeProgress.setProgress(advanceWordLearnedSize+intermediateLearnedSize+beginnerLearnedSize);
 

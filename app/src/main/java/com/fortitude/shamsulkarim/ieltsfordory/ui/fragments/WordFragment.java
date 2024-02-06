@@ -62,7 +62,7 @@ public class WordFragment extends Fragment {
 
         toolbar = (Toolbar)v.findViewById(R.id.word_toolbar);
         toolbar.setTitle("WORDS");
-        toolbar.setTitleTextColor(getResources().getColor(R.color.beginnerS));
+        toolbar.setTitleTextColor(requireContext().getColor(R.color.beginnerS));
         setHasOptionsMenu(true);
         AppCompatActivity activity = (AppCompatActivity) getActivity();
         activity.setSupportActionBar(toolbar);
