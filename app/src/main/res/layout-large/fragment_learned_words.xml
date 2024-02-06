@@ -115,8 +115,7 @@
         android:layout_width="match_parent"
         android:layout_height="3dp"
         android:background="@drawable/dropshadow"
-        android:layout_below="@id/learned_toolbar"
-        ></View>
+        android:layout_below="@id/learned_toolbar" />
 
 
     <com.fortitude.shamsulkarim.ieltsfordory.utils.Fab
@@ -195,7 +194,7 @@
         android:layout_height="56dp"
         android:layout_alignParentBottom="true"
 
-        ></View>
+        />
 
 
 </RelativeLayout>

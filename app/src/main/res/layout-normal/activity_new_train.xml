@@ -13,7 +13,7 @@
         android:id="@+id/top_background"
         android:layout_width="match_parent"
         android:layout_height="160dp"
-        android:background="@color/colorPrimary"></View>
+        android:background="@color/colorPrimary" />
 
 
     <com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar
@@ -65,7 +65,7 @@
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintLeft_toLeftOf="parent"
                     app:layout_constraintRight_toRightOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"></View>
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
 
@@ -123,7 +123,7 @@
                     fancy:fb_ghost="true"
                     fancy:fb_iconResource="@drawable/speak"
                     fancy:fb_radius="100000dp"
-                    fancy:fb_text=""></mehdi.sakout.fancybuttons.FancyButton>
+                    fancy:fb_text="" />
 
 
 
@@ -200,7 +200,7 @@
                 android:layout_marginLeft="20dp"
                 android:layout_marginRight="20dp"
                 android:layout_marginTop="30dp"
-                android:background="@drawable/bottom_bar_dot"></View>
+                android:background="@drawable/bottom_bar_dot" />
 
             <TextView
                 android:id="@+id/train_answer_text1"
@@ -247,7 +247,7 @@
                 android:layout_marginLeft="20dp"
                 android:layout_marginRight="20dp"
                 android:layout_marginTop="30dp"
-                android:background="@drawable/bottom_bar_dot"></View>
+                android:background="@drawable/bottom_bar_dot" />
 
             <TextView
                 android:id="@+id/train_answer_text2"
@@ -294,7 +294,7 @@
                 android:layout_marginLeft="20dp"
                 android:layout_marginRight="20dp"
                 android:layout_marginTop="30dp"
-                android:background="@drawable/bottom_bar_dot"></View>
+                android:background="@drawable/bottom_bar_dot" />
 
             <TextView
                 android:id="@+id/train_answer_text3"
@@ -341,7 +341,7 @@
                 android:layout_marginLeft="20dp"
                 android:layout_marginRight="20dp"
                 android:layout_marginTop="30dp"
-                android:background="@drawable/bottom_bar_dot"></View>
+                android:background="@drawable/bottom_bar_dot" />
 
             <TextView
                 android:id="@+id/train_answer_text4"

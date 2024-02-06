@@ -1,11 +1,17 @@
 package com.fortitude.shamsulkarim.ieltsfordory.ui;
 
+import android.app.Activity;
 import android.app.ProgressDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Handler;
+
+import androidx.activity.result.ActivityResult;
+import androidx.activity.result.ActivityResultCallback;
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
@@ -89,7 +95,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private DatabaseReference ref;
     private int isPrevUser = 0;
     private boolean connected;
-
+    private ActivityResultLauncher<Intent> activityResultLauncher;
 
 
     @Override
@@ -283,6 +289,50 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             });
         }
 
+
+
+        activityResultLauncher =
+                registerForActivityResult(
+                        new ActivityResultContracts.StartActivityForResult(),
+                        new ActivityResultCallback<ActivityResult>() {
+                            @Override
+                            public void onActivityResult(ActivityResult result) {
+
+                                if (result.getResultCode() == Activity.RESULT_OK) {
+                                    Intent data = result.getData();
+                                    int requestCode = result.getResultCode();
+
+                                    // Do something with the data
+
+                                    // Result returned from launching the Intent from GoogleSignInApi.getSignInIntent(...);
+                                    if (requestCode == RC_SIGN_IN) {
+                                        Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
+                                        try {
+                                            // Google Sign In was successful, authenticate with Firebase
+                                            GoogleSignInAccount account = task.getResult(ApiException.class);
+                                            firebaseAuthWithGoogle(account);
+
+                                            progressStatus(false);
+
+                                            // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
+                                        } catch (ApiException e) {
+                                            // Google Sign In failed, update UI appropriately
+                                            Log.w(TAG, "Google sign in failed", e);
+                                            //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
+                                            // [START_EXCLUDE]
+                                            updateUI(null);
+                                            // [END_EXCLUDE]
+                                        }
+                                    }
+
+                                }
+
+
+
+                            }
+                        }
+                );
+
     }
 
 
@@ -390,7 +440,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         if(connected){
 
             Intent signInIntent = mGoogleSignInClient.getSignInIntent();
-            startActivityForResult(signInIntent, RC_SIGN_IN);
+            Toast.makeText(this,"Signing in initiated",Toast.LENGTH_SHORT).show();
+            activityResultLauncher.launch(signInIntent);
         }else {
 
             Toast.makeText(this,"Please connect to the internet",Toast.LENGTH_SHORT).show();
@@ -549,32 +600,6 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
     }
 
-    @Override
-    public void onActivityResult(int requestCode, int resultCode, Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        //Toast.makeText(getApplicationContext(), "On activity result",Toast.LENGTH_SHORT).show();
-
-        // Result returned from launching the Intent from GoogleSignInApi.getSignInIntent(...);
-        if (requestCode == RC_SIGN_IN) {
-            Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
-            try {
-                // Google Sign In was successful, authenticate with Firebase
-                GoogleSignInAccount account = task.getResult(ApiException.class);
-                firebaseAuthWithGoogle(account);
-
-                progressStatus(false);
-
-               // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
-            } catch (ApiException e) {
-                // Google Sign In failed, update UI appropriately
-                Log.w(TAG, "Google sign in failed", e);
-              //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
-                // [START_EXCLUDE]
-                updateUI(null);
-                // [END_EXCLUDE]
-            }
-        }
-    }
 
     private void askToSync(){
 
