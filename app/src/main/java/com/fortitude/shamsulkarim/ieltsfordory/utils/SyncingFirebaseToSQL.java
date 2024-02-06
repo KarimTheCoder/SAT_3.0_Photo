@@ -1,6 +1,5 @@
 package com.fortitude.shamsulkarim.ieltsfordory.utils;
 
-import android.app.ProgressDialog;
 import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import androidx.appcompat.app.AppCompatActivity;
@@ -25,7 +24,7 @@ public class SyncingFirebaseToSQL extends AppCompatActivity {
     FirebaseUser user;
     StringBuilder beginnerFavNum, intermediateFavNum, advanceFavNum;
     SharedPreferences sp;
-    ProgressDialog progressDialog;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

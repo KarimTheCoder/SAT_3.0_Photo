@@ -4,8 +4,6 @@ import android.app.ProgressDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 import android.net.Uri;
 import android.os.Handler;
 import androidx.annotation.NonNull;
@@ -18,6 +16,7 @@ import androidx.appcompat.widget.Toolbar;
 import android.util.Log;
 import android.view.View;
 import android.widget.AdapterView;
+import android.widget.ProgressBar;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -72,7 +71,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private SharedPreferences sp;
     private SwitchButton soundSwitch;
     private boolean switchState = true;
-    private ProgressDialog progressDialog;
+    private ProgressBar progressBar;
+
     private CardView privacyPolicyCard;
 
     // google sign in
@@ -297,8 +297,11 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         toolbar.setTitle("Settings");
         ///---------------
 
-        progressDialog = new ProgressDialog(this);
-        progressDialog.setMessage("Loading...");
+
+
+        progressBar =  findViewById(R.id.progressbar);
+        progressBar.setVisibility(View.INVISIBLE);
+
 
         // Checking Network Connection
 
@@ -558,7 +561,9 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                 // Google Sign In was successful, authenticate with Firebase
                 GoogleSignInAccount account = task.getResult(ApiException.class);
                 firebaseAuthWithGoogle(account);
-                progressDialog.show();
+
+                progressStatus(false);
+
                // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
             } catch (ApiException e) {
                 // Google Sign In failed, update UI appropriately
@@ -610,7 +615,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
                     if(dataSnapshot.exists() &&  i == 6){
 
-                        progressDialog.cancel();
+                        progressStatus(true);
                         askOnce = true;
                         askToSync();
 
@@ -1002,7 +1007,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                             updateUI(user);
                             Toast.makeText(getApplicationContext(), "Successfully signed in",Toast.LENGTH_SHORT).show();
                             getFirebase();
-                            progressDialog.cancel();
+                            progressStatus(true);
                             // askToSync();
 
                         } else {
@@ -1011,7 +1016,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                             Toast.makeText(NewSettingActivity.this, "Failed to sign in",
                                     Toast.LENGTH_SHORT).show();
                             updateUI(null);
-                            progressDialog.cancel();
+                            progressStatus(true);
 
                         }
 
@@ -1021,6 +1026,21 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                         // [END_EXCLUDE]
                     }
                 });
+    }
+
+
+
+    public void progressStatus(boolean isCompleted) {
+
+        if(isCompleted){
+
+
+            progressBar.setVisibility(View.INVISIBLE);
+        }else {
+
+            progressBar.setVisibility(View.VISIBLE);
+        }
+
     }
 
 
