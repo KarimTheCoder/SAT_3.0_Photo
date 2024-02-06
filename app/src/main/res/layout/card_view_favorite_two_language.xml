@@ -39,7 +39,11 @@
                     android:layout_width="wrap_content"
                     android:layout_height="1dp"
                     android:background="@color/lowColor"
-                    app:layout_constraintBottom_toBottomOf="parent" />
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+
+                    />
 
 
                 <TextView
@@ -70,8 +74,6 @@
                     android:textStyle="italic"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintLeft_toRightOf="@id/favorite_card_word"
-
-                    app:layout_constraintRight_toRightOf="@id/pos_background"
                     app:layout_constraintTop_toTopOf="parent" />
 
                 <mehdi.sakout.fancybuttons.FancyButton
