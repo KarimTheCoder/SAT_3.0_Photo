@@ -70,7 +70,6 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private Toolbar  toolbar;
     private FancyButton save;
     private Spinner wps, rps,imageQualitySpinner;
-    private RecyclerView recyclerView;
     private RecyclerView.Adapter adapter;
     private RecyclerView.LayoutManager layoutManager;
     private int wordsPerSession,repeatationPerSession;
@@ -102,14 +101,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_new_setting);
-
-        recyclerView = (RecyclerView)findViewById(R.id.choose_language_setting);
         adapter = new LanguageAdapter();
         layoutManager = new LinearLayoutManager(this,LinearLayoutManager.HORIZONTAL,true);
-        recyclerView.setLayoutManager(layoutManager);
-        recyclerView.setHasFixedSize(true);
-        recyclerView.setAdapter(adapter);
-
         privacyPolicyCard = findViewById(R.id.privacy_policy_card);
         privacyPolicyCard.setOnClickListener(this);
 

@@ -34,9 +34,6 @@ import com.fortitude.shamsulkarim.ieltsfordory.data.databases.BeginnerWordDataba
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.IntermediatewordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.NewSettingActivity;
-import com.fortitude.shamsulkarim.ieltsfordory.utils.notification.AlarmReceiver;
-import com.fortitude.shamsulkarim.ieltsfordory.utils.notification.LocalData;
-import com.fortitude.shamsulkarim.ieltsfordory.utils.notification.NotificationScheduler;
 
 
 import java.text.SimpleDateFormat;
@@ -63,7 +60,6 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
     /// notification
 
     String TAG = "RemindMe";
-    LocalData localData;
 
     SwitchCompat reminderSwitch;
     TextView tvTime;
@@ -85,18 +81,15 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         //----------------------------
 
-        localData = new LocalData(getContext());
         reminderSwitch = v.findViewById(R.id.alarm_switch);
         tvTime = v.findViewById(R.id.alarm_time);
-        hour = localData.get_hour();
-        min = localData.get_min();
         setReminder = v.findViewById(R.id.set_alarm);
         tvTime.setText(getFormatedTime(hour, min));
         downloadVocabularyBuilder = v.findViewById(R.id.download_vocabulary_builder);
-        reminderSwitch.setChecked(localData.getReminderStatus());
 
-        if (!localData.getReminderStatus())
-            setReminder.setAlpha(0.4f);
+
+
+        setReminder.setAlpha(0.4f);
 
         sp = v.getContext().getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
 
@@ -105,7 +98,6 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         if(!sp.contains("defaultAlarm")){
 
             reminderSwitch.setChecked(true);
-            NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, 18, 0);
             tvTime.setText(getFormatedTime(hour, min));
             setReminder.setAlpha(1f);
         }
@@ -116,16 +108,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         reminderSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
             @Override
             public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
-                localData.setReminderStatus(isChecked);
-                if (isChecked) {
-                    Log.d(TAG, "onCheckedChanged: true");
-                    NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, localData.get_hour(), localData.get_min());
-                    setReminder.setAlpha(1f);
-                } else {
-                    Log.d(TAG, "onCheckedChanged: false");
-                    NotificationScheduler.cancelReminder(getContext(), AlarmReceiver.class);
-                    setReminder.setAlpha(0.4f);
-                }
+
 
             }
         });
@@ -134,8 +117,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         setReminder.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                if (localData.getReminderStatus())
-                    showTimePickerDialog(localData.get_hour(), localData.get_min());
+
             }
         });
 
@@ -351,10 +333,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
                     public void onTimeSet(TimePicker timePicker, int hour, int min) {
                         Log.d(TAG, "onTimeSet: hour " + hour);
                         Log.d(TAG, "onTimeSet: min " + min);
-                        localData.set_hour(hour);
-                        localData.set_min(min);
                         tvTime.setText(getFormatedTime(hour, min));
-                        NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, localData.get_hour(), localData.get_min());
 
 
                     }
