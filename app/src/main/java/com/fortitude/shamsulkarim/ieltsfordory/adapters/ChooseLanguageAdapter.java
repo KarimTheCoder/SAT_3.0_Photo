@@ -4,6 +4,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Handler;
+
+import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -24,21 +26,20 @@ import java.util.List;
 
 public class ChooseLanguageAdapter extends RecyclerView.Adapter<ChooseLanguageAdapter.LanguageViewHolder>{
 
-    List<Language> languages;
-    Language language = new Language(0,0,"");
+    final List<Language> languages;
+    final Language language = new Language(0,0,"");
 
     public ChooseLanguageAdapter() {
         languages = language.getLanguages();
 
     }
 
+    @NonNull
     @Override
     public LanguageViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
         View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.language_row,parent,false);
 
-        LanguageViewHolder viewHolder = new LanguageViewHolder(view);
-
-        return viewHolder;
+        return new LanguageViewHolder(view);
     }
 
 
@@ -61,18 +62,18 @@ public class ChooseLanguageAdapter extends RecyclerView.Adapter<ChooseLanguageAd
 
     public class LanguageViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener{
 
-        ImageView flag;
-        TextView languageName;
-        SharedPreferences sp;
-        Context ctx;
+        final ImageView flag;
+        final TextView languageName;
+        final SharedPreferences sp;
+        final Context ctx;
 
         public LanguageViewHolder(View itemView) {
             super(itemView);
             ctx= itemView.getContext();
             sp = ctx.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
 
-            flag = (ImageView)itemView.findViewById(R.id.flag);
-            languageName = (TextView)itemView.findViewById(R.id.language_name);
+            flag = itemView.findViewById(R.id.flag);
+            languageName = itemView.findViewById(R.id.language_name);
 
             flag.setOnClickListener(this);
             languageName.setOnClickListener(this);
@@ -80,8 +81,6 @@ public class ChooseLanguageAdapter extends RecyclerView.Adapter<ChooseLanguageAd
 
         @Override
         public void onClick(View v) {
-
-            int position = getBindingAdapterPosition();
 
 
             if(v == flag  || v == languageName){
@@ -92,12 +91,7 @@ public class ChooseLanguageAdapter extends RecyclerView.Adapter<ChooseLanguageAd
 
                 Handler handler = new Handler();
 
-                handler.postDelayed(new Runnable() {
-                    @Override
-                    public void run() {
-                        ctx.startActivity(new Intent(ctx, MainActivity.class));
-                    }
-                },200L);
+                handler.postDelayed(() -> ctx.startActivity(new Intent(ctx, MainActivity.class)),200L);
 
 
 

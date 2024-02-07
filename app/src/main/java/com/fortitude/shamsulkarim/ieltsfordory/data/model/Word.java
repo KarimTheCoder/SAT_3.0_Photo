@@ -13,10 +13,17 @@ public class Word {
 
 
     int count;
-    String word, translation,extra,pronun,grammar,example1,example2,example3;
+    String word;
+    String translation;
+    String extra;
+    final String pronun;
+    final String grammar;
+    final String example1;
+    String example2;
+    String example3;
     boolean seen;
     boolean removable;
-    public String level;
+    public final String level;
     public int databasePosition;
     int favNum;
     boolean isFavorite;
@@ -207,7 +214,7 @@ public class Word {
 
     public void initializeAudioPronunciation(){
 
-        audioPronunciation = new LinkedHashMap<String, Integer>();
+        audioPronunciation = new LinkedHashMap<>();
 
         audioPronunciation.put("abjure", R.raw.abjure);
         audioPronunciation.put("abrogate", R.raw.abrogate);
@@ -224,8 +231,7 @@ public class Word {
         initializeAudioPronunciation();
 
 
-        int pronun =   audioPronunciation.get(wordName);
-        return pronun;
+        return audioPronunciation.get(wordName);
     }
 
 

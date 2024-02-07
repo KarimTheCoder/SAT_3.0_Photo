@@ -46,7 +46,7 @@
                     android:id="@+id/favorite_card_word"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginLeft="16dp"
+                    android:layout_marginStart="16dp"
                     android:fontFamily="@font/productreg"
                     android:text="Word"
                     android:textColor="@color/topColor"
@@ -64,7 +64,7 @@
                     app:layout_constraintLeft_toRightOf="@+id/favorite_card_word"
                     app:layout_constraintTop_toTopOf="parent"
                     app:layout_constraintBottom_toBottomOf="parent"
-                    android:layout_marginLeft="16dp" />
+                    android:layout_marginStart="16dp" />
 
                 <TextView
                     android:id="@+id/card_grammar"
@@ -89,7 +89,7 @@
                     android:layout_width="80dp"
                     android:layout_height="70dp"
                     android:padding="0dp"
-                    android:layout_marginRight="16dp"
+                    android:layout_marginEnd="16dp"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
@@ -107,7 +107,7 @@
                     android:layout_width="80dp"
                     android:layout_height="70dp"
                     android:padding="0dp"
-                    android:layout_marginRight="8dp"
+                    android:layout_marginEnd="8dp"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toStartOf="@id/favorite"
                     app:layout_constraintTop_toTopOf="parent"

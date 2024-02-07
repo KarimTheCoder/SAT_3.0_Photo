@@ -32,7 +32,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
     private TextView learnedText,leftText;
     private RoundCornerProgressBar progressBar;
-    private int learnedWordCount,totalWordCount;
+    private int learnedWordCount;
     private Toolbar toolbar;
     private FancyButton getPro;
 
@@ -97,7 +97,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
         // as you specify a parent activity in AndroidManifest.xml.
         int id = item.getItemId();
 
-        //noinspection SimplifiableIfStatement
+
         if (id == R.id.profile_menu_settings) {
             startActivity(new Intent(this, NewSettingActivity.class));
             return true;
@@ -128,7 +128,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
         try{
             setSupportActionBar(toolbar);
-        }catch (NullPointerException i){
+        }catch (NullPointerException ignored){
 
         }
 
@@ -144,6 +144,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
     private void levelPicker(String level){
 
+        int totalWordCount;
         if(level.equalsIgnoreCase("beginner") ){
             totalWordCount = getResources().getStringArray(R.array.beginner_words).length;
 
@@ -155,7 +156,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
             toolbar.setTitle("Beginner");
             learnedText.setText(learnedWordCount+" words learned");
-            leftText.setText(totalWordCount-learnedWordCount+" words left");
+            leftText.setText(totalWordCount -learnedWordCount+" words left");
             progressBar.setMax(totalWordCount);
             progressBar.setProgress(learnedWordCount);
 
@@ -171,7 +172,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
             toolbar.setTitle("Intermediate");
             learnedText.setText(learnedWordCount+" words learned");
-            leftText.setText(totalWordCount-learnedWordCount+" words left");
+            leftText.setText(totalWordCount -learnedWordCount+" words left");
             progressBar.setMax(totalWordCount);
             progressBar.setProgress(learnedWordCount);
 
@@ -183,7 +184,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
             toolbar.setTitle("Advance");
             totalWordCount = getResources().getStringArray(R.array.advanced_words).length;
             learnedText.setText(learnedWordCount+" words learned");
-            leftText.setText(totalWordCount-learnedWordCount+" words left");
+            leftText.setText(totalWordCount -learnedWordCount+" words left");
             progressBar.setMax(totalWordCount);
             progressBar.setProgress(learnedWordCount);
 

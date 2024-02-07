@@ -2,6 +2,8 @@ package com.fortitude.shamsulkarim.ieltsfordory.adapters;
 
 import android.content.Context;
 import android.content.SharedPreferences;
+
+import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -21,20 +23,19 @@ import java.util.List;
 
 public class LanguageAdapter extends RecyclerView.Adapter<LanguageAdapter.LanguageViewHolder> {
 
-    List<Language> languages;
-    Language language = new Language(0,0,"");
+    final List<Language> languages;
+    final Language language = new Language(0,0,"");
     public LanguageAdapter() {
         languages = language.getLanguages();
 
     }
 
+    @NonNull
     @Override
     public LanguageViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
         View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.language_row,parent,false);
 
-        LanguageViewHolder viewHolder = new LanguageViewHolder(view);
-
-        return viewHolder;
+        return new LanguageViewHolder(view);
     }
 
     @Override
@@ -55,18 +56,18 @@ public class LanguageAdapter extends RecyclerView.Adapter<LanguageAdapter.Langua
 
     public class LanguageViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener{
 
-        ImageView flag;
-        TextView languageName;
-        SharedPreferences sp;
-        Context ctx;
+        final ImageView flag;
+        final TextView languageName;
+        final SharedPreferences sp;
+        final Context ctx;
 
         public LanguageViewHolder(View itemView) {
             super(itemView);
             ctx= itemView.getContext();
             sp = ctx.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
 
-            flag = (ImageView)itemView.findViewById(R.id.flag);
-            languageName = (TextView)itemView.findViewById(R.id.language_name);
+            flag = itemView.findViewById(R.id.flag);
+            languageName = itemView.findViewById(R.id.language_name);
             languageName.setTextColor(ctx.getColor(R.color.background_snackbar));
 
             flag.setOnClickListener(this);

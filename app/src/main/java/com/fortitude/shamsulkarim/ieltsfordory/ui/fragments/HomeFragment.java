@@ -101,9 +101,9 @@ public class HomeFragment extends Fragment implements View.OnClickListener{
         int intermediateLearnedSize = sp.getInt("intermediate",0);
         int beginnerLearnedSize = sp.getInt("beginner",0);
 
-        float advancePercentage = (advanceWordLearnedSize*100)/advaceWordSize;
-        float intermediatePercentage = (intermediateLearnedSize*100)/intermediateWordSize;
-        float beginnerPercentage = (beginnerLearnedSize*100)/beginnerWordSize;
+        float advancePercentage = (float) (advanceWordLearnedSize * 100) /advaceWordSize;
+        float intermediatePercentage = (float) (intermediateLearnedSize * 100) /intermediateWordSize;
+        float beginnerPercentage = (float) (beginnerLearnedSize * 100) /beginnerWordSize;
 
         advancePie.setMaxPercentage(100);
         advancePie.setPercentage(advancePercentage);

@@ -7,6 +7,7 @@ import android.content.res.Configuration;
 import android.database.Cursor;
 
 import androidx.activity.OnBackPressedCallback;
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.util.DisplayMetrics;
@@ -38,6 +39,7 @@ import com.muddzdev.styleabletoastlibrary.StyleableToast;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 import mehdi.sakout.fancybuttons.FancyButton;
 
@@ -68,12 +70,11 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
     private Toast toast;
     private long lastBackPressTime = 0;
     private boolean connected;
-    private FirebaseAuth mAuth;
     String toastMsg;
     View homeBottomLine, wordBottomLine, learnedBottomLine, favoriteBottomLine, profileBottomLine;
     int cb;
     public static String practice;
-    FirebaseAuth firebaseAuth = FirebaseAuth.getInstance();
+    final FirebaseAuth firebaseAuth = FirebaseAuth.getInstance();
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -138,11 +139,11 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         double screenInches = Math.sqrt(x+y);
 
 
-        homeButton = (FancyButton)findViewById(R.id.home_button);
-        wordButton = (FancyButton)findViewById(R.id.word_button);
-        learnedButton = (FancyButton)findViewById(R.id.learned_button);
-        favoriteButton = (FancyButton)findViewById(R.id.favorite_button);
-        profileButton = (FancyButton)findViewById(R.id.profile_button);
+        homeButton = findViewById(R.id.home_button);
+        wordButton = findViewById(R.id.word_button);
+        learnedButton = findViewById(R.id.learned_button);
+        favoriteButton = findViewById(R.id.favorite_button);
+        profileButton = findViewById(R.id.profile_button);
 
         homeBottomLine = findViewById(R.id.home_bottom_line);
         wordBottomLine = findViewById(R.id.words_bottom_line);
@@ -150,7 +151,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         favoriteBottomLine = findViewById(R.id.favorite_bottom_line);
         profileBottomLine = findViewById(R.id.profile_bottom_line);
 
-        mAuth = FirebaseAuth.getInstance();
+        FirebaseAuth mAuth = FirebaseAuth.getInstance();
 
         //database
         beginnerDatabase = new BeginnerWordDatabase(this);
@@ -195,15 +196,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         user = firebaseAuth.getCurrentUser();
 
 
-//        bottomNavigation = (BottomNavigation)findViewById(R.id.BottomNavigation);
-//        bottomNavigation.setOnMenuItemClickListener(this);
-
-//        homeView = (ImageView)findViewById(R.id.no_word_home);
-//        wordsView = (ImageView)findViewById(R.id.words);
-//        learnedView = (ImageView)findViewById(R.id.learned);
-//        settingsView = (ImageView)findViewById(R.id.settings);
-//        favoriteView = (ImageView)findViewById(R.id.favorite_home);
-//        bottomBarBackground = (ImageView)findViewById(R.id.bottom_bar_backgroung);
         beginnerFavNumBuilder = new StringBuilder();
         intermediateFavNumBuilder = new StringBuilder();
         advanceFavNumBuilder  = new StringBuilder();
@@ -227,12 +219,12 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
                 ref.child(mAuth.getCurrentUser().getUid()).addChildEventListener(new ChildEventListener() {
 
                     @Override
-                    public void onChildAdded(DataSnapshot dataSnapshot, String s) {
+                    public void onChildAdded(@NonNull DataSnapshot dataSnapshot, String s) {
 
                     }
 
                     @Override
-                    public void onChildChanged(DataSnapshot dataSnapshot, String s) {
+                    public void onChildChanged(@NonNull DataSnapshot dataSnapshot, String s) {
 
 //                if(dataSnapshot.exists()) {
                         String data = dataSnapshot.getValue(String.class);
@@ -242,7 +234,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 
 
                         // if key equals to favorite
-                        if( key.equalsIgnoreCase("advanceFavCount") || key.equalsIgnoreCase("intermediateFavCount") || key.equalsIgnoreCase("beginnerFavCount")){
+                        if( Objects.requireNonNull(key).equalsIgnoreCase("advanceFavCount") || key.equalsIgnoreCase("intermediateFavCount") || key.equalsIgnoreCase("beginnerFavCount")){
 
                             syncDatabasesIfFavDataChanged(data, key);
 
@@ -260,19 +252,19 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
                     }
 
                     @Override
-                    public void onChildRemoved(DataSnapshot dataSnapshot) {
+                    public void onChildRemoved(@NonNull DataSnapshot dataSnapshot) {
 
                     }
 
                     @Override
-                    public void onChildMoved(DataSnapshot dataSnapshot, String s) {
+                    public void onChildMoved(@NonNull DataSnapshot dataSnapshot, String s) {
 
 
 
                     }
 
                     @Override
-                    public void onCancelled(DatabaseError databaseError) {
+                    public void onCancelled(@NonNull DatabaseError databaseError) {
 
 
                     }
@@ -325,21 +317,21 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         while (beginner.moveToNext()){
 
             if(beginner.getString(2).equalsIgnoreCase("true")){
-                beginnerFavNumBuilder.append("+"+beginner.getString(1));
+                beginnerFavNumBuilder.append("+").append(beginner.getString(1));
             }
         }
 
         while (intermediate.moveToNext()){
 
             if(intermediate.getString(2).equalsIgnoreCase("true")){
-                intermediateFavNumBuilder.append("+"+intermediate.getString(1));
+                intermediateFavNumBuilder.append("+").append(intermediate.getString(1));
             }
         }
 
         while (advance.moveToNext()){
 
             if(advance.getString(2).equalsIgnoreCase("true")){
-                advanceFavNumBuilder.append("+"+advance.getString(1));
+                advanceFavNumBuilder.append("+").append(advance.getString(1));
             }
         }
 
@@ -392,7 +384,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             // cleaning database
 
             for(int i = 0; i < advanceSize; i++){
-                advanceDatabase.updateFav(""+(i+1),"False");
+                advanceDatabase.updateFav(String.valueOf(i + 1),"False");
             }
 
             // adding new data
@@ -403,7 +395,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
                 for(int k = 0; k < newDataList.size(); k++){
 
                     int adva = newDataList.get(k)+1;
-                    advanceDatabase.updateFav(""+adva,"True");
+                    advanceDatabase.updateFav(String.valueOf(adva),"True");
 
 
 
@@ -423,7 +415,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             // cleaning database
 
             for(int i = 0; i < intermediateSize; i++){
-                intermediateDatabase.updateFav(""+(i+1),"False");
+                intermediateDatabase.updateFav(String.valueOf(i + 1),"False");
             }
 
             // adding new data
@@ -434,7 +426,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
                 for(int k = 0; k < newDataList.size(); k++){
 
                     int adva = newDataList.get(k)+1;
-                    intermediateDatabase.updateFav(""+adva,"True");
+                    intermediateDatabase.updateFav(String.valueOf(adva),"True");
 
 
 
@@ -455,7 +447,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             // cleaning database
 
             for(int i = 0; i < beginnerSize; i++){
-                beginnerDatabase.updateFav(""+(i+1),"False");
+                beginnerDatabase.updateFav(String.valueOf(i + 1),"False");
             }
 
             // adding new data
@@ -466,7 +458,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
                 for(int k = 0; k < newDataList.size(); k++){
 
                     int adva = newDataList.get(k)+1;
-                    beginnerDatabase.updateFav(""+adva,"True");
+                    beginnerDatabase.updateFav(String.valueOf(adva),"True");
 
 
 
@@ -546,7 +538,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 
@@ -570,7 +562,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         }
 
 
-        if( numBuilder.length() > 0 && numBuilder != null){
+        if(numBuilder.length() > 0){
 
             String lastNum = numBuilder.substring(plusPosition[plusCount-1]+1, numBuilder.length());
             backToNums.add(Integer.parseInt(lastNum));
@@ -600,11 +592,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 
         if( v == homeButton){
 
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_words);
-//            learnedButton.setIconResource(R.drawable.ic_school);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite);
-//            profileButton.setIconResource(R.drawable.ic_person);
             HomeFragment homeFragment = new HomeFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,homeFragment).commit();
 
@@ -621,11 +608,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 
         if(v == wordButton){
 
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_library_books_active);
-//            learnedButton.setIconResource(R.drawable.ic_school);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite);
-//            profileButton.setIconResource(R.drawable.ic_person);
             WordFragment wordFragment = new WordFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,wordFragment).commit();
 
@@ -640,11 +622,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         }
         if(v == learnedButton){
 
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_library_books);
-//            learnedButton.setIconResource(R.drawable.ic_school_active);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite);
-//            profileButton.setIconResource(R.drawable.ic_person);
             LearnedFragment learnedFragment = new LearnedFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag, learnedFragment).commit();
 
@@ -658,11 +635,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         }
         if(v == favoriteButton){
 
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_library_books);
-//            learnedButton.setIconResource(R.drawable.ic_school);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite_active);
-//            profileButton.setIconResource(R.drawable.ic_person);
             FavoriteFragment favoriteWords = new FavoriteFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,favoriteWords).commit();
 
@@ -674,11 +646,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 
         }
         if(v == profileButton){
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_library_books);
-//            learnedButton.setIconResource(R.drawable.ic_school);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite);
-//            profileButton.setIconResource(R.drawable.ic_person_active);
             ProfileFragment setting = new ProfileFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,setting).commit();
 

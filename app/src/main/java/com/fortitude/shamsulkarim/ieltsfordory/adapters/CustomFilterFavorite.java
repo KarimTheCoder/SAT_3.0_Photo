@@ -15,8 +15,8 @@ import java.util.List;
 public class CustomFilterFavorite extends Filter {
 
 
-    private FavoriteRecyclerViewAdapter adapter;
-    private List<Word> filterList;
+    private final FavoriteRecyclerViewAdapter adapter;
+    private final List<Word> filterList;
 
 
     public CustomFilterFavorite(List<Word> filterList,FavoriteRecyclerViewAdapter adapter) {
@@ -41,7 +41,7 @@ public class CustomFilterFavorite extends Filter {
             for (int i=0;i<filterList.size();i++)
             {
                 //CHECK
-                Word word = (Word) filterList.get(i);
+                Word word = filterList.get(i);
                 if(word.getWord().toUpperCase().contains(constraint))
                 {
                     //ADD PLAYER TO FILTERED PLAYERS

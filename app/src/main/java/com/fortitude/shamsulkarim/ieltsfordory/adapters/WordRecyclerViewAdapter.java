@@ -5,6 +5,8 @@ import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.graphics.Typeface;
 import android.speech.tts.TextToSpeech;
+
+import androidx.annotation.NonNull;
 import androidx.cardview.widget.CardView;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
@@ -31,37 +33,29 @@ import mehdi.sakout.fancybuttons.FancyButton;
  */
 
 public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> implements Filterable {
-    ArrayList<Object> words,filterList;
+    ArrayList<Object> words;
+    final ArrayList<Object> filterList;
     CustomFilter filter;
-    List<String> beginnerFav = new ArrayList<>();
-    Context context;
+    final List<String> beginnerFav = new ArrayList<>();
+    final Context context;
     final static int WORD_VIEW_TYPE = 0;
     final static int AD_VIEW_TYPE = 1;
-    SharedPreferences sp;
-    String languageName[] = {"","spanish","hindi","bengali"};
-    int languageId;
+    final SharedPreferences sp;
+    final String[] languageName = {"","spanish","hindi","bengali"};
+    final int languageId;
     int favoriteCount;
     boolean connected = false;
-    int favoriteLevel;
+    final int favoriteLevel;
 
-    BeginnerWordDatabase beginnerDatabase;
-    IntermediatewordDatabase intermediatDatabase;
-    AdvancedWordDatabase advancedDatabase;
+    final BeginnerWordDatabase beginnerDatabase;
+    final IntermediatewordDatabase intermediatDatabase;
+    final AdvancedWordDatabase advancedDatabase;
 
     public WordRecyclerViewAdapter(Context context, ArrayList<Object> words) {
         this.context = context;
 
         sp = context.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
         favoriteLevel = sp.getInt("prevWordSelection",0);
-//        ConnectivityManager connectivityManager = (ConnectivityManager)context.getSystemService(Context.CONNECTIVITY_SERVICE);
-//        if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-//                connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-//            //we are connected to a network
-//            connected = true;
-//        }
-//        else{
-//            connected = false;
-//        }
 
         if(!sp.contains("favoriteCountProfile")){
 
@@ -83,8 +77,9 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
         this.filterList = words;
     }
 
+    @NonNull
     @Override
-    public RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+    public RecyclerView.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
 
         View view;
 
@@ -98,8 +93,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
 
                     view = LayoutInflater.from(parent.getContext()).inflate(R.layout.second_language,parent,false);
                 }
-                WordViewHolder viewHolder = new WordViewHolder(view);
-                return viewHolder;
+                return new WordViewHolder(view);
 
             case AD_VIEW_TYPE:
 
@@ -120,7 +114,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
 
 
     @Override
-    public void onBindViewHolder(RecyclerView.ViewHolder holder, int position) {
+    public void onBindViewHolder(@NonNull RecyclerView.ViewHolder holder, int position) {
 
 
         int viewType = getItemViewType(position);
@@ -179,22 +173,6 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
             case AD_VIEW_TYPE:
 
                 default:
-//
-//                    NativeExpressAdViewHolder nativeExpressHolder =
-//                            (NativeExpressAdViewHolder) holder;
-//                    NativeExpressAdView adView =
-//                            (NativeExpressAdView) words.get(position);
-//                    ViewGroup adCardView = (ViewGroup) nativeExpressHolder.itemView;
-//
-//                    if (adCardView.getChildCount() > 0) {
-//                        adCardView.removeAllViews();
-//                    }
-//                    if (adView.getParent() != null) {
-//                        ((ViewGroup) adView.getParent()).removeView(adView);
-//                    }
-//
-//                    // Add the Native Express ad to the native express ad view.
-//                    adCardView.addView(adView);
 
         }
 
@@ -287,10 +265,17 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
 
 
 
-       TextView wordView,translationView, grammarView, exampleView1, secondTranslation, secondLanguage, englishLanguage;
-        FancyButton favorite, speaker;
-        TextToSpeech tts;
-        CardView cardView;
+       final TextView wordView;
+        final TextView translationView;
+        final TextView grammarView;
+        final TextView exampleView1;
+        final TextView secondTranslation;
+        final TextView secondLanguage;
+        final TextView englishLanguage;
+        final FancyButton favorite;
+        final FancyButton speaker;
+        final TextToSpeech tts;
+        final CardView cardView;
 
 
         public WordViewHolder(View itemView) {
@@ -300,22 +285,17 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
             Typeface ABeeZee = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Regular.ttf");
             Typeface ABeeZeeItalic  = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Italic.ttf");
 
-            englishLanguage = (TextView)itemView.findViewById(R.id.card_language);
-            wordView = (TextView)itemView.findViewById(R.id.favorite_card_word);
-            translationView = (TextView)itemView.findViewById(R.id.favorite_card_translation);
-            grammarView = (TextView)itemView.findViewById(R.id.card_grammar);
-            exampleView1 = (TextView)itemView.findViewById(R.id.card_example1);
-            secondTranslation = (TextView) itemView.findViewById(R.id.card_translation_extra);
-            secondLanguage = (TextView)itemView.findViewById(R.id.card_language_extra);
-            speaker = (FancyButton) itemView.findViewById(R.id.favorite_speaker);
-            cardView = (CardView)itemView.findViewById(R.id.recycler_view_card);
+            englishLanguage = itemView.findViewById(R.id.card_language);
+            wordView = itemView.findViewById(R.id.favorite_card_word);
+            translationView = itemView.findViewById(R.id.favorite_card_translation);
+            grammarView = itemView.findViewById(R.id.card_grammar);
+            exampleView1 = itemView.findViewById(R.id.card_example1);
+            secondTranslation = itemView.findViewById(R.id.card_translation_extra);
+            secondLanguage = itemView.findViewById(R.id.card_language_extra);
+            speaker = itemView.findViewById(R.id.favorite_speaker);
+            cardView = itemView.findViewById(R.id.recycler_view_card);
             cardView.setPreventCornerOverlap(false);
             tts = new TextToSpeech(itemView.getContext(), this);
-
-//            wordView.setTypeface(ABeeZee);
-//            translationView.setTypeface(ABeeZee);
-//            grammarView.setTypeface(ABeeZee);
-//            exampleView1.setTypeface(ABeeZee);
 
             if(languageId == 1){
                 secondLanguage.setTypeface(ABeeZeeItalic);
@@ -325,7 +305,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
 
 
 
-            favorite = (FancyButton) itemView.findViewById(R.id.favorite);
+            favorite = itemView.findViewById(R.id.favorite);
             favorite.setIconResource(R.drawable.favorite_icon);
             favorite.setTag(null);
 
@@ -361,13 +341,13 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
                     beginnerFav.set(listPos,"True");
 
                     if(favoriteLevel == 0){
-                        beginnerDatabase.updateFav(wordPos+"","True");
+                        beginnerDatabase.updateFav(String.valueOf(wordPos),"True");
                     }
                     if( favoriteLevel == 1){
-                        intermediatDatabase.updateFav(wordPos+"","True");
+                        intermediatDatabase.updateFav(String.valueOf(wordPos),"True");
                     }
                     if( favoriteLevel == 2){
-                        advancedDatabase.updateFav(wordPos+"","True");
+                        advancedDatabase.updateFav(String.valueOf(wordPos),"True");
                     }
                     favorite.setIconResource(R.drawable.favorite_icon_active);
                     favorite.setTag(R.drawable.favorite_icon_active);
@@ -384,13 +364,13 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
                     beginnerFav.set(listPos,"False");
 
                     if(favoriteLevel == 0){
-                        beginnerDatabase.updateFav(wordPos+"","False");
+                        beginnerDatabase.updateFav(String.valueOf(wordPos),"False");
                     }
                     if( favoriteLevel == 1){
-                        intermediatDatabase.updateFav(wordPos+"","False");
+                        intermediatDatabase.updateFav(String.valueOf(wordPos),"False");
                     }
                     if( favoriteLevel == 2){
-                        advancedDatabase.updateFav(wordPos+"","False");
+                        advancedDatabase.updateFav(String.valueOf(wordPos),"False");
                     }
                     favorite.setIconResource(R.drawable.favorite_icon);
                     favorite.setTag(null);
@@ -416,7 +396,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
     // Native Express ad ----------------------------------------------------------------------------
 
 
-    public class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
+    public static class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
 
 
         public NativeExpressAdViewHolder(View itemView) {

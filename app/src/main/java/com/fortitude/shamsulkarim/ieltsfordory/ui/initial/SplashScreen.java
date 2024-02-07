@@ -28,14 +28,9 @@ public class SplashScreen extends AppCompatActivity {
     private AdvancedWordDatabase advanceDatabase;
 
     private SharedPreferences sp;
-    private int cb;
 
 
-
-
-
-
-    static public List<Word> words = new ArrayList<>();
+    static public final List<Word> words = new ArrayList<>();
 
 
     //word resource variables
@@ -86,49 +81,6 @@ public class SplashScreen extends AppCompatActivity {
 
             sp.edit().putBoolean("skip",false).apply();
         }
-
-
-        cb = sp.getInt("cb", 0);
-
-//        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-//        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/7234792738");
-//        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
-//
-//
-//        mPublisherInterstitialAd.setAdListener(new AdListener() {
-//            @Override
-//            public void onAdLoaded() {
-//                // Code to be executed when an ad finishes loading.
-//                if( cb != 1){
-//
-//                    mPublisherInterstitialAd.show();
-//                }
-//
-//            }
-//
-//            @Override
-//            public void onAdFailedToLoad(int errorCode) {
-//                // Code to be executed when an ad request fails.
-//            }
-//
-//            @Override
-//            public void onAdOpened() {
-//                // Code to be executed when the ad is displayed.
-//            }
-//
-//            @Override
-//            public void onAdLeftApplication() {
-//                // Code to be executed when the user has left the app.
-//            }
-//
-//            @Override
-//            public void onAdClosed() {
-//                // Code to be executed when when the interstitial ad is closed.
-//            }
-//        });
-
-
-
 
 
         if(!sp.contains("favoriteCountProfile")){
@@ -183,28 +135,25 @@ public class SplashScreen extends AppCompatActivity {
 
         Handler handler =new Handler();
 
-        handler.postDelayed(new Runnable() {
-            @Override
-            public void run() {
+        handler.postDelayed(() -> {
 
 
 
 //                if(sp.getBoolean("skip",false)){
 
-                if(!sp.contains("language")){
+            if(!sp.contains("language")){
 
 
-                    startActivity(new Intent(getApplicationContext(), MainActivity.class));
+                startActivity(new Intent(getApplicationContext(), MainActivity.class));
 
-                }
-                else {
-                    startActivity(new Intent(getApplicationContext(), MainActivity.class));
-                }
-
-
-
-                finish();
             }
+            else {
+                startActivity(new Intent(getApplicationContext(), MainActivity.class));
+            }
+
+
+
+            finish();
         }, 800L);
 
     }
@@ -231,7 +180,7 @@ public class SplashScreen extends AppCompatActivity {
 
             for(int i = 0; i < beginnerWordLength; i++){
 
-                beginnerDatabase.insertData(""+i,"false","false");
+                beginnerDatabase.insertData(String.valueOf(i),"false","false");
 
             }
 
@@ -246,7 +195,7 @@ public class SplashScreen extends AppCompatActivity {
 
             for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
 
-                beginnerDatabase.insertData(""+i,"false","false");
+                beginnerDatabase.insertData(String.valueOf(i),"false","false");
 
 
 
@@ -281,7 +230,7 @@ public class SplashScreen extends AppCompatActivity {
 
             for(int i = 0; i < intermediateWordLength; i++){
 
-                intermediateDatabase.insertData(""+i,"false","false");
+                intermediateDatabase.insertData(String.valueOf(i),"false","false");
 
             }
 
@@ -293,7 +242,7 @@ public class SplashScreen extends AppCompatActivity {
 
             for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
 
-                intermediateDatabase.insertData(""+i,"false","false");
+                intermediateDatabase.insertData(String.valueOf(i),"false","false");
 
             }
             sp.edit().putInt("intermediateWordCount",CURRENTBEGINNERCOUNT).apply();
@@ -321,7 +270,7 @@ public class SplashScreen extends AppCompatActivity {
 
             for(int i = 0; i < advanceWordLength; i++){
 
-                advanceDatabase.insertData(""+i,"false","false");
+                advanceDatabase.insertData(String.valueOf(i),"false","false");
 
             }
 
@@ -335,7 +284,7 @@ public class SplashScreen extends AppCompatActivity {
 
             for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
 
-                advanceDatabase.insertData(""+i,"false","false");
+                advanceDatabase.insertData(String.valueOf(i),"false","false");
 
 
 
@@ -360,17 +309,6 @@ public class SplashScreen extends AppCompatActivity {
         words.clear();
 
         String[] extraArray = new String[getResources().getStringArray(R.array.beginner_words).length];
-
-//        if(SplashScreen.languageId == 0){
-//
-//            for(int i = 0; i < getResources().getStringArray(R.array.beginner_words).length; i++){
-//
-//
-//                extraArray[i] = "";
-//            }
-//
-//        }
-
 
 
         int len = beginnerWordArray.length;

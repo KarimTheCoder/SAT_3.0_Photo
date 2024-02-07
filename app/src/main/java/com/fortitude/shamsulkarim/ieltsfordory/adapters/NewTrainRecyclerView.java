@@ -23,7 +23,6 @@ import com.anjlab.android.iab.v3.BillingProcessor;
 import com.anjlab.android.iab.v3.TransactionDetails;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.data.model.Word;
-import com.google.android.gms.tasks.OnSuccessListener;
 import com.google.firebase.storage.FirebaseStorage;
 import com.google.firebase.storage.StorageReference;
 
@@ -38,29 +37,25 @@ import mehdi.sakout.fancybuttons.FancyButton;
 
 public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.ViewHolder> implements TextToSpeech.OnInitListener{
 
-    private String[] examples  = new String[3];
-    private Word word;
+    private final String[] examples  = new String[3];
+    private final Word word;
     private Bitmap bitmap;
-    private Context ctx;
-    private String[] imageQualityArray = {"High","Medium","Low"};
-    private String[] imageFolderName = {"high","medium","low"};
+    private final Context ctx;
+    private final String[] imageQualityArray = {"High","Medium","Low"};
+    private final String[] imageFolderName = {"high","medium","low"};
     private final static int DEFINATION_VIEW = 0;
     private final static int EXAMPLE_VIEW = 1;
     private final static int SERVER_IMAGE_VIEW = 2;
     private final static int AD_LAYOUT = 3;
-    private static int pos;
-    private int languageId;
-    private SharedPreferences sp;
-    private boolean connected;
-    private TextToSpeech tts;
-    private String level;
-    private int allowPhotoLimit = 0;
-    private FirebaseStorage storage;
-    private StorageReference storageRef;
-    private int cb;
-    private int imageQualityNum;
+    private final int languageId;
+    private final SharedPreferences sp;
+    private final boolean connected;
+    private final TextToSpeech tts;
+    private int allowPhotoLimit;
+    private final StorageReference storageRef;
+    private final int cb;
+    private final int imageQualityNum;
     private boolean advanceMode;
-    private boolean advanceModePurchased;
     private static final int ADVANCE_MODE_LIMIT = 40;
 
 
@@ -68,7 +63,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
 
         tts = new TextToSpeech(context, this);
-        storage = FirebaseStorage.getInstance();
+        FirebaseStorage storage = FirebaseStorage.getInstance();
         storageRef = storage.getReferenceFromUrl("gs://sat-vocabulary-f54ae.appspot.com");
 
 
@@ -84,7 +79,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
         sp = ctx.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
         imageQualityNum = sp.getInt("imageQuality",1);
         advanceMode = sp.getBoolean("advanceMode",false);
-        advanceModePurchased = sp.getBoolean("advanceModePurchased",false);
+        boolean advanceModePurchased = sp.getBoolean("advanceModePurchased", false);
         allowPhotoLimit = sp.getInt("allowPhotoLimit",0);
 
 
@@ -109,7 +104,6 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
         cb = sp.getInt("cb",0);
         languageId = sp.getInt("language",0);
-        level = sp.getString("level","NOTHING");
         examples[0] = word.getExample1();
         examples[1] = word.getExample2();
         examples[2] = word.getExample3();
@@ -121,11 +115,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
             ConnectivityManager cm = (ConnectivityManager)ctx.getSystemService(Context.CONNECTIVITY_SERVICE);
             NetworkInfo netInfo = cm.getActiveNetworkInfo();
-            if (netInfo != null && netInfo.isConnectedOrConnecting()) {
-                return true;
-            } else {
-                return false;
-            }
+            return netInfo != null && netInfo.isConnectedOrConnecting();
 
         }catch (NullPointerException e){
 
@@ -138,8 +128,9 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
 
 
+    @NonNull
     @Override
-    public RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+    public RecyclerView.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
 
 
         View view;
@@ -152,16 +143,14 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
             else {
                 view = LayoutInflater.from(parent.getContext()).inflate(R.layout.train_english_only,parent,false);
             }
-            DefinationAdapter viewHolder = new DefinationAdapter(view);
 
-            return viewHolder;
+            return new DefinationAdapter(view);
         }
 
         if( viewType == AD_LAYOUT){
 
             view = LayoutInflater.from(parent.getContext()).inflate(R.layout.ad_layout,parent,false);
-            BannerAdLayout bannerAdLayout = new BannerAdLayout(view);
-            return bannerAdLayout;
+            return new BannerAdLayout(view);
 
         }
 
@@ -176,16 +165,14 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
             }
 
 
-            ImageViewHolder imageViewHolder = new ImageViewHolder(view);
-            return imageViewHolder;
+            return new ImageViewHolder(view);
 
 
         }
 
         else {
             view = LayoutInflater.from(parent.getContext()).inflate(R.layout.train_examples,parent,false);
-            ExampleAdapter exampleAdapter = new ExampleAdapter(view);
-            return exampleAdapter;
+            return new ExampleAdapter(view);
         }
 
 
@@ -193,10 +180,9 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
     }
 
     @Override
-    public void onBindViewHolder(RecyclerView.ViewHolder holder, int position) {
+    public void onBindViewHolder(@NonNull RecyclerView.ViewHolder holder, int position) {
 
         int viewType = getItemViewType(position);
-        pos = position;
 
         switch (viewType){
 
@@ -240,33 +226,24 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
 
                 if(connected){
-//                    DownloadImage downloadImage = new DownloadImage(imageViewHolder.image,imageViewHolder.imageDownloadProgress,"aquatic");
-//                    downloadImage.execute("aquatic");
                     String wordName = word.getWord().toLowerCase().trim();
 
                     imageViewHolder.imageState.setImageResource(R.drawable.waiting_for_image);
                     imageViewHolder.imageStateText.setText(R.string.waitingForImage);
                     imageViewHolder.imageText.setText(" ");
 
-                    storageRef.child(imageQualityString+"/"+wordName+".png").getBytes(Long.MAX_VALUE).addOnSuccessListener(new OnSuccessListener<byte[]>() {
+                    storageRef.child(imageQualityString+"/"+wordName+".png").getBytes(Long.MAX_VALUE).addOnSuccessListener(bytes -> {
+                        // Use the bytes to display the image
+                        //String path= Environment.getExternalStorageDirectory()+"/"+editTextName.getText().toString();
+                        bitmap = BitmapFactory.decodeByteArray(bytes, 0, bytes.length);
+                        imageViewHolder.image.setImageBitmap(bitmap);
+
+                        imageViewHolder.imageState.setImageResource(0);
+                        imageViewHolder.imageText.setText(examples[2]);
+                        imageViewHolder.imageStateText.setText(" ");
 
 
-                        @Override
-                        public void onSuccess(byte[] bytes) {
-                            // Use the bytes to display the image
-                            //String path= Environment.getExternalStorageDirectory()+"/"+editTextName.getText().toString();
-                            bitmap = BitmapFactory.decodeByteArray(bytes, 0, bytes.length);
-                            imageViewHolder.image.setImageBitmap(bitmap);
-
-                            imageViewHolder.imageState.setImageResource(0);
-                            imageViewHolder.imageText.setText(examples[2]);
-                            imageViewHolder.imageStateText.setText(" ");
-
-
-
-//                imageView.setImageBitmap(Bitmap.createScaledBitmap(bmp, imageView.getWidth(),
-//                        imageView.getHeight(), false));
-                        }});
+                    });
 
 
                 }else {
@@ -317,8 +294,14 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
     public class DefinationAdapter extends RecyclerView.ViewHolder implements View.OnClickListener{
 
-        TextView translation, spanish,languageName, grammar, pronunciation, example1,example2;
-        FancyButton speak;
+        final TextView translation;
+        final TextView spanish;
+        final TextView languageName;
+        final TextView grammar;
+        final TextView pronunciation;
+        final TextView example1;
+        final TextView example2;
+        final FancyButton speak;
         MediaPlayer audioPronunciation;
 
         //Typeface comfortaRegular;
@@ -328,14 +311,14 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
             super(itemView);
             //comfortaRegular = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/Comfortaa-Bold.ttf");
 
-            translation = (TextView)itemView.findViewById(R.id.translation_train);
-            spanish = (TextView)itemView.findViewById(R.id.spanish_translation_train);
-            languageName = (TextView)itemView.findViewById(R.id.spanish);
-            grammar = (TextView)itemView.findViewById(R.id.grammar_train);
-            pronunciation = (TextView)itemView.findViewById(R.id.pronunciation_train);
-            speak = (FancyButton)itemView.findViewById(R.id.train_speaker_icon);
-            example1 = (TextView)itemView.findViewById(R.id.example1);
-            example2 = (TextView)itemView.findViewById(R.id.example2);
+            translation = itemView.findViewById(R.id.translation_train);
+            spanish = itemView.findViewById(R.id.spanish_translation_train);
+            languageName = itemView.findViewById(R.id.spanish);
+            grammar = itemView.findViewById(R.id.grammar_train);
+            pronunciation = itemView.findViewById(R.id.pronunciation_train);
+            speak = itemView.findViewById(R.id.train_speaker_icon);
+            example1 = itemView.findViewById(R.id.example1);
+            example2 = itemView.findViewById(R.id.example2);
             speak.setOnClickListener(this);
 
 
@@ -366,26 +349,23 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
             if(v == speak){
 
 
-               // audioPronunciation= MediaPlayer.create(v.getContext(), word.getAudioPronunciation(word.getWord().toLowerCase()));
-                //audioPronunciation.start();
-
-               tts.setLanguage(Locale.US);
+                tts.setLanguage(Locale.US);
                tts.speak(word.getWord(), TextToSpeech.QUEUE_ADD, null, null);
             }
 
         }
     }
 
-    public class ExampleAdapter extends RecyclerView.ViewHolder{
+    public static class ExampleAdapter extends RecyclerView.ViewHolder{
 
-        TextView example;
+        final TextView example;
         //Typeface comfortaRegular;
 
         public ExampleAdapter(View itemView) {
             super(itemView);
 
            // comfortaRegular = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/Comfortaa-Regular.ttf");
-            example = (TextView)itemView.findViewById(R.id.train_example);
+            example = itemView.findViewById(R.id.train_example);
           //  example.setTypeface(comfortaRegular);
 
 
@@ -393,9 +373,18 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
     }
 
     public class ImageViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener,BillingProcessor.IBillingHandler{
-        BillingProcessor bp;
-        ImageView image, imageState, imageQualitySetting, advance_mode_enabled_image;
-        TextView imageText,imageStateText, imageQualitySettingText, aip_title, aip_sustitle, advance_mode_enabled_text,advance_mode_enabled_subtext;
+        final BillingProcessor bp;
+        final ImageView image;
+        final ImageView imageState;
+        final ImageView imageQualitySetting;
+        ImageView advance_mode_enabled_image;
+        final TextView imageText;
+        final TextView imageStateText;
+        final TextView imageQualitySettingText;
+        TextView aip_title;
+        TextView aip_sustitle;
+        TextView advance_mode_enabled_text;
+        TextView advance_mode_enabled_subtext;
         FancyButton enableAdvanceMode;
 
 
@@ -404,12 +393,12 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
             bp = new BillingProcessor(ctx, "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA98YWVJsUyEuoQ0K1WBTH0V6LEzJBUGN7tHWmxjjt13Ds69rSMWTV3PUFTAhICPE5ASr2ytCraYvb/9u9VlmFbEcs1IKlqLRI09bz1vo3wjOHsqLIKDURFm3wZt5zfkuWZ7rCScPnZwkDw4/GgkNeCEO/BCBZ71EkxEYidp7O4rVYF2pHqB4+txCtcfz+Oj/sY9zVzj/S/hBNBUQ7vX7oyTHx1rm7fW7zEWAu4qWNPv31vU3kpZLW4iaL5bSNDUFUtJTmUU5aLESRmgZVv4/SxQCwLc9IdsoIQESg2aAmMe5n35WQi1HHagFmg0uFCvWUqMcxwV0hA2iIQRR1HW7ReQIDAQAB", this);
 
-            image = (ImageView)itemView.findViewById(R.id.server_image);
-            imageQualitySetting = (ImageView)itemView.findViewById(R.id.image_quality);
-            imageQualitySettingText = (TextView)itemView.findViewById(R.id.image_quality_text);
-            imageState = (ImageView)itemView.findViewById(R.id.server_image_state);
-            imageText = (TextView)itemView.findViewById(R.id.image_text);
-            imageStateText = (TextView) itemView.findViewById(R.id.state_text);
+            image = itemView.findViewById(R.id.server_image);
+            imageQualitySetting = itemView.findViewById(R.id.image_quality);
+            imageQualitySettingText = itemView.findViewById(R.id.image_quality_text);
+            imageState = itemView.findViewById(R.id.server_image_state);
+            imageText = itemView.findViewById(R.id.image_text);
+            imageStateText = itemView.findViewById(R.id.state_text);
 
 
 
@@ -528,23 +517,12 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
     private class BannerAdLayout extends  RecyclerView.ViewHolder{
 
 
-
-        private Context context;
-        private View view;
-
         public BannerAdLayout(View itemView) {
             super(itemView);
-            context = itemView.getContext();
-            view = itemView;
 
             if( cb != 1){
 
-                showNativeAd();
             }
-
-        }
-
-        private void showNativeAd() {
 
         }
 

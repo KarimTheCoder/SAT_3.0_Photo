@@ -56,8 +56,6 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_marginEnd="8dp"
-                        android:layout_marginLeft="16dp"
-                        android:layout_marginRight="8dp"
                         android:layout_marginStart="16dp"
 
 
@@ -126,19 +124,19 @@
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:layout_marginTop="16dp"
-                android:layout_marginLeft="16dp"
+                android:layout_marginStart="16dp"
                 android:src="@drawable/ic_words"
                 android:layout_below="@+id/status_card"
-                />
+                android:contentDescription="TODO" />
 
             <TextView
                 android:id="@+id/words_text"
                 android:layout_width="wrap_content"
                 android:layout_height="19dp"
                 android:layout_alignBottom="@+id/word_image"
-                android:layout_marginLeft="16dp"
+                android:layout_marginStart="16dp"
                 android:layout_marginTop="8dp"
-                android:layout_toRightOf="@+id/word_image"
+                android:layout_toEndOf="@+id/word_image"
                 android:fontFamily="@font/productreg"
                 android:text="Words learned"
                 android:textColor="@color/topColor" />
@@ -148,9 +146,9 @@
                 android:layout_width="wrap_content"
                 android:layout_height="26dp"
                 android:layout_alignBottom="@+id/word_image"
-                android:layout_marginLeft="8dp"
+                android:layout_marginStart="8dp"
                 android:layout_marginTop="8dp"
-                android:layout_toRightOf="@id/words_text"
+                android:layout_toEndOf="@id/words_text"
                 android:fontFamily="@font/sanf_regular"
                 android:text="200"
 
@@ -162,11 +160,11 @@
                 android:layout_width="match_parent"
                 android:layout_height="30dp"
                 android:layout_marginBottom="8dp"
-                android:layout_marginLeft="0dp"
+                android:layout_marginStart="0dp"
 
 
-                android:layout_alignLeft="@id/words_text"
-                android:layout_marginRight="52dp"
+                android:layout_alignStart="@id/words_text"
+                android:layout_marginEnd="52dp"
                 android:layout_marginTop="16dp"
 
                 android:layout_below="@id/words_text"
@@ -178,11 +176,11 @@
                 android:id="@+id/bug_image"
                 android:layout_width="25dp"
                 android:layout_height="25dp"
-                android:layout_marginLeft="16dp"
+                android:layout_marginStart="16dp"
                 android:layout_marginTop="8dp"
                 android:src="@drawable/ic_bug_black"
                 android:layout_below="@+id/profile_progress_words"
-                />
+                android:contentDescription="TODO" />
 
 
             <TextView
@@ -190,9 +188,9 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_below="@+id/profile_progress_words"
-                android:layout_marginLeft="16dp"
+                android:layout_marginStart="16dp"
                 android:layout_marginTop="8dp"
-                android:layout_toRightOf="@+id/bug_image"
+                android:layout_toEndOf="@+id/bug_image"
                 android:fontFamily="@font/productreg"
                 android:text="Bug a report"
 
@@ -203,7 +201,7 @@
                 android:id="@+id/text_detail"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_alignLeft="@+id/bug_text"
+                android:layout_alignStart="@+id/bug_text"
                 android:layout_below="@+id/bug_text"
                 android:fontFamily="@font/productreg"
                 android:text="Report any bugs or mistakes"
@@ -216,11 +214,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="8dp"
 
-                android:layout_marginRight="52dp"
+                android:layout_marginEnd="52dp"
                 android:layout_marginTop="16dp"
                 android:layout_below="@+id/text_detail"
 
-                android:layout_alignLeft="@+id/bug_text"
+                android:layout_alignStart="@+id/bug_text"
 
                 android:elevation="2dp"
                 android:paddingBottom="10dp"
@@ -239,10 +237,11 @@
                 android:id="@+id/alarm_icon"
                 android:layout_width="25dp"
                 android:layout_height="25dp"
-                android:layout_marginLeft="16dp"
+                android:layout_marginStart="16dp"
                 android:layout_below="@+id/report_bug"
                 android:layout_marginTop="8dp"
-                app:srcCompat="@android:drawable/ic_lock_idle_alarm" />
+                app:srcCompat="@android:drawable/ic_lock_idle_alarm"
+                android:contentDescription="TODO" />
 
 
             <TextView
@@ -251,8 +250,8 @@
                 android:layout_height="wrap_content"
                 android:layout_alignBottom="@id/alarm_icon"
                 android:layout_alignTop="@+id/alarm_icon"
-                android:layout_marginLeft="16dp"
-                android:layout_toRightOf="@+id/alarm_icon"
+                android:layout_marginStart="16dp"
+                android:layout_toEndOf="@+id/alarm_icon"
                 android:fontFamily="@font/productreg"
                 android:gravity="center"
                 android:text="Set a reminder to study"
@@ -262,7 +261,7 @@
                 android:id="@+id/alarm_time"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_alignLeft="@+id/set_alarm_text"
+                android:layout_alignStart="@+id/set_alarm_text"
                 android:layout_below="@+id/set_alarm_text"
                 android:fontFamily="@font/productreg"
 
@@ -278,11 +277,11 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="8dp"
-                android:layout_marginRight="52dp"
+                android:layout_marginEnd="52dp"
                 android:layout_marginTop="16dp"
                 android:layout_below="@+id/alarm_time"
 
-                android:layout_alignLeft="@+id/bug_text"
+                android:layout_alignStart="@+id/bug_text"
 
                 android:elevation="2dp"
                 android:paddingBottom="10dp"
@@ -303,7 +302,7 @@
                 android:layout_height="wrap_content"
 
                 android:layout_alignBottom="@id/alarm_icon"
-                android:layout_alignRight="@id/set_alarm"
+                android:layout_alignEnd="@id/set_alarm"
                 android:layout_alignTop="@+id/alarm_icon"
 
 

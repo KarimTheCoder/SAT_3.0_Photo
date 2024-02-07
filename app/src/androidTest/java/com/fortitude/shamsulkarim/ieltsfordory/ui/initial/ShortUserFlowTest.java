@@ -50,9 +50,9 @@ public class ShortUserFlowTest {
 
 
 
-        clickHomeCard(ADVANCE_CARD);
-        clickHomeCard(INTERMEDIATE_CARD);
-        clickHomeCard(BEGINNER_CARD);
+        clickHomeCard();
+        clickHomeCard();
+        clickHomeCard();
         clickOnSettingsInStartTrainingToolbar();
         clickBottombar();
         clickOnSettingsInProfileToolbar();
@@ -144,7 +144,7 @@ public class ShortUserFlowTest {
         pressBack();
     }
 
-    private static void clickHomeCard(int card) {
+    private static void clickHomeCard() {
         ViewInteraction cardView = onView(
                 allOf(withId(R.id.advance_card_home)));
         cardView.perform(click());

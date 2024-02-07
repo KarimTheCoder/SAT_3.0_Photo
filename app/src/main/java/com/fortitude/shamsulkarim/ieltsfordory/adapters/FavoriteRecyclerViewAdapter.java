@@ -4,6 +4,8 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.graphics.Typeface;
 import android.speech.tts.TextToSpeech;
+
+import androidx.annotation.NonNull;
 import androidx.cardview.widget.CardView;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
@@ -32,17 +34,18 @@ import mehdi.sakout.fancybuttons.FancyButton;
 public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRecyclerViewAdapter.WordViewHolder>  implements Filterable {
 
 
-    List<Boolean> isFav = new ArrayList<>();
-    List<Word> words,filterList;
+    final List<Boolean> isFav = new ArrayList<>();
+    List<Word> words;
+    final List<Word> filterList;
     CustomFilterFavorite filter;
-    Context context;
-    AdvancedWordDatabase aDb;
-    BeginnerWordDatabase bDb;
-    IntermediatewordDatabase iDb;
-    SharedPreferences sp;
-    int languageId;
+    final Context context;
+    final AdvancedWordDatabase aDb;
+    final BeginnerWordDatabase bDb;
+    final IntermediatewordDatabase iDb;
+    final SharedPreferences sp;
+    final int languageId;
     int favoriteCount;
-    String languageName[] = {"","spanish","hindi","bengali"};
+    final String[] languageName = {"","spanish","hindi","bengali"};
 
 
     public FavoriteRecyclerViewAdapter(Context context, List<Word> words) {
@@ -89,8 +92,9 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
     }
 
 
+    @NonNull
     @Override
-    public WordViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+    public WordViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
         View view;
         if(languageId >= 1){
 
@@ -102,21 +106,17 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
         }
 
 
-
-        WordViewHolder viewHolder = new WordViewHolder(view);
-        return viewHolder;
+        return new WordViewHolder(view);
     }
 
 
 
 
-    public void onBindViewHolder(WordViewHolder holder, int position) {
+    public void onBindViewHolder(@NonNull WordViewHolder holder, int position) {
 
-        int pos = position;
+        Word word = words.get(position);
 
-        Word word = words.get(pos);
-
-        if(isFav.get(pos) == true){
+        if(isFav.get(position)){
 
 
             holder.favorite.setIconResource(R.drawable.favorite_icon_active);
@@ -187,56 +187,39 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
 
     class WordViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener, TextToSpeech.OnInitListener{
 
-        TextView wordView,translationView, grammarView, exampleView1,exampleView2,exampleView3,secondLanguageName,secondTranslation;
-        FancyButton favorite, speaker;
-        TextToSpeech tts;
-        CardView cardView;
+        final TextView wordView;
+        final TextView translationView;
+        final TextView grammarView;
+        final TextView exampleView1;
+        final TextView exampleView2;
+        final TextView exampleView3;
+        final TextView secondLanguageName;
+        final TextView secondTranslation;
+        final FancyButton favorite;
+        final FancyButton speaker;
+        final TextToSpeech tts;
+        final CardView cardView;
 
 
         public WordViewHolder(View itemView) {
             super(itemView);
-            Typeface ABeeZee = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Regular.ttf");
-            Typeface ABeeZeeItalic  = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Italic.ttf");
             tts = new TextToSpeech(itemView.getContext(), this);
 
             //englishLanguage = (TextView)itemView.findViewById(R.id.favorite_second_language);
-            secondLanguageName = (TextView)itemView.findViewById(R.id.favorite_second_language2);
-            secondTranslation = (TextView)itemView.findViewById(R.id.favorite_second_translation);
-            wordView = (TextView)itemView.findViewById(R.id.favorite_card_word);
-            translationView = (TextView)itemView.findViewById(R.id.favorite_card_translation);
-            grammarView = (TextView)itemView.findViewById(R.id.favorite_card_grammar);
+            secondLanguageName = itemView.findViewById(R.id.favorite_second_language2);
+            secondTranslation = itemView.findViewById(R.id.favorite_second_translation);
+            wordView = itemView.findViewById(R.id.favorite_card_word);
+            translationView = itemView.findViewById(R.id.favorite_card_translation);
+            grammarView = itemView.findViewById(R.id.favorite_card_grammar);
 
-            exampleView1 = (TextView)itemView.findViewById(R.id.favorite_card_example1);
-            exampleView2 = (TextView)itemView.findViewById(R.id.favorite_card_example2);
-            exampleView3 = (TextView)itemView.findViewById(R.id.favorite_card_example3);
-            speaker = (FancyButton) itemView.findViewById(R.id.favorite_speaker);
-            cardView = (CardView)itemView.findViewById(R.id.recycler_view_card);
+            exampleView1 = itemView.findViewById(R.id.favorite_card_example1);
+            exampleView2 = itemView.findViewById(R.id.favorite_card_example2);
+            exampleView3 = itemView.findViewById(R.id.favorite_card_example3);
+            speaker = itemView.findViewById(R.id.favorite_speaker);
+            cardView = itemView.findViewById(R.id.recycler_view_card);
             cardView.setPreventCornerOverlap(false);
 
-//
-//            wordView.setTypeface(ABeeZee);
-//            translationView.setTypeface(ABeeZee);
-//            grammarView.setTypeface(ABeeZee);
-//
-//            exampleView1.setTypeface(ABeeZee);
-//
-//
-//            exampleView2.setTypeface(ABeeZee);
-//            exampleView3.setTypeface(ABeeZee);
-//
-//            if(languageId == 1){
-//                secondLanguageName.setTypeface(ABeeZeeItalic);
-//                secondTranslation.setTypeface(ABeeZee);
-////                secondLanguageName.setText("Spanish");
-//            }
-//            if(languageId == 2){
-//                secondLanguageName.setText("Bangla");
-//            }
-//            if(languageId == 3){
-//                secondLanguageName.setText("Hindi");
-//            }
-
-            favorite = (FancyButton) itemView.findViewById(R.id.favorite_favorite);
+            favorite = itemView.findViewById(R.id.favorite_favorite);
             favorite.setOnClickListener(this);
             speaker.setOnClickListener(this);
 
@@ -278,18 +261,18 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
 
                     if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("beginner")){
 
-                        bDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","False");
+                        bDb.updateFav(String.valueOf(words.get(getBindingAdapterPosition()).databasePosition),"False");
 
                     }
 
                     if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("intermediate")){
-                        iDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","False");
+                        iDb.updateFav(String.valueOf(words.get(getBindingAdapterPosition()).databasePosition),"False");
 
                     }
 
                     if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("advance")){
 
-                        aDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","False");
+                        aDb.updateFav(String.valueOf(words.get(getBindingAdapterPosition()).databasePosition),"False");
 
 
                     }
@@ -309,17 +292,17 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
 
                     if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("beginner")){
 
-                        bDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","True");
+                        bDb.updateFav(String.valueOf(words.get(getBindingAdapterPosition()).databasePosition),"True");
                     }
 
                     if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("interediate")){
-                        iDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","True");
+                        iDb.updateFav(String.valueOf(words.get(getBindingAdapterPosition()).databasePosition),"True");
 
                     }
 
                     if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("advance")){
 
-                        aDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","True");
+                        aDb.updateFav(String.valueOf(words.get(getBindingAdapterPosition()).databasePosition),"True");
 
 
                     }

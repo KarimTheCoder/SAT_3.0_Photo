@@ -12,8 +12,8 @@ import java.util.ArrayList;
 
 public class CustomFilterIntermediate extends Filter {
 
-    IntermediateAdapter adapter;
-    ArrayList<Object> filterList;
+    final IntermediateAdapter adapter;
+    final ArrayList<Object> filterList;
 
 
     public CustomFilterIntermediate(ArrayList<Object> filterList,IntermediateAdapter adapter)

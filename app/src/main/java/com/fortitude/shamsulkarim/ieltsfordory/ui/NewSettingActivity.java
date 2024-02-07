@@ -1,15 +1,12 @@
 package com.fortitude.shamsulkarim.ieltsfordory.ui;
 
 import android.app.Activity;
-import android.app.ProgressDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Handler;
 
-import androidx.activity.result.ActivityResult;
-import androidx.activity.result.ActivityResultCallback;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
@@ -38,10 +35,8 @@ import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 import com.google.android.gms.common.api.ApiException;
-import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.firebase.auth.AuthCredential;
-import com.google.firebase.auth.AuthResult;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.auth.GoogleAuthProvider;
@@ -55,6 +50,7 @@ import com.yarolegovich.lovelydialog.LovelyStandardDialog;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 import mehdi.sakout.fancybuttons.FancyButton;
 
@@ -67,11 +63,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private static String ADVANCE_FAVORITE,ADVANCE_LEARNED, BEGINNER_FAVORITE, BEGINNER_LEARNED,INTERMEDIATE_FAVORITE,INTERMEDIATE_LEARNED, USER_NAME;
     private List<Integer> savedBeginnerFav, savedAdvanceFav,savedIntermediateFav;
 
-    private Toolbar  toolbar;
     private FancyButton save;
     private Spinner wps, rps,imageQualitySpinner;
-    private RecyclerView.Adapter adapter;
-    private RecyclerView.LayoutManager layoutManager;
     private int wordsPerSession,repeatationPerSession;
     private SharedPreferences sp;
     private SwitchButton soundSwitch;
@@ -89,10 +82,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private FancyButton signIn;
 
     private TextView userName, userDetail;
-    // firebase database
-    private FirebaseDatabase firebaseDatabase;
     private DatabaseReference ref;
-    private int isPrevUser = 0;
+    private final int isPrevUser = 0;
     private boolean connected;
     private ActivityResultLauncher<Intent> activityResultLauncher;
 
@@ -101,8 +92,6 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_new_setting);
-        adapter = new LanguageAdapter();
-        layoutManager = new LinearLayoutManager(this,LinearLayoutManager.HORIZONTAL,true);
         privacyPolicyCard = findViewById(R.id.privacy_policy_card);
         privacyPolicyCard.setOnClickListener(this);
 
@@ -111,7 +100,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         initialization();
         setSpinner();
 
-        soundSwitch = (SwitchButton) findViewById(R.id.sound_switch);
+        soundSwitch = findViewById(R.id.sound_switch);
         soundSwitch.setOnClickListener(this);
 
         switchState = sp.getBoolean("soundState", true);
@@ -229,11 +218,11 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
 
                 @Override
-                public void onChildAdded(DataSnapshot dataSnapshot, String s) {
+                public void onChildAdded(@NonNull DataSnapshot dataSnapshot, String s) {
                 }
 
                 @Override
-                public void onChildChanged(DataSnapshot dataSnapshot, String s) {
+                public void onChildChanged(@NonNull DataSnapshot dataSnapshot, String s) {
 
 //                if(dataSnapshot.exists()) {
                     String data = dataSnapshot.getValue(String.class);
@@ -242,7 +231,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                    // Toast.makeText(getApplicationContext(),key+" "+ data, Toast.LENGTH_SHORT).show();
 
                     // if key equals to favorite
-                    if( key.equalsIgnoreCase("advanceFavCount") || key.equalsIgnoreCase("intermediateFavCount") || key.equalsIgnoreCase("beginnerFavCount")){
+                    if( Objects.requireNonNull(key).equalsIgnoreCase("advanceFavCount") || key.equalsIgnoreCase("intermediateFavCount") || key.equalsIgnoreCase("beginnerFavCount")){
 
                         syncDatabasesIfFavDataChanged(data, key);
 
@@ -262,20 +251,20 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                 }
 
                 @Override
-                public void onChildRemoved(DataSnapshot dataSnapshot) {
+                public void onChildRemoved(@NonNull DataSnapshot dataSnapshot) {
 
 
                 }
 
                 @Override
-                public void onChildMoved(DataSnapshot dataSnapshot, String s) {
+                public void onChildMoved(@NonNull DataSnapshot dataSnapshot, String s) {
 
 
 
                 }
 
                 @Override
-                public void onCancelled(DatabaseError databaseError) {
+                public void onCancelled(@NonNull DatabaseError databaseError) {
 
 
                 }
@@ -287,42 +276,20 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         activityResultLauncher =
                 registerForActivityResult(
                         new ActivityResultContracts.StartActivityForResult(),
-                        new ActivityResultCallback<ActivityResult>() {
-                            @Override
-                            public void onActivityResult(ActivityResult result) {
+                        result -> {
 
-                                if (result.getResultCode() == Activity.RESULT_OK) {
-                                    Intent data = result.getData();
-                                    int requestCode = result.getResultCode();
+                            if (result.getResultCode() == Activity.RESULT_OK) {
+                                Intent data = result.getData();
+                                int requestCode = result.getResultCode();
 
-                                    // Do something with the data
+                                // Do something with the data
 
-                                    // Result returned from launching the Intent from GoogleSignInApi.getSignInIntent(...);
-                                    if (requestCode == RC_SIGN_IN) {
-                                        Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
-                                        try {
-                                            // Google Sign In was successful, authenticate with Firebase
-                                            GoogleSignInAccount account = task.getResult(ApiException.class);
-                                            firebaseAuthWithGoogle(account);
-
-                                            progressStatus(false);
-
-                                            // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
-                                        } catch (ApiException e) {
-                                            // Google Sign In failed, update UI appropriately
-                                            Log.w(TAG, "Google sign in failed", e);
-                                            //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
-                                            // [START_EXCLUDE]
-                                            updateUI(null);
-                                            // [END_EXCLUDE]
-                                        }
-                                    }
-
-                                }
-
-
+                                // Result returned from launching the Intent from GoogleSignInApi.getSignInIntent(...);
 
                             }
+
+
+
                         }
                 );
 
@@ -332,11 +299,11 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private void initialization(){
 
         sp = this.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
-        toolbar = (Toolbar)findViewById(R.id.ns_toolbar);
-        save = (FancyButton)findViewById(R.id.ns_save);
-        wps = (Spinner)findViewById(R.id.wps_spinner);
-        rps = (Spinner)findViewById(R.id.rps_spinner);
-        imageQualitySpinner = (Spinner)findViewById(R.id.image_quality_spinner);
+        Toolbar toolbar = findViewById(R.id.ns_toolbar);
+        save = findViewById(R.id.ns_save);
+        wps = findViewById(R.id.wps_spinner);
+        rps = findViewById(R.id.rps_spinner);
+        imageQualitySpinner = findViewById(R.id.image_quality_spinner);
         toolbar.setTitle("Settings");
         ///---------------
 
@@ -358,9 +325,9 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         }
 
 
-        signIn = (FancyButton)findViewById(R.id.ns_sign_in);
-        userName = (TextView)findViewById(R.id.ns_username);
-        userDetail = (TextView)findViewById(R.id.user_detail);
+        signIn = findViewById(R.id.ns_sign_in);
+        userName = findViewById(R.id.ns_username);
+        userDetail = findViewById(R.id.user_detail);
 
         //Firebase and Google Sign-In
         // [START config_signin]
@@ -372,7 +339,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         // [END config_signin]
         mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
         mAuth = FirebaseAuth.getInstance();
-        firebaseDatabase = FirebaseDatabase.getInstance();
+        // firebase database
+        FirebaseDatabase firebaseDatabase = FirebaseDatabase.getInstance();
         ref = firebaseDatabase.getReference();
 
         //database
@@ -447,12 +415,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
         // Google sign out
         mGoogleSignInClient.signOut().addOnCompleteListener(this,
-                new OnCompleteListener<Void>() {
-                    @Override
-                    public void onComplete(@NonNull Task<Void> task) {
-                        updateUI(null);
-                    }
-                });
+                task -> updateUI(null));
     }
 
     private void updateUI(FirebaseUser user) {
@@ -472,20 +435,6 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             userDetail.setText("Sign in to save your progress");
             signIn.setText("Sing in");
         }
-        //  hideProgressDialog();
-//        if (user != null) {
-//            mStatusTextView.setText(getString(R.string.google_status_fmt, user.getEmail()));
-//            mDetailTextView.setText(getString(R.string.firebase_status_fmt, user.getUid()));
-//
-//            findViewById(R.id.sign_in_button).setVisibility(View.GONE);
-//            findViewById(R.id.sign_out_and_disconnect).setVisibility(View.VISIBLE);
-//        } else {
-//            mStatusTextView.setText(R.string.signed_out);
-//            mDetailTextView.setText(null);
-//
-//            findViewById(R.id.sign_in_button).setVisibility(View.VISIBLE);
-//            findViewById(R.id.sign_out_and_disconnect).setVisibility(View.GONE);
-//        }
     }
 
 
@@ -558,23 +507,10 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         int i = sp.getInt("language",0);
 
         if( i == 0){
-//
-//            spanishFlag.setImageResource(R.drawable.spanish_flag);
-//            englishFlag.setImageResource(R.drawable.english_flag_selected);
-//
-//            spanishText.setTypeface(null, Typeface.NORMAL);
-//            englishText.setTypeface(null, Typeface.BOLD);
 
         }
 
         if( i == 1){
-
-//            spanishFlag.setImageResource(R.drawable.spanish_flag_selected);
-//            englishFlag.setImageResource(R.drawable.english_flag);
-//
-//
-//            spanishText.setTypeface(null, Typeface.BOLD);
-//            englishText.setTypeface(null, Typeface.NORMAL);
 
         }
 
@@ -601,12 +537,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                     .setIcon(R.drawable.data_found)
                     .setTitle("Found saved progress!")
                     .setMessage("Do you want to sync the progress?")
-                    .setPositiveButton(android.R.string.ok, new View.OnClickListener() {
-                        @Override
-                        public void onClick(View v) {
-                            syncSQL();
-                        }
-                    })
+                    .setPositiveButton(android.R.string.ok, v -> syncSQL())
                     .setNegativeButton(android.R.string.no, null)
                     .show();
         }
@@ -620,14 +551,14 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         //Toast.makeText(NewSettingActivity.this,"get firebase",Toast.LENGTH_LONG).show();
 
         try{
-            ref.child(mAuth.getCurrentUser().getUid()).addChildEventListener(new ChildEventListener() {
+            ref.child(Objects.requireNonNull(mAuth.getCurrentUser()).getUid()).addChildEventListener(new ChildEventListener() {
 
                 int i = 0;
-                String[] strData = new String[7];
+                final String[] strData = new String[7];
                 Boolean askOnce = false;
 
                 @Override
-                public void onChildAdded(DataSnapshot dataSnapshot, String s) {
+                public void onChildAdded(@NonNull DataSnapshot dataSnapshot, String s) {
 
 
 
@@ -701,22 +632,22 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
 
                 @Override
-                public void onChildChanged(DataSnapshot dataSnapshot, String s) {
+                public void onChildChanged(@NonNull DataSnapshot dataSnapshot, String s) {
 
                 }
 
                 @Override
-                public void onChildRemoved(DataSnapshot dataSnapshot) {
+                public void onChildRemoved(@NonNull DataSnapshot dataSnapshot) {
 
                 }
 
                 @Override
-                public void onChildMoved(DataSnapshot dataSnapshot, String s) {
+                public void onChildMoved(@NonNull DataSnapshot dataSnapshot, String s) {
 
                 }
 
                 @Override
-                public void onCancelled(DatabaseError databaseError) {
+                public void onCancelled(@NonNull DatabaseError databaseError) {
 
                 }
             });
@@ -739,7 +670,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 
@@ -763,7 +694,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         }
 
 
-        if( numBuilder.length() > 0 && numBuilder != null){
+        if(numBuilder.length() > 0){
 
             String lastNum = numBuilder.substring(plusPosition[plusCount-1]+1, numBuilder.length());
             backToNums.add(Integer.parseInt(lastNum));
@@ -794,55 +725,52 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
         Handler handler = new Handler();
 
-        handler.postDelayed(new Runnable() {
-            @Override
-            public void run() {
+        handler.postDelayed(() -> {
 
 
 
-                if(savedBeginnerFav.size() > 0){
+            if(savedBeginnerFav.size() > 0){
 
-                    for(int i = 0; i < savedBeginnerFav.size(); i++){
+                for(int i = 0; i < savedBeginnerFav.size(); i++){
 
-                        int begi = savedBeginnerFav.get(i)+1;
+                    int begi = savedBeginnerFav.get(i)+1;
 
-                        beginnerDatabase.updateFav(""+begi,"True");
+                    beginnerDatabase.updateFav(String.valueOf(begi),"True");
 
-                    }
+                }
+
+
+            }
+
+            if(savedIntermediateFav.size() > 0){
+
+                for(int j = 0; j < savedIntermediateFav.size(); j++){
+
+                    int inte = savedIntermediateFav.get(j)+1;
+
+                    intermediateDatabase.updateFav(String.valueOf(inte),"True");
 
 
                 }
 
-                if(savedIntermediateFav.size() > 0){
+            }
 
-                    for(int j = 0; j < savedIntermediateFav.size(); j++){
+            if(savedAdvanceFav.size() > 0){
 
-                        int inte = savedIntermediateFav.get(j)+1;
+                for(int k = 0; k < savedAdvanceFav.size(); k++){
 
-                        intermediateDatabase.updateFav(""+inte,"True");
+                    int adva = savedAdvanceFav.get(k)+1;
+                    advanceDatabase.updateFav(String.valueOf(adva),"True");
 
 
-                    }
 
                 }
 
-                if(savedAdvanceFav.size() > 0){
-
-                    for(int k = 0; k < savedAdvanceFav.size(); k++){
-
-                        int adva = savedAdvanceFav.get(k)+1;
-                        advanceDatabase.updateFav(""+adva,"True");
-
-
-
-                    }
-
-                }
+            }
 
 
 
 //                Toast.makeText(getApplicationContext(), "syncing sql...", Toast.LENGTH_SHORT).show();
-            }
         }, 0L);
 
 
@@ -868,7 +796,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             // cleaning database
 
             for(int i = 0; i < advanceSize; i++){
-                advanceDatabase.updateFav(""+(i+1),"False");
+                advanceDatabase.updateFav(String.valueOf(i + 1),"False");
             }
 
             // adding new data
@@ -879,7 +807,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                 for(int k = 0; k < newDataList.size(); k++){
 
                     int adva = newDataList.get(k)+1;
-                    advanceDatabase.updateFav(""+adva,"True");
+                    advanceDatabase.updateFav(String.valueOf(adva),"True");
 
 
 
@@ -898,7 +826,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             // cleaning database
 
             for(int i = 0; i < intermediateSize; i++){
-                intermediateDatabase.updateFav(""+(i+1),"False");
+                intermediateDatabase.updateFav(String.valueOf(i + 1),"False");
             }
 
             // adding new data
@@ -909,7 +837,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                 for(int k = 0; k < newDataList.size(); k++){
 
                     int adva = newDataList.get(k)+1;
-                    intermediateDatabase.updateFav(""+adva,"True");
+                    intermediateDatabase.updateFav(String.valueOf(adva),"True");
 
 
 
@@ -929,7 +857,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             // cleaning database
 
             for(int i = 0; i < beginnerSize; i++){
-                beginnerDatabase.updateFav(""+(i+1),"False");
+                beginnerDatabase.updateFav(String.valueOf(i + 1),"False");
             }
 
             // adding new data
@@ -940,7 +868,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                 for(int k = 0; k < newDataList.size(); k++){
 
                     int adva = newDataList.get(k)+1;
-                    beginnerDatabase.updateFav(""+adva,"True");
+                    beginnerDatabase.updateFav(String.valueOf(adva),"True");
 
 
 
@@ -1015,34 +943,31 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
         AuthCredential credential = GoogleAuthProvider.getCredential(acct.getIdToken(), null);
         mAuth.signInWithCredential(credential)
-                .addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
-                    @Override
-                    public void onComplete(@NonNull Task<AuthResult> task) {
-                        if (task.isSuccessful()) {
-                            // Sign in success, update UI with the signed-in user's information
-                            Log.d(TAG, "signInWithCredential:success");
-                            FirebaseUser user = mAuth.getCurrentUser();
-                            updateUI(user);
-                            Toast.makeText(getApplicationContext(), "Successfully signed in",Toast.LENGTH_SHORT).show();
-                            getFirebase();
-                            progressStatus(true);
-                            // askToSync();
+                .addOnCompleteListener(this, task -> {
+                    if (task.isSuccessful()) {
+                        // Sign in success, update UI with the signed-in user's information
+                        Log.d(TAG, "signInWithCredential:success");
+                        FirebaseUser user = mAuth.getCurrentUser();
+                        updateUI(user);
+                        Toast.makeText(getApplicationContext(), "Successfully signed in",Toast.LENGTH_SHORT).show();
+                        getFirebase();
+                        progressStatus(true);
+                        // askToSync();
 
-                        } else {
-                            // If sign in fails, display a message to the user.
-                            Log.w(TAG, "Failed to sign in", task.getException());
-                            Toast.makeText(NewSettingActivity.this, "Failed to sign in",
-                                    Toast.LENGTH_SHORT).show();
-                            updateUI(null);
-                            progressStatus(true);
+                    } else {
+                        // If sign in fails, display a message to the user.
+                        Log.w(TAG, "Failed to sign in", task.getException());
+                        Toast.makeText(NewSettingActivity.this, "Failed to sign in",
+                                Toast.LENGTH_SHORT).show();
+                        updateUI(null);
+                        progressStatus(true);
 
-                        }
-
-
-                        // [START_EXCLUDE]
-                        // hideProgressDialog();
-                        // [END_EXCLUDE]
                     }
+
+
+                    // [START_EXCLUDE]
+                    // hideProgressDialog();
+                    // [END_EXCLUDE]
                 });
     }
 

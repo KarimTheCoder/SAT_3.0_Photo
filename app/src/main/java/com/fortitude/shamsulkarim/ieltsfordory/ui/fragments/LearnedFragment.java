@@ -6,6 +6,8 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.os.Bundle;
+
+import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
@@ -36,6 +38,7 @@ import com.gordonwong.materialsheetfab.MaterialSheetFab;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 import mehdi.sakout.fancybuttons.FancyButton;
 
@@ -46,15 +49,12 @@ import mehdi.sakout.fancybuttons.FancyButton;
 public class LearnedFragment extends Fragment implements View.OnClickListener{
 
 
-
-    private Toolbar toolbar;
     private RecyclerView recyclerView;
     private WordRecyclerViewAdapter adapter;
-    private RecyclerView.LayoutManager layoutManager;
     private ArrayList<Object> words = new ArrayList<>();
     private boolean isShowingFabOption = false;
     private List<Word> practiceWords = new ArrayList<>();
-    private boolean connected = false;
+    private final boolean connected = false;
 
     private TextView havenotlearned;
     private ImageView noLearnedImage;
@@ -64,34 +64,18 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
     private AdvancedWordDatabase advancedWordDatabase;
     private SharedPreferences sp;
     private Spinner spinner;
-    private MaterialSheetFab materialSheetFab;
     private Fab fab;
     private int selection;
     private FancyButton startLearning;
     private String level;
     private int languageId;
-    private FloatingSearchView sv;
 
-    private List<String> bWord,aWord,iWord;
-    private List<Integer> bWordDatabasePosition, aWordDatabasePosition, iWordDatabasePosition;
     private TextView item1, item2, item3;
     @Nullable
     @Override
     public View onCreateView(LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
         View v = inflater.inflate(R.layout.fragment_learned_words,container,false);
         practiceWords = new ArrayList<>();
-
-//        ConnectivityManager connectivityManager = (ConnectivityManager)v.getContext().getSystemService(Context.CONNECTIVITY_SERVICE);
-//        if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-//                connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-//            //we are connected to a network
-//            connected = true;
-//        }
-//        else{
-//            connected = false;
-//        }
-
-
 
 
         setUpFab(v);
@@ -101,46 +85,37 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
         intermediatewordDatabase = new IntermediatewordDatabase(getContext());
         advancedWordDatabase = new AdvancedWordDatabase(getContext());
         beginnerDatabase = new BeginnerWordDatabase(getContext());
-        havenotlearned = (TextView)v.findViewById(R.id.havenotlearned);
+        havenotlearned = v.findViewById(R.id.havenotlearned);
         havenotlearned.setVisibility(View.INVISIBLE);
-        noLearnedImage = (ImageView)v.findViewById(R.id.no_learned_image);
+        noLearnedImage = v.findViewById(R.id.no_learned_image);
         noLearnedImage.setVisibility(View.INVISIBLE);
-        spinner = (Spinner)v.findViewById(R.id.word_spinner);
-        startLearning = (FancyButton)v.findViewById(R.id.nl_start_learning);
+        spinner = v.findViewById(R.id.word_spinner);
+        startLearning = v.findViewById(R.id.nl_start_learning);
         startLearning.setOnClickListener(this);
         startLearning.setBackgroundColor(requireContext().getColor(R.color.colorPrimary));
         startLearning.setBorderColor(requireContext().getColor(R.color.colorPrimaryDark));
         startLearning.setFocusBackgroundColor(requireContext().getColor(R.color.colorPrimary));
-        sv= (FloatingSearchView) v.findViewById(R.id.mSearch);
+        FloatingSearchView sv = v.findViewById(R.id.mSearch);
 
-        toolbar = (Toolbar)v.findViewById(R.id.learned_toolbar);
+        Toolbar toolbar = v.findViewById(R.id.learned_toolbar);
         toolbar.setTitle("LEARNED");
         toolbar.setTitleTextColor(requireContext().getColor(R.color.colorPrimary));
         setHasOptionsMenu(true);
         AppCompatActivity activity = (AppCompatActivity) getActivity();
-        activity.setSupportActionBar(toolbar);
+        Objects.requireNonNull(activity).setSupportActionBar(toolbar);
 
         words = getBeginnerWords();
-        recyclerView = (RecyclerView)v.findViewById(R.id.recycler_view_learned_words);
-        layoutManager = new LinearLayoutManager(getContext());
+        recyclerView = v.findViewById(R.id.recycler_view_learned_words);
+        RecyclerView.LayoutManager layoutManager = new LinearLayoutManager(getContext());
         recyclerView.setLayoutManager(layoutManager);
         recyclerView.setHasFixedSize(true);
-        adapter = new WordRecyclerViewAdapter(getContext(), words);
+        adapter = new WordRecyclerViewAdapter(requireContext(), words);
         recyclerView.setAdapter(adapter);
-
-
-
-        bWord = new ArrayList<>();
-        aWord = new ArrayList<>();
-        iWord = new ArrayList<>();
-        bWordDatabasePosition = new ArrayList<>();
-        aWordDatabasePosition = new ArrayList<>();
-        iWordDatabasePosition = new ArrayList<>();
 
 
         recyclerView.addOnScrollListener(new RecyclerView.OnScrollListener() {
  @Override
-            public void onScrolled(RecyclerView recyclerView, int dx, int dy) {
+            public void onScrolled(@NonNull RecyclerView recyclerView, int dx, int dy) {
                 super.onScrolled(recyclerView, dx, dy);
 
                 if (dy > 0) {
@@ -245,18 +220,8 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
 
         sv.setDimBackground(false);
         sv.setShowSearchKey(true);
-        sv.setOnClearSearchActionListener(new FloatingSearchView.OnClearSearchActionListener() {
-            @Override
-            public void onClearSearchClicked() {
-                spinner.setVisibility(View.VISIBLE);
-            }
-        });
-        sv.setOnFocusChangeListener(new View.OnFocusChangeListener() {
-            @Override
-            public void onFocusChange(View v, boolean hasFocus) {
-                spinner.setVisibility(View.VISIBLE);
-            }
-        });
+        sv.setOnClearSearchActionListener(() -> spinner.setVisibility(View.VISIBLE));
+        sv.setOnFocusChangeListener((v1, hasFocus) -> spinner.setVisibility(View.VISIBLE));
         sv.setOnLeftMenuClickListener(new FloatingSearchView.OnLeftMenuClickListener() {
             @Override
             public void onMenuOpened() {
@@ -268,26 +233,12 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
 
             }
         });
-        sv.setOnClearSearchActionListener(new FloatingSearchView.OnClearSearchActionListener() {
-            @Override
-            public void onClearSearchClicked() {
-                spinner.setVisibility(View.VISIBLE);
-            }
-        });
+        sv.setOnClearSearchActionListener(() -> spinner.setVisibility(View.VISIBLE));
 
 
-        sv.setOnQueryChangeListener(new FloatingSearchView.OnQueryChangeListener() {
-
-
-            @Override
-            public void onSearchTextChanged(String oldQuery, String newQuery) {
-                adapter.getFilter().filter(newQuery);
-                spinner.setVisibility(View.INVISIBLE);
-            }
-
-
-
-
+        sv.setOnQueryChangeListener((oldQuery, newQuery) -> {
+            adapter.getFilter().filter(newQuery);
+            spinner.setVisibility(View.INVISIBLE);
         });
 
         return v;
@@ -302,19 +253,17 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
     private void setUpFab(View v){
 
 
-        fab = (Fab)v.findViewById(R.id.fab);
+        fab = v.findViewById(R.id.fab);
         fab.setColorNormal(requireContext().getColor(R.color.colorPrimary));
         fab.setColorPressed(requireContext().getColor(R.color.colorPrimaryDark));
         View sheetView = v.findViewById(R.id.fab_sheet);
         View overlay = v.findViewById(R.id.overlay);
         int sheetColor = requireContext().getColor(R.color.colorPrimary);
         int fabColor = requireContext().getColor(R.color.beginnerS);
-        materialSheetFab = new MaterialSheetFab<>(fab, sheetView, overlay,
-                sheetColor, fabColor);
 
-        item1 = (TextView)v.findViewById(R.id.advance_fab);
-        item2 = (TextView)v.findViewById(R.id.intermediate_fab);
-        item3 = (TextView)v.findViewById(R.id.beginner_fab);
+        item1 = v.findViewById(R.id.advance_fab);
+        item2 = v.findViewById(R.id.intermediate_fab);
+        item3 = v.findViewById(R.id.beginner_fab);
 
         item1.setOnClickListener(this);
         item2.setOnClickListener(this);
@@ -344,7 +293,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
 
         words = getBeginnerWords();
 
-        if(words.size() <= 0){
+        if(words.size() == 0){
             havenotlearned.setVisibility(View.VISIBLE);
             noLearnedImage.setVisibility(View.VISIBLE);
             startLearning.setVisibility(View.VISIBLE);
@@ -362,7 +311,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
             }
         }
 
-        adapter = new WordRecyclerViewAdapter(getContext(), words);
+        adapter = new WordRecyclerViewAdapter(requireContext(), words);
         recyclerView.setAdapter(adapter);
 
         if (words.size()> 0){
@@ -382,16 +331,11 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
     private void advanceWordInitialization(){
         level = "advance";
         words.clear();
-//        startLearning.setBackgroundColor(getResources().getColor(R.color.advanceS));
-//        startLearning.setBorderColor(getResources().getColor(R.color.advanceP));
-//        startLearning.setFocusBackgroundColor(getResources().getColor(R.color.advanceP));
-
-
 
 
         words = getAdvanceWords();
 
-        if(words.size() <= 0){
+        if(words.size() == 0){
             havenotlearned.setVisibility(View.VISIBLE);
             noLearnedImage.setVisibility(View.VISIBLE);
             startLearning.setVisibility(View.VISIBLE);
@@ -409,7 +353,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
             }
         }
 
-        adapter = new WordRecyclerViewAdapter(getContext(), words);
+        adapter = new WordRecyclerViewAdapter(requireContext(), words);
         recyclerView.setAdapter(adapter);
 
         if (words.size()> 0){
@@ -427,16 +371,13 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
 
     private void intermediateWordInitialization(){
         level = "intermediate";
-//        startLearning.setBackgroundColor(getResources().getColor(R.color.intermediateS));
-//        startLearning.setBorderColor(getResources().getColor(R.color.intermedateP));
-//        startLearning.setFocusBackgroundColor(getResources().getColor(R.color.intermedateP));
 
 
         words.clear();
         words = getIntermediateWords();
 
 
-        if(words.size() <= 0){
+        if(words.size() == 0){
             havenotlearned.setVisibility(View.VISIBLE);
             noLearnedImage.setVisibility(View.VISIBLE);
             startLearning.setVisibility(View.VISIBLE);
@@ -456,7 +397,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
         }
 
 
-        adapter = new WordRecyclerViewAdapter(getContext(), words);
+        adapter = new WordRecyclerViewAdapter(requireContext(), words);
         recyclerView.setAdapter(adapter);
 
 
@@ -488,18 +429,6 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
         String[] advanceExampleArray3 = getResources().getStringArray(R.array.advanced_example3);
 
 
-
-
-//        if(languageId == 0){
-//
-//            for(int i = 0; i < getResources().getStringArray(R.array.advanced_words).length; i++){
-//
-//
-//                extraArray[i] = "";
-//            }
-//
-//        }
-//
         if(languageId == 1){
 
             extraArray = getResources().getStringArray(R.array.advance_spanish);
@@ -583,7 +512,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
 
         ArrayList<Object> getWords = new ArrayList<>();
 
-        SharedPreferences sp = getContext().getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
+        SharedPreferences sp = requireContext().getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
         int beginnerLearnedCount = sp.getInt("beginner",0);
         String[]  beginnerWordArray= getResources().getStringArray(R.array.beginner_words);
         String[] beginnerTranslationArray = getResources().getStringArray(R.array.beginner_translation);
@@ -595,16 +524,6 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
 
         String[] extraArray = new String[getResources().getStringArray(R.array.beginner_words).length];
 
-//        if(languageId == 0){
-//
-//            for(int i = 0; i < getResources().getStringArray(R.array.beginner_words).length; i++){
-//
-//
-//                extraArray[i] = "";
-//            }
-//
-//        }
-//
         if(languageId == 1){
 
             extraArray = getResources().getStringArray(R.array.beginner_spanish);
@@ -657,7 +576,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
             }
 
             if(practiceWords.size() >= 5){
-                getContext().startActivity(new Intent(getContext(), Practice.class));
+                requireContext().startActivity(new Intent(getContext(), Practice.class));
 
 
             }else {
@@ -686,7 +605,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
             }
 
             if(practiceWords.size() >= 5){
-                getContext().startActivity(new Intent(getContext(), Practice.class));
+                requireContext().startActivity(new Intent(getContext(), Practice.class));
 
 
             }else {
@@ -713,7 +632,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
             }
 
             if(practiceWords.size() >= 5){
-                getContext().startActivity(new Intent(getContext(), Practice.class));
+                requireContext().startActivity(new Intent(getContext(), Practice.class));
 
                 isShowingFabOption = false;
 

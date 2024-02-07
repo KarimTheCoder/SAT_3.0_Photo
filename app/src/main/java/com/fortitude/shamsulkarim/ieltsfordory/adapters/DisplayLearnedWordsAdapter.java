@@ -2,6 +2,8 @@ package com.fortitude.shamsulkarim.ieltsfordory.adapters;
 
 import android.content.Context;
 import android.graphics.Color;
+
+import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -19,9 +21,9 @@ import java.util.List;
 
 public class DisplayLearnedWordsAdapter extends RecyclerView.Adapter<DisplayLearnedWordsAdapter.DisplayLearnedWordsViewHolder>{
 
-    List<Word> words;
-    Context ctx;
-    String color;
+    final List<Word> words;
+    final Context ctx;
+    final String color;
 
     public DisplayLearnedWordsAdapter(Context ctx, List<Word> words, String color){
 
@@ -31,12 +33,12 @@ public class DisplayLearnedWordsAdapter extends RecyclerView.Adapter<DisplayLear
 
     }
 
+    @NonNull
     @Override
     public DisplayLearnedWordsViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
         View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.display_learned_words_row,parent,false);
 
-        DisplayLearnedWordsViewHolder viewHolder = new DisplayLearnedWordsViewHolder(view);
-        return viewHolder;
+        return new DisplayLearnedWordsViewHolder(view);
     }
 
     @Override
@@ -47,13 +49,6 @@ public class DisplayLearnedWordsAdapter extends RecyclerView.Adapter<DisplayLear
         holder.background.setBackgroundColor(Color.parseColor(color));
 
         holder.word.setText(word.getWord());
-//        if(SplashScreen.languageId>= 1){
-//
-//            holder.translation.setText(word.getExtra());
-//        }else{
-//
-//            holder.translation.setText(word.getTranslation());
-//        }
 
     }
 
@@ -62,17 +57,18 @@ public class DisplayLearnedWordsAdapter extends RecyclerView.Adapter<DisplayLear
         return words.size();
     }
 
-    class DisplayLearnedWordsViewHolder extends RecyclerView.ViewHolder{
+    static class DisplayLearnedWordsViewHolder extends RecyclerView.ViewHolder{
 
-        TextView word, translation;
-        ImageView background;
+        final TextView word;
+        final TextView translation;
+        final ImageView background;
 
         public DisplayLearnedWordsViewHolder(View itemView) {
             super(itemView);
 
-            background = (ImageView) itemView.findViewById(R.id.word_background_display_learned_words);
-            word = (TextView) itemView.findViewById(R.id.word_display_learned_words);
-            translation = (TextView) itemView.findViewById(R.id.translation_display_learned_words);
+            background = itemView.findViewById(R.id.word_background_display_learned_words);
+            word = itemView.findViewById(R.id.word_display_learned_words);
+            translation = itemView.findViewById(R.id.translation_display_learned_words);
         }
     }
 }

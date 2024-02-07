@@ -37,8 +37,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
     //TextView  wordNum, correctNum, wrongNum, wordText, definition, spanish, example, words,correct,wrong, welldone, noWrongAnswer, mostMistakenWord;
     int sharedLearned,fiveWordSize;
-    //Toolbar toolbar;
-    //ImageView trophy;
     FancyButton trainAgain, rate;
     FloatingActionButton home;
     //CardView rateCard;
@@ -55,7 +53,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
     FirebaseDatabase firebaseDatabase;
     FirebaseUser user;
     StringBuilder beginnerFavNumBuilder, intermediateFavNumBuilder, advanceFavNumBuilder;
-    FirebaseAuth firebaseAuth = FirebaseAuth.getInstance();
+    final FirebaseAuth firebaseAuth = FirebaseAuth.getInstance();
     BeginnerWordDatabase beginnerDatabase;
     IntermediatewordDatabase intermediateDatabase;
     AdvancedWordDatabase advanceDatabase;
@@ -160,7 +158,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
         gettingLearnedCount();
         initialization();
         getMostMistakenWord();
-        setter();
         stylize();
 
 
@@ -170,12 +167,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
     private void gettingLearnedCount(){
 
-//        if(sharedLearned >= fiveWordSize){
-//            sharedLearned +=fiveWordSize;
-//        }
-//        if(sharedLearned <= 0) {
-//            sharedLearned = fiveWordSize;
-//        }
         sharedLearned +=fiveWordSize;
 
 
@@ -219,13 +210,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
     }
 
 
-    private void setter(){
-
-
-
-
-    }
-
     private void initialization(){
 
 
@@ -233,7 +217,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
             // Checking Network Connection
             connected = ConnectionHelper.isConnectedToNetwork(this);
 
-        }catch (NullPointerException e){
+        }catch (NullPointerException ignored){
 
 
 
@@ -242,8 +226,8 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
 
 
-        home = (FloatingActionButton)findViewById(R.id.tf_home);
-        trainAgain = (FancyButton)findViewById(R.id.tf_train_again);
+        home = findViewById(R.id.tf_home);
+        trainAgain = findViewById(R.id.tf_train_again);
 
 
         rate.setOnClickListener(this);
@@ -259,9 +243,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
         home.setColorPressed(getColor(R.color.colorPrimary));
         home.setColorNormal(getColor(R.color.grey100));
-//        trainAgain.setFocusBackgroundColor(getResources().getColor(R.color.colorPrimaryDark));
-//        trainAgain.setBackgroundColor(getResources().getColor(R.color.colorPrimary));
-//        trainAgain.setTextColor(getResources().getColor(R.color.grey100));
 
     }
 
@@ -326,7 +307,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 
@@ -350,7 +331,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
         }
 
 
-        if( numBuilder.length() > 0 && numBuilder != null){
+        if(numBuilder.length() > 0){
 
             String lastNum = numBuilder.substring(plusPosition[plusCount-1]+1, numBuilder.length());
             backToNums.add(lastNum);
@@ -397,7 +378,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
                 updateFirebase();
             }
 
-        }catch (NullPointerException e){
+        }catch (NullPointerException ignored){
 
         }
 
@@ -439,21 +420,21 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
         while (beginner.moveToNext()){
 
             if(beginner.getString(2).equalsIgnoreCase("true")){
-                beginnerFavNumBuilder.append("+"+beginner.getString(1));
+                beginnerFavNumBuilder.append("+").append(beginner.getString(1));
             }
         }
 
         while (intermediate.moveToNext()){
 
             if(intermediate.getString(2).equalsIgnoreCase("true")){
-                intermediateFavNumBuilder.append("+"+intermediate.getString(1));
+                intermediateFavNumBuilder.append("+").append(intermediate.getString(1));
             }
         }
 
         while (advance.moveToNext()){
 
             if(advance.getString(2).equalsIgnoreCase("true")){
-                advanceFavNumBuilder.append("+"+advance.getString(1));
+                advanceFavNumBuilder.append("+").append(advance.getString(1));
             }
         }
 

@@ -22,7 +22,7 @@
                 android:layout_width="100dp"
                 android:layout_height="100dp"
                 android:src="@drawable/spanish_flag"
-                />
+                android:contentDescription="TODO" />
 
             <TextView
                 android:id="@+id/language_name"

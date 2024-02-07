@@ -34,6 +34,7 @@ import com.github.clans.fab.FloatingActionButton;
 import com.muddzdev.styleabletoastlibrary.StyleableToast;
 import com.yarolegovich.lovelydialog.LovelyStandardDialog;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.Locale;
 import java.util.Timer;
@@ -44,7 +45,10 @@ import mehdi.sakout.fancybuttons.FancyButton;
 public class NewTrain extends AppCompatActivity implements View.OnClickListener, TextToSpeech.OnInitListener{
 
     private String[] wordArray, translationArray,grammarArray,pronunArray,example1array,example2Array,example3Array, spanish;
-    private CardView wordCard, answerCard1, answerCard2, answerCard3, answerCard4;
+    private CardView answerCard1;
+    private CardView answerCard2;
+    private CardView answerCard3;
+    private CardView answerCard4;
     private TextView wordView, answerView1, answerView2, answerView3, answerView4, wordViewMiddle;
     private FloatingActionButton fab;
     private ImageView eggBackground;
@@ -58,28 +62,24 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
     private RoundCornerProgressBar progress1;
     private RecyclerView recyclerView;
     private RecyclerView.Adapter adapter;
-    private RecyclerView.LayoutManager layoutManager;
     private String level;
     private int wordsPerSession = 5;
     private int FIVE_WORD_SIZE = 0;
     private boolean IsWrongAnswer = true;
     private int showCycle = 0;
     private int quizCycle = 0;
-    private int color = 0;
+    private final int color = 0;
     private int languageId = 0;
     private int repeatPerSession = 5;
     private int totalCycle = 0;
     private int[] mistakeCollector;
-    private int noshowads = 0;
-    private int nextCount = 0;
+    private final int nextCount = 0;
     private int progressCount = 0;
-    private boolean next  = true;
     private boolean  alreadyclicked = true;
     private boolean progress = false;
     private int totalMistakeCount, totalCorrects;
     private boolean soundState = true;
-    private int cb;
-    private boolean isAdShown1 = false;
+    private final boolean isAdShown1 = false;
    // private MediaPlayer pronounceAudio;
 
 
@@ -98,17 +98,12 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
         setContentView(R.layout.activity_new_train);
 
-//        NewTrain.this.startActivity(new Intent(getApplicationContext(), TrainFinishedActivity.class));
-//        NewTrain.this.finish();
-
-
-
 
         sp = this.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
         level = sp.getString("level","NOTHING");
         languageId = sp.getInt("language",0);
         soundState = sp.getBoolean("soundState",true);
-        noshowads = sp.getInt("noshowads",0);
+        int noshowads = sp.getInt("noshowads", 0);
 
         if(!sp.contains("totalWrongCount"+level)){
 
@@ -119,7 +114,7 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
         }else {
             totalMistakeCount = sp.getInt("totalWrongCount"+level,0);
             totalCorrects =  sp.getInt("totalCorrects",0);
-            cb = sp.getInt("cb",0);
+            int cb = sp.getInt("cb", 0);
 
 
         }
@@ -137,17 +132,14 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
         mistakeCollector = new int[fiveWords.size()];
 
-        for(int i = 0; i < mistakeCollector.length; i ++){
-
-            mistakeCollector[i] = 0;
-        }
+        Arrays.fill(mistakeCollector, 0);
         //Toast.makeText(this,"fiveWordsize: "+fiveWords.size(),Toast.LENGTH_SHORT).show();
 
         sp.edit().putInt("fiveWordSize",fiveWords.size()).apply();
 
         noshowads++;
 
-        sp.edit().putInt("noshowads",noshowads).apply();
+        sp.edit().putInt("noshowads", noshowads).apply();
 
 
 
@@ -161,12 +153,9 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
                         .setIcon(R.drawable.ic_leave)
                         .setTitle("Do you want to leave this session, " + sp.getString("userName", "Boo") + "?")
                         .setMessage("Leaving this session will make you lose your progress")
-                        .setPositiveButton(android.R.string.ok, new View.OnClickListener() {
-                            @Override
-                            public void onClick(View v) {
-                                NewTrain.this.startActivity(new Intent(NewTrain.this, MainActivity.class));
-                                finish();
-                            }
+                        .setPositiveButton(android.R.string.ok, v -> {
+                            NewTrain.this.startActivity(new Intent(NewTrain.this, MainActivity.class));
+                            finish();
                         })
                         .setNegativeButton(android.R.string.no, null)
                         .show();
@@ -188,23 +177,18 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
             T.scheduleAtFixedRate(new TimerTask() {
                 @Override
                 public void run() {
-                    runOnUiThread(new Runnable()
-                    {
-                        @Override
-                        public void run()
-                        {
+                    runOnUiThread(() -> {
 
-                            progressCount++;
-                            fab.setProgress(progressCount,true);
+                        progressCount++;
+                        fab.setProgress(progressCount,true);
 
 
 
-                            if( progressCount == 5){
-                                progressCount = 0;
-                                alreadyclicked = true;
-                                progress = false;
-                                cancel();
-                            }
+                        if( progressCount == 5){
+                            progressCount = 0;
+                            alreadyclicked = true;
+                            progress = false;
+                            cancel();
                         }
                     });
                 }
@@ -214,44 +198,10 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
         }
 
 
-//
-//
-//        if(!alreadyclicked && !next){
-//
-//            next = true;
-//
-//
-//            T.scheduleAtFixedRate(new TimerTask() {
-//                @Override
-//                public void run() {
-//                    runOnUiThread(new Runnable()
-//                    {
-//                        @Override
-//                        public void run()
-//                        {
-//
-//                            nextCount++;
-////                            fab.setProgress(nextCount,true);
-//
-//                            if( nextCount == 5){
-//                                nextCount = 0;
-//                                alreadyclicked = true;
-//                                cancel();
-//                            }
-//                        }
-//                    });
-//                }
-//            }, 1000, 1000);
-//
-//
-//        }
-//
-//
-//
         if( alreadyclicked){
             toNextWord(v);
             alreadyclicked = false;
-            next = false;
+            boolean next = false;
         }
 
 
@@ -280,7 +230,7 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
                     fab.setProgress(i,true);
                     alreadyclicked = true;
                 }
-                handler.postDelayed(this,1000l);
+                handler.postDelayed(this, 1000L);
 
             }
         });
@@ -321,19 +271,15 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
                 tts.setLanguage(Locale.US);
                 tts.speak(word, TextToSpeech.QUEUE_ADD, null,null);
-                //pronounceAudio= MediaPlayer.create(this, R.raw.incorrect);
-                //pronounceAudio.start();
 
                 if(showCycle == FIVE_WORD_SIZE){
                     showCycle++;
                 }
 
             }
-           // pronounceAudio= MediaPlayer.create(this, R.raw.incorrect);
-           // pronounceAudio.start();
 
 
-           tts.setLanguage(Locale.US);
+            tts.setLanguage(Locale.US);
            tts.speak(word, TextToSpeech.QUEUE_ADD, null, null);
 
         }
@@ -362,12 +308,7 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
 
                 if(showCycle == 0){
-                    handler.postDelayed(new Runnable() {
-                        @Override
-                        public void run() {
-                            DefExamAnimation();
-                        }
-                    }, 200L);
+                    handler.postDelayed(this::DefExamAnimation, 200L);
                 }else {
 
 
@@ -415,13 +356,13 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
         //Typeface comfortaRegular = Typeface.createFromAsset(getAssets(),"fonts/Comfortaa-Regular.ttf");
 
         recyclerView = findViewById(R.id.train_recyclerView);
-        layoutManager = new LinearLayoutManager(this);
+        RecyclerView.LayoutManager layoutManager = new LinearLayoutManager(this);
         recyclerView.setLayoutManager(layoutManager);
         recyclerView.setHasFixedSize(true);
         wordsPerSession = sp.getInt("wordsPerSession",5);
         repeatPerSession = sp.getInt("repeatationPerSession",5);
 
-        wordCard =    findViewById(R.id.wordCard);
+        CardView wordCard = findViewById(R.id.wordCard);
         wordView =    findViewById(R.id.train_word);
         answerCard1 = findViewById(R.id.answer_card1);
         answerCard2 = findViewById(R.id.answer_card2);
@@ -605,16 +546,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
             }
 
         }
-//
-//        for (int j = 0; j < words.size(); j++) {
-//            if (learnedWords.size() > 0) {
-//                if (words.contains(learnedWords.get(j))) {
-//
-//                    words.remove(words.indexOf(learnedWords.get(j)));
-//                }
-//
-//            }
-//        }
         wordsPerSession += countWords;
 
         if( wordsPerSession > words.size()){
@@ -622,11 +553,9 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
         }
 
 
-
-        if(wordsPerSession <= words.size()){
-            for ( int k = countWords; k < wordsPerSession; k++) {
-                fiveWords.add(words.get(k));
-            }
+        words.size();
+        for (int k = countWords; k < wordsPerSession; k++) {
+            fiveWords.add(words.get(k));
         }
         if(countWords >= words.size()){
 
@@ -729,16 +658,16 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
 
 
-        String answer = "";
+        String answer;
 
 
         if(this.quizCycle < (FIVE_WORD_SIZE*repeatPerSession)){
 
             if(languageId == 0){
-                answer = fiveWords.get(quizCycle).getTranslation().toString();
+                answer = fiveWords.get(quizCycle).getTranslation();
             }
             else {
-                answer = fiveWords.get(quizCycle).getExtra().toString();
+                answer = fiveWords.get(quizCycle).getExtra();
 
             }
 
@@ -991,8 +920,7 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
                 String spanish = fiveWords.get(pos).getExtra();
                 String example = fiveWords.get(pos).getExample2();
 
-                StringBuilder mostMistakenWord = new StringBuilder("shit"+"+"+word+"+"+def+"+"+spanish+"+"+example);
-                sp.edit().putString("MostMistakenWord",mostMistakenWord.toString()).apply();
+                sp.edit().putString("MostMistakenWord", "shit" + "+" + word + "+" + def + "+" + spanish + "+" + example).apply();
 
 
 
@@ -1003,13 +931,10 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
             Handler handler = new Handler();
 
-            handler.postDelayed(new Runnable() {
-                @Override
-                public void run() {
+            handler.postDelayed(() -> {
 
-                    NewTrain.this.startActivity(new Intent(getApplicationContext(), TrainFinishedActivity.class));
-                    NewTrain.this.finish();
-                }
+                NewTrain.this.startActivity(new Intent(getApplicationContext(), TrainFinishedActivity.class));
+                NewTrain.this.finish();
             }, 200L);
 
 
@@ -1030,14 +955,10 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
         final ValueAnimator va = ValueAnimator.ofFloat(height,0);
 
-        va.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(){
+        va.addUpdateListener(valueAnimator -> {
 
-            @Override
-            public void onAnimationUpdate(ValueAnimator valueAnimator) {
-
-                float value = (float)valueAnimator.getAnimatedValue();
-                recyclerView.setTranslationY(value/10);
-            }
+            float value = (float)valueAnimator.getAnimatedValue();
+            recyclerView.setTranslationY(value/10);
         });
 
 
@@ -1060,17 +981,13 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
         final ValueAnimator va = ValueAnimator.ofFloat(height,0);
 
-        va.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(){
+        va.addUpdateListener(valueAnimator -> {
 
-            @Override
-            public void onAnimationUpdate(ValueAnimator valueAnimator) {
-
-                float value = (float)valueAnimator.getAnimatedValue();
-                answerCard1.setTranslationY(value/10);
-                answerCard2.setTranslationY(value/10);
-                answerCard3.setTranslationY(value/10);
-                answerCard4.setTranslationY(value/10);
-            }
+            float value = (float)valueAnimator.getAnimatedValue();
+            answerCard1.setTranslationY(value/10);
+            answerCard2.setTranslationY(value/10);
+            answerCard3.setTranslationY(value/10);
+            answerCard4.setTranslationY(value/10);
         });
 
 
@@ -1091,9 +1008,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
        fab.animate().scaleX(1f).scaleY(1f).setDuration(350L).setInterpolator(new AnticipateOvershootInterpolator());
 
         recyclerView.setVisibility(View.VISIBLE);
-//
-//        wordViewMiddle.setText("");
-//        wordViewMiddle.setVisibility(View.INVISIBLE);
         answerCard1.setVisibility(View.INVISIBLE);
         answerCard2.setVisibility(View.INVISIBLE);
         answerCard3.setVisibility(View.INVISIBLE);
@@ -1108,29 +1022,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
         DefExamAnimation();
         adapter = new NewTrainRecyclerView(this,fiveWords.get(quizCycle));
         recyclerView.setAdapter(adapter);
-
-//        DisplayMetrics dm = new DisplayMetrics();
-//        getWindowManager().getDefaultDisplay().getMetrics(dm);
-//        float width = dm.widthPixels;
-//        float height = dm.heightPixels;
-//
-//        final ValueAnimator va = ValueAnimator.ofFloat(height,0);
-//
-//        va.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(){
-//
-//            @Override
-//            public void onAnimationUpdate(ValueAnimator valueAnimator) {
-//
-//                float value = (float)valueAnimator.getAnimatedValue();
-//                recyclerView.setTranslationY(value/10);
-//            }
-//        });
-//
-//
-//        va.setRepeatMode(ValueAnimator.REVERSE);
-//        va.setInterpolator(new DecelerateInterpolator());
-//        va.setDuration(400L);
-//        va.start();
 
 
     }

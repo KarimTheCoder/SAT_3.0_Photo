@@ -50,7 +50,7 @@ public class BeginnerWordDatabase extends SQLiteOpenHelper{
 
     }
 
-    public boolean insertData(String wordNo, String fav, String learned){
+    public void insertData(String wordNo, String fav, String learned){
 
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues cv = new ContentValues();
@@ -59,39 +59,17 @@ public class BeginnerWordDatabase extends SQLiteOpenHelper{
         cv.put(COL4,learned);
 
 
-        long data = db.insert(TABLE_NAME,null,cv);
-
-        if(data == -1){
-            return false;
-        }else {
-            return true;
-        }
-
-
     }
 
     public Cursor getData(){
         SQLiteDatabase db = this.getWritableDatabase();
-        Cursor res = db.rawQuery("select * from "+TABLE_NAME,null);
-        return res;
+        return db.rawQuery("select * from "+TABLE_NAME,null);
 
 
     }
 
 
-
-    public boolean dbUpdate(String id, String newInt){
-
-        SQLiteDatabase db = this.getWritableDatabase();
-        ContentValues cv = new ContentValues();
-        cv.put(COL1,id);
-        cv.put(COL2,newInt);
-        db.update(TABLE_NAME, cv, "ID = ?", new String[] {id});
-
-        return true;
-    }
-
-    public boolean updateFav(String id, String fav){
+    public void updateFav(String id, String fav){
 
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues cv = new ContentValues();
@@ -99,39 +77,7 @@ public class BeginnerWordDatabase extends SQLiteOpenHelper{
         cv.put(COL3,fav);
         db.update(TABLE_NAME, cv, "ID = ?", new String[] {id});
 
-        return true;
     }
-
-    public boolean updateLearned(String id, String learned){
-
-        SQLiteDatabase db = this.getWritableDatabase();
-        ContentValues cv = new ContentValues();
-        cv.put(COL1,id);
-        cv.put(COL4,learned);
-        db.update(TABLE_NAME, cv, "ID = ?", new String[] {id});
-
-        return true;
-    }
-
-
-    public int deleteData(String id){
-        SQLiteDatabase db = this.getWritableDatabase();
-
-        return db.delete(TABLE_NAME, "ID = ?", new String[]{id});
-
-
-
-    }
-
-    public int getProfilesCount() {
-        String countQuery = "SELECT  * FROM " + TABLE_NAME;
-        SQLiteDatabase db = this.getReadableDatabase();
-        Cursor cursor = db.rawQuery(countQuery, null);
-        int cnt = cursor.getCount();
-        cursor.close();
-        return cnt;
-    }
-
 
 
 }

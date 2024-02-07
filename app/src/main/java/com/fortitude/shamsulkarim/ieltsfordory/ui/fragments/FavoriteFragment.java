@@ -6,6 +6,8 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.os.Bundle;
+
+import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
@@ -31,6 +33,7 @@ import com.muddzdev.styleabletoastlibrary.StyleableToast;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 
 /**
@@ -45,10 +48,8 @@ public class FavoriteFragment extends Fragment  {
     AdvancedWordDatabase advanceDatabase;
 
     private FloatingActionButton fab;
-    private RecyclerView recyclerView;
     private FavoriteRecyclerViewAdapter adapter;
-    private RecyclerView.LayoutManager layoutManager;
-    static public List<Word> words = new ArrayList<>();
+    static public final List<Word> words = new ArrayList<>();
     private float fabY;
     SharedPreferences sp;
 
@@ -57,14 +58,13 @@ public class FavoriteFragment extends Fragment  {
     boolean isFabOptionOn = false;
     TextView noFavorite;
     ImageView noFavoriteImage;
-    private FloatingSearchView sv;
 
     @Nullable
     @Override
     public View onCreateView(LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
         View v = inflater.inflate(R.layout.fragment_favorite_words,container,false);
 
-        fab = (FloatingActionButton)v.findViewById(R.id.fab_favorite);
+        fab = v.findViewById(R.id.fab_favorite);
         fab.setColorNormal(requireContext().getColor(R.color.colorPrimary));
         fab.setColorPressed(requireContext().getColor(R.color.colorPrimaryDark));
 
@@ -74,15 +74,15 @@ public class FavoriteFragment extends Fragment  {
         initializingSQLDatabase(v);
 
 
-        noFavorite = (TextView)v.findViewById(R.id.havenotlearned);
-        noFavoriteImage = (ImageView)v.findViewById(R.id.no_favorite_image);
-        sv= (FloatingSearchView) v.findViewById(R.id.mSearch);
+        noFavorite = v.findViewById(R.id.havenotlearned);
+        noFavoriteImage = v.findViewById(R.id.no_favorite_image);
+        FloatingSearchView sv = v.findViewById(R.id.mSearch);
 
-        Toolbar toolbar= (Toolbar)v.findViewById(R.id.favoriteToolbar);
+        Toolbar toolbar= v.findViewById(R.id.favoriteToolbar);
         toolbar.setTitle("FAVORITE");
         toolbar.setTitleTextColor(requireContext().getColor(R.color.beginnerS));
         AppCompatActivity activity = (AppCompatActivity) getActivity();
-        activity.setSupportActionBar(toolbar);
+        Objects.requireNonNull(activity).setSupportActionBar(toolbar);
 
         bWord = new ArrayList<>();
         aWord = new ArrayList<>();
@@ -106,11 +106,11 @@ public class FavoriteFragment extends Fragment  {
             noFavoriteImage.setVisibility(View.VISIBLE);
         }
 
-        recyclerView = (RecyclerView)v.findViewById(R.id.recycler_view_favorite_words);
-        layoutManager = new LinearLayoutManager(getContext());
+        RecyclerView recyclerView = v.findViewById(R.id.recycler_view_favorite_words);
+        RecyclerView.LayoutManager layoutManager = new LinearLayoutManager(getContext());
         recyclerView.setLayoutManager(layoutManager);
         recyclerView.setHasFixedSize(true);
-        adapter = new FavoriteRecyclerViewAdapter(getContext(), words);
+        adapter = new FavoriteRecyclerViewAdapter(requireContext(), words);
         recyclerView.setAdapter(adapter);
 
 
@@ -121,7 +121,7 @@ public class FavoriteFragment extends Fragment  {
 
 
             @Override
-            public void onScrolled(RecyclerView recyclerView, int dx, int dy) {
+            public void onScrolled(@NonNull RecyclerView recyclerView, int dx, int dy) {
                 super.onScrolled(recyclerView, dx, dy);
 
                 if (dy > 0) {
@@ -149,25 +149,22 @@ public class FavoriteFragment extends Fragment  {
 
 
 
-        fab.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
+        fab.setOnClickListener(view -> {
 
-                if(words.size() < 5){
+            if(words.size() < 5){
 
-                    StyleableToast.makeText(view.getContext(), "At least five words needed", 10, R.style.favorite).show();
+                StyleableToast.makeText(view.getContext(), "At least five words needed", 10, R.style.favorite).show();
 
 
-                }else {
+            }else {
 
-                    sp.edit().putString("practice","favorite").apply();
-                    Intent intent = new Intent(getContext(),Practice.class);
+                sp.edit().putString("practice","favorite").apply();
+                Intent intent = new Intent(getContext(),Practice.class);
 
-                    getContext().startActivity(intent);
-
-                }
+                getContext().startActivity(intent);
 
             }
+
         });
 
         //SEARCH
@@ -179,19 +176,7 @@ public class FavoriteFragment extends Fragment  {
 
 
 
-        sv.setOnQueryChangeListener(new FloatingSearchView.OnQueryChangeListener() {
-
-
-            @Override
-            public void onSearchTextChanged(String oldQuery, String newQuery) {
-                adapter.getFilter().filter(newQuery);
-
-            }
-
-
-
-
-        });
+        sv.setOnQueryChangeListener((oldQuery, newQuery) -> adapter.getFilter().filter(newQuery));
 
         return v;
     }
@@ -207,7 +192,7 @@ public class FavoriteFragment extends Fragment  {
         while (aRes.moveToNext()){
 
             aWord.add(aRes.getString(2));
-            int pos = (Integer) aRes.getInt(0);
+            int pos = aRes.getInt(0);
             aWordDatabasePosition.add(pos);
 
         }
@@ -215,7 +200,7 @@ public class FavoriteFragment extends Fragment  {
         while (bRes.moveToNext()){
 
             bWord.add(bRes.getString(2));
-            int pos = (Integer) bRes.getInt(0);
+            int pos = bRes.getInt(0);
             bWordDatabasePosition.add(pos);
 
         }
@@ -223,7 +208,7 @@ public class FavoriteFragment extends Fragment  {
         while (iRes.moveToNext()){
 
             iWord.add(iRes.getString(2));
-            int pos = (Integer) iRes.getInt(0);
+            int pos = iRes.getInt(0);
             iWordDatabasePosition.add(pos);
 
         }

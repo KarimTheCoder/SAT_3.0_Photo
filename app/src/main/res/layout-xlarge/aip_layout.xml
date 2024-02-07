@@ -107,7 +107,8 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
                 app:layout_constraintVertical_bias="0.3"
-                app:srcCompat="@drawable/success" />
+                app:srcCompat="@drawable/success"
+                android:contentDescription="TODO" />
 
             <TextView
                 android:visibility="invisible"

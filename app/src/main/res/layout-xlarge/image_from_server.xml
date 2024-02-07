@@ -28,7 +28,8 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_centerInParent="true"
-                android:src="@drawable/no_internet" />
+                android:src="@drawable/no_internet"
+                android:contentDescription="TODO" />
 
             <TextView
                 android:id="@+id/state_text"
@@ -63,16 +64,16 @@
                 android:scaleType="centerCrop"
 
 
-                />
+                android:contentDescription="TODO" />
 
             <ImageView
                 android:id="@+id/image_quality"
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@drawable/ic_setting"
-                android:layout_alignParentRight="true"
+                android:layout_alignParentEnd="true"
                 android:layout_margin="10dp"
-                />
+                android:contentDescription="TODO" />
 
             <TextView
                 android:id="@+id/image_quality_text"
@@ -80,7 +81,7 @@
                 android:layout_height="wrap_content"
                 android:layout_alignBottom="@id/image_quality"
                 android:layout_alignTop="@id/image_quality"
-                android:layout_toLeftOf="@+id/image_quality"
+                android:layout_toStartOf="@+id/image_quality"
                 android:fontFamily="@font/productreg"
                 android:gravity="center"
                 android:text="medium" />

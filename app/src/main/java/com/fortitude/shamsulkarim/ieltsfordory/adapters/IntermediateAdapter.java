@@ -5,6 +5,8 @@ import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.graphics.Typeface;
 import android.speech.tts.TextToSpeech;
+
+import androidx.annotation.NonNull;
 import androidx.cardview.widget.CardView;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
@@ -29,17 +31,19 @@ import mehdi.sakout.fancybuttons.FancyButton;
 
 public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> implements Filterable {
 
-    private List<String> isFav = new ArrayList<>();
-    public ArrayList<Object> words,filterList;
+    private final List<String> isFav = new ArrayList<>();
+    public ArrayList<Object> words;
+    public final ArrayList<Object> filterList;
     CustomFilterIntermediate filter;
-    Context context;
-    IntermediatewordDatabase db;
+    final Context context;
+    final IntermediatewordDatabase db;
     final static int WORD_VIEW_TYPE = 0;
     final static int AD_VIEW_TYPE = 1;
-    SharedPreferences sp;
+    final SharedPreferences sp;
     boolean connected;
-    String languageName[] = {"","spanish","hindi","bengali"};
-    int languageId, favoriteCount;
+    final String[] languageName = {"","spanish","hindi","bengali"};
+    final int languageId;
+    int favoriteCount;
 
 
 
@@ -48,16 +52,6 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
         this.words = words;
         this.filterList = words;
         sp = context.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
-
-//        ConnectivityManager connectivityManager = (ConnectivityManager)context.getSystemService(Context.CONNECTIVITY_SERVICE);
-//        if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-//                connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-//            //we are connected to a network
-//            connected = true;
-//        }
-//        else{
-//            connected = false;
-//        }
 
         if(!sp.contains("favoriteCountProfile")){
 
@@ -96,8 +90,9 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
     }
 
 
+    @NonNull
     @Override
-    public RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+    public RecyclerView.ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
         View view;
 
         switch (viewType){
@@ -110,8 +105,7 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
                 view = LayoutInflater.from(parent.getContext()).inflate(R.layout.second_language,parent,false);
             }
 
-            WordViewHolder viewHolder = new WordViewHolder(view);
-            return viewHolder;
+                return new WordViewHolder(view);
 
 
             case AD_VIEW_TYPE:
@@ -128,7 +122,7 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
 
 
 
-    public void onBindViewHolder(RecyclerView.ViewHolder holder, int position) {
+    public void onBindViewHolder(@NonNull RecyclerView.ViewHolder holder, int position) {
 
         int viewType = getItemViewType(position);
 
@@ -243,10 +237,18 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
 
     class WordViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener, TextToSpeech.OnInitListener{
 
-        TextView wordView,translationView, grammarView, pronunciationView, exampleView1, secondTranslation, secondLanguage, englishLanguage;
-        FancyButton favorite, speaker;
-        TextToSpeech tts;
-        CardView cardView;
+        final TextView wordView;
+        final TextView translationView;
+        final TextView grammarView;
+        TextView pronunciationView;
+        final TextView exampleView1;
+        final TextView secondTranslation;
+        final TextView secondLanguage;
+        final TextView englishLanguage;
+        final FancyButton favorite;
+        final FancyButton speaker;
+        final TextToSpeech tts;
+        final CardView cardView;
 
 
         public WordViewHolder(View itemView) {
@@ -255,18 +257,18 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
             Typeface ABeeZeeItalic  = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Italic.ttf");
 
 
-            englishLanguage = (TextView)itemView.findViewById(R.id.card_language);
+            englishLanguage = itemView.findViewById(R.id.card_language);
 
-            wordView = (TextView)itemView.findViewById(R.id.favorite_card_word);
-            translationView = (TextView)itemView.findViewById(R.id.favorite_card_translation);
-            grammarView = (TextView)itemView.findViewById(R.id.card_grammar);
-            exampleView1 = (TextView)itemView.findViewById(R.id.card_example1);
-            cardView = (CardView)itemView.findViewById(R.id.recycler_view_card);
+            wordView = itemView.findViewById(R.id.favorite_card_word);
+            translationView = itemView.findViewById(R.id.favorite_card_translation);
+            grammarView = itemView.findViewById(R.id.card_grammar);
+            exampleView1 = itemView.findViewById(R.id.card_example1);
+            cardView = itemView.findViewById(R.id.recycler_view_card);
             cardView.setPreventCornerOverlap(false);
 
-            secondLanguage = (TextView)itemView.findViewById(R.id.card_language_extra);
-            secondTranslation = (TextView)itemView.findViewById(R.id.card_translation_extra);
-            speaker = (FancyButton) itemView.findViewById(R.id.favorite_speaker);
+            secondLanguage = itemView.findViewById(R.id.card_language_extra);
+            secondTranslation = itemView.findViewById(R.id.card_translation_extra);
+            speaker = itemView.findViewById(R.id.favorite_speaker);
             tts = new TextToSpeech(itemView.getContext(), this);
 
             wordView.setTypeface(ABeeZee);
@@ -281,7 +283,7 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
                 secondTranslation.setTypeface(ABeeZee);
             }
 
-            favorite = (FancyButton) itemView.findViewById(R.id.favorite);
+            favorite = itemView.findViewById(R.id.favorite);
             favorite.setTag(null);
 
             favorite.setOnClickListener(this);
@@ -312,7 +314,7 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
                 if(favorite.getTag() == null){
 
                     isFav.set(listPos,"True");
-                    db.updateFav(wordPos+"","True");
+                    db.updateFav(String.valueOf(wordPos),"True");
                     favorite.setIconResource(R.drawable.favorite_card_view);
                     favorite.setTag(R.drawable.favorite_card_view);
                     favoriteCount++;
@@ -328,7 +330,7 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
                     }
                     isFav.set(listPos,"False");
 
-                    db.updateFav(wordPos+"","False");
+                    db.updateFav(String.valueOf(wordPos),"False");
                     favorite.setIconResource(R.drawable.ic_favorite);
                     favorite.setTag(null);
 
@@ -352,7 +354,7 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
     }
 
 
-    public class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
+    public static class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
 
 
         public NativeExpressAdViewHolder(View itemView) {

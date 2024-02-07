@@ -13,6 +13,7 @@ import android.os.Build;
 import android.os.Bundle;
 
 
+import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SwitchCompat;
@@ -24,9 +25,7 @@ import android.view.MenuInflater;
 import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.CompoundButton;
 import android.widget.TextView;
-import android.widget.TimePicker;
 
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.AdvancedWordDatabase;
@@ -39,6 +38,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.ui.NewSettingActivity;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
+import java.util.Objects;
 
 import de.cketti.mailto.EmailIntentBuilder;
 import mehdi.sakout.fancybuttons.FancyButton;
@@ -59,7 +59,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
     AdvancedWordDatabase advanceDatabase;
     /// notification
 
-    String TAG = "RemindMe";
+    final String TAG = "RemindMe";
 
     SwitchCompat reminderSwitch;
     TextView tvTime;
@@ -105,20 +105,14 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
 
 
-        reminderSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
-            @Override
-            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+        reminderSwitch.setOnCheckedChangeListener((buttonView, isChecked) -> {
 
 
-            }
         });
 
 
-        setReminder.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
+        setReminder.setOnClickListener(view -> {
 
-            }
         });
 
 
@@ -127,8 +121,9 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         //-------------------------------
 
         try{
-            activity.setSupportActionBar(toolbar);
-        }catch (NullPointerException i){
+            Objects.requireNonNull(activity).setSupportActionBar(toolbar);
+        }catch (NullPointerException ignored){
+
 
         }
 
@@ -156,13 +151,13 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
     }
 
     @Override
-    public void onCreateOptionsMenu(Menu menu, MenuInflater inflater) {
+    public void onCreateOptionsMenu(@NonNull Menu menu, @NonNull MenuInflater inflater) {
 
 
         try{
-            getActivity().getMenuInflater().inflate(R.menu.profile_toolbar_menus,menu);
+            requireActivity().getMenuInflater().inflate(R.menu.profile_toolbar_menus,menu);
 
-        }catch (NullPointerException i ){
+        }catch (NullPointerException ignored){
 
         }
 
@@ -181,7 +176,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         if (itemId == R.id.profile_menu_settings) {
             try {
-                getActivity().startActivity(new Intent(getActivity().getBaseContext(), NewSettingActivity.class));
+                requireActivity().startActivity(new Intent(getActivity().getBaseContext(), NewSettingActivity.class));
             } catch (NullPointerException e) {
                 // Handle NullPointerException
             }
@@ -211,26 +206,11 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         final int learnedSize = sp.getInt("beginner",0)+sp.getInt("intermediate",0)+sp.getInt("advance",0);
         final int leftSize = wordSize-learnedSize;
 
-        wordNum.setText(""+learnedSize);
+        wordNum.setText(String.valueOf(learnedSize));
 
         wordProgress.setMax(wordSize);
         wordProgress.setProgress(learnedSize);
         wordProgress.setProgressColor(requireContext().getColor(R.color.colorPrimary));
-
-//        learnedNum.setText(""+learnedSize);
-//        learnedProgress.setMax(wordSize);
-//        learnedProgress.setBackgroundColor(getResources().getColor(R.color.grey));
-//        learnedProgress.setProgressColor(getResources().getColor(R.color.colorPrimary));
-//
-//        leftNum.setText(""+leftSize);
-//        leftProgress.setMax(wordSize);
-//
-//        leftProgress.setBackgroundColor(getResources().getColor(R.color.grey));
-//        leftProgress.setProgressColor(getResources().getColor(R.color.colorPrimary));
-//        learnedProgress.setProgress(learnedSize);
-//        leftProgress.setProgress(leftSize);
-//        wordProgress.setProgress(wordSize);
-//        final Handler handler = new Handler();
 
     }
 
@@ -298,12 +278,12 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         if(v == reportABug){
 
             try{
-                EmailIntentBuilder.from(getActivity().getBaseContext())
+                EmailIntentBuilder.from(requireActivity().getBaseContext())
                         .to("fortitudedevs@gmail.com")
                         .subject("Fortitude SAT Vocabulary")
                         .body("")
                         .start();
-            }catch (NullPointerException i){
+            }catch (NullPointerException ignored){
 
             }
         }
@@ -328,15 +308,12 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
 
         TimePickerDialog builder = new TimePickerDialog(getContext(), R.style.DialogTheme,
-                new TimePickerDialog.OnTimeSetListener() {
-                    @Override
-                    public void onTimeSet(TimePicker timePicker, int hour, int min) {
-                        Log.d(TAG, "onTimeSet: hour " + hour);
-                        Log.d(TAG, "onTimeSet: min " + min);
-                        tvTime.setText(getFormatedTime(hour, min));
+                (timePicker, hour, min) -> {
+                    Log.d(TAG, "onTimeSet: hour " + hour);
+                    Log.d(TAG, "onTimeSet: min " + min);
+                    tvTime.setText(getFormatedTime(hour, min));
 
 
-                    }
                 }, h, m, false);
 
 
@@ -355,7 +332,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
             SimpleDateFormat sdf = new SimpleDateFormat(OLD_FORMAT, getCurrentLocale());
             Date d = sdf.parse(oldDateString);
             sdf.applyPattern(NEW_FORMAT);
-            newDateString = sdf.format(d);
+            newDateString = sdf.format(Objects.requireNonNull(d));
         } catch (Exception e) {
             e.printStackTrace();
         }
@@ -363,7 +340,6 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         return newDateString;
     }
 
-    @TargetApi(Build.VERSION_CODES.N)
     public Locale getCurrentLocale() {
         return getResources().getConfiguration().getLocales().get(0);
     }

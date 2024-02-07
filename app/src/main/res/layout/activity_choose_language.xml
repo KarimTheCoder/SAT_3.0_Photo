@@ -41,7 +41,8 @@
         android:layout_height="200dp"
         app:layout_constraintLeft_toLeftOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView9"
-        app:srcCompat="@drawable/example_second_language_card" />
+        app:srcCompat="@drawable/example_second_language_card"
+        android:contentDescription="TODO" />
 
 
     <androidx.recyclerview.widget.RecyclerView

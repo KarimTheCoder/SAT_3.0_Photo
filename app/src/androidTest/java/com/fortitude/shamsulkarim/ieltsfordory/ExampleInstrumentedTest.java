@@ -1,9 +1,6 @@
 package com.fortitude.shamsulkarim.ieltsfordory;
 
 
-import org.junit.Test;
-
-
 /**
  * Instrumentation test, which will execute on an Android device.
  *
@@ -11,9 +8,4 @@ import org.junit.Test;
  */
 
 public class ExampleInstrumentedTest {
-    @Test
-    public void useAppContext() throws Exception {
-        // Context of the app under test.
-
-    }
 }

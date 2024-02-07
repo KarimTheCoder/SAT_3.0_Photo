@@ -5,6 +5,8 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.os.Bundle;
+
+import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -27,6 +29,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.adapters.WordRecyclerViewAdapter;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 
 
 /**
@@ -36,18 +39,17 @@ public class WordFragment extends Fragment {
     private RecyclerView recyclerView;
     private WordRecyclerViewAdapter adapter;
     private RecyclerView.LayoutManager layoutManager;
-    private ArrayList<Object> words = new ArrayList<>();
+    private final ArrayList<Object> words = new ArrayList<>();
     private List<String> beginnerFav;
     Toolbar toolbar;
     BeginnerWordDatabase beginnerDatabase;
     IntermediatewordDatabase intermediatewordDatabase;
     AdvancedWordDatabase advancedWordDatabase;
     SharedPreferences sp;
-    boolean connected = false;
+    final boolean connected = false;
     int languageId;
     Spinner spinner;
     int beginnerPos;
-    private FloatingSearchView sv;
 
     public WordFragment() {
         // Required empty public constructor
@@ -60,22 +62,22 @@ public class WordFragment extends Fragment {
 
         View v = inflater.inflate(R.layout.fragment_new_word,container,false);
 
-        toolbar = (Toolbar)v.findViewById(R.id.word_toolbar);
+        toolbar = v.findViewById(R.id.word_toolbar);
         toolbar.setTitle("WORDS");
         toolbar.setTitleTextColor(requireContext().getColor(R.color.beginnerS));
         setHasOptionsMenu(true);
         AppCompatActivity activity = (AppCompatActivity) getActivity();
-        activity.setSupportActionBar(toolbar);
-        sv= (FloatingSearchView) v.findViewById(R.id.mSearch);
+        Objects.requireNonNull(activity).setSupportActionBar(toolbar);
+        FloatingSearchView sv = v.findViewById(R.id.mSearch);
 
 
-                sp = getContext().getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
+                sp = requireContext().getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
                 languageId = sp.getInt("language",0);
                 beginnerFav = new ArrayList<>();
                 beginnerDatabase = new BeginnerWordDatabase(getContext());
                 intermediatewordDatabase = new IntermediatewordDatabase(getContext());
                 advancedWordDatabase = new AdvancedWordDatabase(getContext());
-                spinner = (Spinner)v.findViewById(R.id.word_spinner);
+                spinner = v.findViewById(R.id.word_spinner);
                 int selection = 0;
 
                 if (!sp.contains("prevWordSelection")) {
@@ -94,7 +96,7 @@ public class WordFragment extends Fragment {
                 if(selection == 0){
 
                     beginnerWordInitialization2(getView());
-                    recyclerView = (RecyclerView) v.findViewById(R.id.new_recycler_view);
+                    recyclerView = v.findViewById(R.id.new_recycler_view);
                     layoutManager = new LinearLayoutManager(getContext());
                     recyclerView.setLayoutManager(layoutManager);
                     recyclerView.setHasFixedSize(true);
@@ -106,11 +108,11 @@ public class WordFragment extends Fragment {
                 if( selection == 1){
 
                     intermediateWordInitialization(getView());
-                    recyclerView = (RecyclerView) v.findViewById(R.id.new_recycler_view);
+                    recyclerView = v.findViewById(R.id.new_recycler_view);
                     layoutManager = new LinearLayoutManager(getContext());
                     recyclerView.setLayoutManager(layoutManager);
                     recyclerView.setHasFixedSize(true);
-                    adapter = new WordRecyclerViewAdapter(getContext(), words);
+                    adapter = new WordRecyclerViewAdapter(requireContext(), words);
                     recyclerView.setAdapter(adapter);
 
                 }
@@ -118,7 +120,7 @@ public class WordFragment extends Fragment {
                 if( selection == 2){
 
                     advanceWordInitialization(getView());
-                    recyclerView = (RecyclerView) v.findViewById(R.id.new_recycler_view);
+                    recyclerView = v.findViewById(R.id.new_recycler_view);
                     layoutManager = new LinearLayoutManager(getContext());
                     recyclerView.setLayoutManager(layoutManager);
                     recyclerView.setHasFixedSize(true);
@@ -129,7 +131,7 @@ public class WordFragment extends Fragment {
 
                recyclerView.addOnScrollListener(new RecyclerView.OnScrollListener() {
                    @Override
-                   public void onScrolled(RecyclerView recyclerView, int dx, int dy) {
+                   public void onScrolled(@NonNull RecyclerView recyclerView, int dx, int dy) {
                        super.onScrolled(recyclerView, dx, dy);
 
                        beginnerPos +=dy;
@@ -156,12 +158,12 @@ public class WordFragment extends Fragment {
 
                             sp.edit().putInt("prevWordSelection", 0).apply();
                             beginnerWordInitialization2(getView());
-                            recyclerView = (RecyclerView) getView().findViewById(R.id.new_recycler_view);
+                            recyclerView = requireView().findViewById(R.id.new_recycler_view);
 
                             layoutManager = new LinearLayoutManager(getContext());
                             recyclerView.setLayoutManager(layoutManager);
                             recyclerView.setHasFixedSize(true);
-                            adapter = new WordRecyclerViewAdapter(getContext(), words);
+                            adapter = new WordRecyclerViewAdapter(requireContext(), words);
                             recyclerView.setAdapter(adapter);
                             recyclerView.setVerticalScrollbarPosition(beginnerPos);
 
@@ -171,11 +173,11 @@ public class WordFragment extends Fragment {
 
                             sp.edit().putInt("prevWordSelection", 1).apply();
                             intermediateWordInitialization(getView());
-                            recyclerView = (RecyclerView) getView().findViewById(R.id.new_recycler_view);
+                            recyclerView = requireView().findViewById(R.id.new_recycler_view);
                             layoutManager = new LinearLayoutManager(getContext());
                             recyclerView.setLayoutManager(layoutManager);
                             recyclerView.setHasFixedSize(true);
-                            adapter = new WordRecyclerViewAdapter(getContext(), words);
+                            adapter = new WordRecyclerViewAdapter(requireContext(), words);
                             recyclerView.setAdapter(adapter);
                         }
 
@@ -183,11 +185,11 @@ public class WordFragment extends Fragment {
 
                             sp.edit().putInt("prevWordSelection", 2).apply();
                             advanceWordInitialization(getView());
-                            recyclerView = (RecyclerView) getView().findViewById(R.id.new_recycler_view);
+                            recyclerView = requireView().findViewById(R.id.new_recycler_view);
                             layoutManager = new LinearLayoutManager(getContext());
                             recyclerView.setLayoutManager(layoutManager);
                             recyclerView.setHasFixedSize(true);
-                            adapter = new WordRecyclerViewAdapter(getContext(), words);
+                            adapter = new WordRecyclerViewAdapter(requireContext(), words);
                             recyclerView.setAdapter(adapter);
                         }
                     }
@@ -204,18 +206,8 @@ public class WordFragment extends Fragment {
 
         sv.setDimBackground(false);
         sv.setShowSearchKey(true);
-        sv.setOnClearSearchActionListener(new FloatingSearchView.OnClearSearchActionListener() {
-            @Override
-            public void onClearSearchClicked() {
-                spinner.setVisibility(View.VISIBLE);
-            }
-        });
-        sv.setOnFocusChangeListener(new View.OnFocusChangeListener() {
-            @Override
-            public void onFocusChange(View v, boolean hasFocus) {
-                spinner.setVisibility(View.VISIBLE);
-            }
-        });
+        sv.setOnClearSearchActionListener(() -> spinner.setVisibility(View.VISIBLE));
+        sv.setOnFocusChangeListener((v1, hasFocus) -> spinner.setVisibility(View.VISIBLE));
         sv.setOnLeftMenuClickListener(new FloatingSearchView.OnLeftMenuClickListener() {
             @Override
             public void onMenuOpened() {
@@ -227,42 +219,13 @@ public class WordFragment extends Fragment {
 
             }
         });
-        sv.setOnClearSearchActionListener(new FloatingSearchView.OnClearSearchActionListener() {
-            @Override
-            public void onClearSearchClicked() {
-                spinner.setVisibility(View.VISIBLE);
-            }
+        sv.setOnClearSearchActionListener(() -> spinner.setVisibility(View.VISIBLE));
+
+
+        sv.setOnQueryChangeListener((oldQuery, newQuery) -> {
+            adapter.getFilter().filter(newQuery);
+            spinner.setVisibility(View.INVISIBLE);
         });
-
-
-        sv.setOnQueryChangeListener(new FloatingSearchView.OnQueryChangeListener() {
-
-
-            @Override
-            public void onSearchTextChanged(String oldQuery, String newQuery) {
-                adapter.getFilter().filter(newQuery);
-                spinner.setVisibility(View.INVISIBLE);
-            }
-
-
-
-
-        });
-//        sv.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
-//            @Override
-//            public boolean onQueryTextSubmit(String query) {
-//                return false;
-//            }
-//
-//            @Override
-//            public boolean onQueryTextChange(String query) {
-//                //FILTER AS YOU TYPE
-//                adapter.getFilter().filter(query);
-//                return false;
-//            }
-//        });
-
-
 
 
         return v;

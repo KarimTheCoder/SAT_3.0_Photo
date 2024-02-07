@@ -63,7 +63,7 @@
         android:id="@+id/word_spinner"
         android:layout_alignTop="@+id/word_toolbar"
         android:layout_alignBottom="@+id/word_toolbar"
-        android:layout_alignRight="@id/mSearch"
+        android:layout_alignEnd="@id/mSearch"
 
 
         >

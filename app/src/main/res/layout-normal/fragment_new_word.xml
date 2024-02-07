@@ -61,10 +61,10 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:id="@+id/word_spinner"
-        android:layout_marginRight="8dp"
+        android:layout_marginEnd="8dp"
         android:layout_alignTop="@+id/word_toolbar"
         android:layout_alignBottom="@+id/word_toolbar"
-        android:layout_alignRight="@id/mSearch"
+        android:layout_alignEnd="@id/mSearch"
 
 
         >
