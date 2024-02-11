@@ -267,11 +267,11 @@ public class WordFragment extends Fragment {
 
         int[] favNum = beginnerFavoriteWordChecker();
 
-        //favNum[i]
+
         for (int i = 0; i < len; i++) {
 
 
-            words.add(new Word(beginnerWordArray[i], beginnerTranslationArray[i], "", beginnerPronunciationArray[i], beginnerGrammarArray[i], beginnerExampleArray1[i], "beginner", 0,i));
+            words.add(new Word(beginnerWordArray[i], beginnerTranslationArray[i], "", beginnerPronunciationArray[i], beginnerGrammarArray[i], beginnerExampleArray1[i], "beginner", favNum[i],i));
 
         }
 
@@ -387,7 +387,7 @@ public class WordFragment extends Fragment {
         //favNum[i]
         for (int i = 0; i < len; i++) {
 
-            words.add(new Word(advanceWordArray[i], advanceTranslationArray[i], "", advancePronunciationArray[i], advanceGrammarArray[i], advanceExampleArray1[i], "advance", 0,i));
+            words.add(new Word(advanceWordArray[i], advanceTranslationArray[i], "", advancePronunciationArray[i], advanceGrammarArray[i], advanceExampleArray1[i], "advance", favNum[i], i));
 
         }
 

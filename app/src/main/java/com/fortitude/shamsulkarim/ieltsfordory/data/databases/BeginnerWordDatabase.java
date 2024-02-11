@@ -58,6 +58,7 @@ public class BeginnerWordDatabase extends SQLiteOpenHelper{
         cv.put(COL3,fav);
         cv.put(COL4,learned);
 
+        db.insert(TABLE_NAME,null,cv);
 
     }
 
