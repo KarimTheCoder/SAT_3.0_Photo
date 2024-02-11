@@ -64,6 +64,7 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
     private AdvancedWordDatabase advancedWordDatabase;
     private SharedPreferences sp;
     private Spinner spinner;
+    private MaterialSheetFab materialSheetFab;
     private Fab fab;
     private int selection;
     private FancyButton startLearning;
@@ -260,7 +261,8 @@ public class LearnedFragment extends Fragment implements View.OnClickListener{
         View overlay = v.findViewById(R.id.overlay);
         int sheetColor = requireContext().getColor(R.color.colorPrimary);
         int fabColor = requireContext().getColor(R.color.beginnerS);
-
+        materialSheetFab = new MaterialSheetFab<>(fab, sheetView, overlay,
+                sheetColor, fabColor);
         item1 = v.findViewById(R.id.advance_fab);
         item2 = v.findViewById(R.id.intermediate_fab);
         item3 = v.findViewById(R.id.beginner_fab);

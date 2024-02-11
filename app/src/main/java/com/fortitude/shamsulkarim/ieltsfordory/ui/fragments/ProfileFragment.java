@@ -26,6 +26,7 @@ import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.AdvancedWordDatabase;
@@ -107,11 +108,13 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         reminderSwitch.setOnCheckedChangeListener((buttonView, isChecked) -> {
 
+            featureUnavailableToast();
 
         });
 
 
         setReminder.setOnClickListener(view -> {
+            featureUnavailableToast();
 
         });
 
@@ -342,5 +345,11 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
     public Locale getCurrentLocale() {
         return getResources().getConfiguration().getLocales().get(0);
+    }
+
+    private void featureUnavailableToast(){
+
+        Toast.makeText(getContext(),"The feature is unavailable at the moment.",Toast.LENGTH_SHORT).show();
+
     }
 }

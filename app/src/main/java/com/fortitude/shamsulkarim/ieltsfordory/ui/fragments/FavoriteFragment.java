@@ -19,6 +19,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import com.arlib.floatingsearchview.FloatingSearchView;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.AdvancedWordDatabase;
@@ -58,6 +59,7 @@ public class FavoriteFragment extends Fragment  {
     boolean isFabOptionOn = false;
     TextView noFavorite;
     ImageView noFavoriteImage;
+    
 
     @Nullable
     @Override
@@ -344,6 +346,9 @@ public class FavoriteFragment extends Fragment  {
         advanceDatabase = new AdvancedWordDatabase(v.getContext());
         intermediateDatabase = new IntermediatewordDatabase(v.getContext());
     }
+
+
+
 
 
 
