@@ -8,12 +8,28 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:462262579837:android:ea94a72c89cf1e0d",
+        "mobilesdk_app_id": "1:462262579837:android:e2da089f6452a8c1",
         "android_client_info": {
-          "package_name": "com.fortitude.shamsulkarim.sat"
+          "package_name": "com.fortitude.apps.satpro"
         }
       },
       "oauth_client": [
+        {
+          "client_id": "462262579837-apejgo4drsp5g74geo3jnh582q3is8js.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.apps.satpro",
+            "certificate_hash": "55147a1c71786f9fd4c728d3b8bd38a9c4cdf562"
+          }
+        },
+        {
+          "client_id": "462262579837-pea7t3cv7vcb9kaldntj9aklkru9eg4h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.apps.satpro",
+            "certificate_hash": "148b71c2c7438c9f9eefcf1d9a22280220e9e4e9"
+          }
+        },
         {
           "client_id": "462262579837-qlifj2p42mci6ji7a6qqffijtfs1a13q.apps.googleusercontent.com",
           "client_type": 3
@@ -25,15 +41,66 @@
         }
       ],
       "services": {
-        "analytics_service": {
-          "status": 1
-        },
         "appinvite_service": {
-          "status": 1,
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "462262579837-qlifj2p42mci6ji7a6qqffijtfs1a13q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:462262579837:android:ea94a72c89cf1e0d",
+        "android_client_info": {
+          "package_name": "com.fortitude.shamsulkarim.sat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "462262579837-43kq9psd9jeo2ef86fckvchvef83ehel.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.sat",
+            "certificate_hash": "4115236fe7700efa28128f1bfc65d28c4187e98a"
+          }
         },
-        "ads_service": {
-          "status": 2
+        {
+          "client_id": "462262579837-6dv7i0ge4k33vutg80eb25i605q4060f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.sat",
+            "certificate_hash": "19351f85696ffe7119ec463bbe7c97c51e4112dd"
+          }
+        },
+        {
+          "client_id": "462262579837-a83s550nest9q4apqukf3fu76bg0pidj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.sat",
+            "certificate_hash": "629c225d7516e8462f037e868ef6a517ee410927"
+          }
+        },
+        {
+          "client_id": "462262579837-qlifj2p42mci6ji7a6qqffijtfs1a13q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcOY-6uyYY6lQo60FysYTToSzphjuUB0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "462262579837-qlifj2p42mci6ji7a6qqffijtfs1a13q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

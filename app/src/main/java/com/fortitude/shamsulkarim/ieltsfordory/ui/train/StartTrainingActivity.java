@@ -109,7 +109,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
 
     public void onStartTraining(View view){
-        Intent intent = new Intent(this, NewTrain.class);
+        Intent intent = new Intent(this, Train.class);
         this.startActivity(intent);
         this.finish();
     }

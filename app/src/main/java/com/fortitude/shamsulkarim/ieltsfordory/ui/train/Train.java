@@ -42,7 +42,7 @@ import java.util.TimerTask;
 
 import mehdi.sakout.fancybuttons.FancyButton;
 
-public class NewTrain extends AppCompatActivity implements View.OnClickListener, TextToSpeech.OnInitListener{
+public class Train extends AppCompatActivity implements View.OnClickListener, TextToSpeech.OnInitListener{
 
     private String[] wordArray, translationArray,grammarArray,pronunArray,example1array,example2Array,example3Array, spanish;
     private CardView answerCard1;
@@ -147,14 +147,14 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
             @Override
             public void handleOnBackPressed() {
 
-                new LovelyStandardDialog(NewTrain.this)
+                new LovelyStandardDialog(Train.this)
                         .setTopColorRes(R.color.colorPrimary)
                         .setButtonsColorRes(R.color.colorPrimary)
                         .setIcon(R.drawable.ic_leave)
                         .setTitle("Do you want to leave this session, " + sp.getString("userName", "Boo") + "?")
                         .setMessage("Leaving this session will make you lose your progress")
                         .setPositiveButton(android.R.string.ok, v -> {
-                            NewTrain.this.startActivity(new Intent(NewTrain.this, MainActivity.class));
+                            Train.this.startActivity(new Intent(Train.this, MainActivity.class));
                             finish();
                         })
                         .setNegativeButton(android.R.string.no, null)
@@ -162,6 +162,14 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
             }
         });
 
+        //finishTrain();
+
+    }
+
+    private void finishTrain(){
+
+        startActivity(new Intent(this, TrainFinishedActivity.class));
+        finish();
     }
 
     public void next(View v){
@@ -933,8 +941,8 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
             handler.postDelayed(() -> {
 
-                NewTrain.this.startActivity(new Intent(getApplicationContext(), TrainFinishedActivity.class));
-                NewTrain.this.finish();
+                Train.this.startActivity(new Intent(getApplicationContext(), TrainFinishedActivity.class));
+                Train.this.finish();
             }, 200L);
 
 

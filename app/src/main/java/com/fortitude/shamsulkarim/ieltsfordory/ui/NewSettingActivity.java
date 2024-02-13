@@ -284,7 +284,26 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
                                 // Do something with the data
 
+
                                 // Result returned from launching the Intent from GoogleSignInApi.getSignInIntent(...);
+
+                                    Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
+                                    try {
+                                        // Google Sign In was successful, authenticate with Firebase
+                                        GoogleSignInAccount account = task.getResult(ApiException.class);
+                                        firebaseAuthWithGoogle(account);
+                                        progressStatus(false);
+                                        // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
+                                    } catch (ApiException e) {
+                                        // Google Sign In failed, update UI appropriately
+                                        Log.w(TAG, "Google sign in failed", e);
+                                        //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
+                                        // [START_EXCLUDE]
+                                        updateUI(null);
+                                        // [END_EXCLUDE]}
+                                }
+
+
 
                             }
 

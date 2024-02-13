@@ -3,6 +3,7 @@
 buildscript {
     ext {
         agp_version = '8.2.2'
+        agp_version1 = agp_version
     }
     repositories {
         jcenter()
@@ -19,7 +20,7 @@ buildscript {
     }
 
     dependencies {
-        classpath "com.android.tools.build:gradle:$agp_version"
+        classpath "com.android.tools.build:gradle:$agp_version1"
         classpath 'com.google.gms:google-services:4.4.0'
 
 

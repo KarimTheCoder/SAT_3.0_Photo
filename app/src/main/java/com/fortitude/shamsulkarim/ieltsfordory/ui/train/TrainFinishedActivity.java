@@ -355,7 +355,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
         }
         if ( v == trainAgain){
 
-            this.startActivity(new Intent(this, NewTrain.class));
+            this.startActivity(new Intent(this, Train.class));
             finish();
         }
 
