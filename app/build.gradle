@@ -8,7 +8,7 @@ android {
         applicationId 'com.fortitude.shamsulkarim.sat'
         minSdk 26
         targetSdk 34
-        versionCode 20
+        versionCode 23
         versionName "3.9.2"
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
     }
@@ -18,7 +18,23 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
     }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    flavorDimensions "version"
     productFlavors {
+
+        free{
+            applicationId 'com.fortitude.shamsulkarim.sat'
+        }
+        pro{
+            applicationId 'com.fortitude.apps.satpro'
+            versionNameSuffix " pro"
+
+        }
+
     }
 
 
@@ -63,7 +79,6 @@ dependencies {
     implementation 'com.gordonwong:material-sheet-fab:1.2.1'
     implementation 'com.kyleduo.switchbutton:library:2.0.0'
     implementation 'de.cketti.mailto:email-intent-builder:2.0.0'
-    implementation 'com.anjlab.android.iab.v3:library:1.1.0'
     implementation 'com.github.zurche:plain-pie:v0.2.4'
     implementation 'com.github.arimorty:floatingsearchview:2.1.1'
     implementation 'com.scalified:fab:1.1.3'

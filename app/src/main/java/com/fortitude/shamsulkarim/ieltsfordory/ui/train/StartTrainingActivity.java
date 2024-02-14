@@ -12,6 +12,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 
 import androidx.appcompat.widget.Toolbar;
+import androidx.cardview.widget.CardView;
+
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
@@ -19,27 +21,25 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.widget.TextView;
 import android.widget.Toast;
-
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
-import com.anjlab.android.iab.v3.BillingProcessor;
-import com.anjlab.android.iab.v3.TransactionDetails;
+import com.fortitude.shamsulkarim.ieltsfordory.BuildConfig;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.NewSettingActivity;
 
 import mehdi.sakout.fancybuttons.FancyButton;
 
-public class StartTrainingActivity extends AppCompatActivity implements View.OnClickListener, BillingProcessor.IBillingHandler{
+public class StartTrainingActivity extends AppCompatActivity{
 
     private TextView learnedText,leftText;
     private RoundCornerProgressBar progressBar;
     private int learnedWordCount;
     private Toolbar toolbar;
     private FancyButton getPro;
+    private CardView proCard;
 
     int i = 0;
 
     int totalMistakeCount;
-    BillingProcessor bp;
     SharedPreferences sp;
 
     @Override
@@ -122,7 +122,16 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
         progressBar = findViewById(R.id.start_training_progress);
         toolbar = findViewById(R.id.start_training_toolbar);
         getPro = findViewById(R.id.download_pro);
-        getPro.setOnClickListener(this);
+        proCard = findViewById(R.id.pro_card);
+
+        getPro.setOnClickListener(view -> {
+            Uri appUrl = Uri.parse("https://play.google.com/store/apps/details?id=com.fortitude.apps.satpro");
+            Intent rateApp = new Intent(Intent.ACTION_VIEW, appUrl);
+            StartTrainingActivity.this.startActivity(rateApp);
+        });
+
+        nonProSetup();
+
 
 
 
@@ -131,15 +140,6 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
         }catch (NullPointerException ignored){
 
         }
-
-
-
-        bp = new BillingProcessor(this, "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtBC7cnN1lCyzoZT51yYHj4d0p4qRrqKZbovk2bQXnw3CmVEfCR62l8kOBqDH6M8/5cIX3jQ6ZEdtKlEIwQmmbiybXSvtLWFrwWzqvinQ7apt1oAAiMpAtdjP1UogkMd73qzJjz3T7XR8pwZ/6XANem87O3UD4tqmemZdcsNjZ5yH+AGNlDJkYXHKj/jyZ423HZpiMbJO0fC8g5H4fRnVYBFyv7f+PMDiiBOKWxtWc/L+aV97bpZmfoBOgA32/a6hOsTW150anPyUMpNRrfONnuhufsAwRzxpYgTe6Uj4g9v/c9xkxBYQlJfq0fCg2EiOO/Y+aF7jWEwtkA+qwfdNaQIDAQAB", this);
-
-
-
-
-
     }
 
     private void levelPicker(String level){
@@ -147,13 +147,6 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
         int totalWordCount;
         if(level.equalsIgnoreCase("beginner") ){
             totalWordCount = getResources().getStringArray(R.array.beginner_words).length;
-
-
-
-
-
-
-
             toolbar.setTitle("Beginner");
             learnedText.setText(learnedWordCount+" words learned");
             leftText.setText(totalWordCount -learnedWordCount+" words left");
@@ -197,41 +190,15 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
 
 
-
-    @Override
-    public void onClick(View v) {
+    private void nonProSetup(){
 
 
-
-        if(v == getPro){
-
-            Uri appUrl = Uri.parse("https://play.google.com/store/apps/details?id=com.fortitude.apps.satpro");
-            Intent rateApp = new Intent(Intent.ACTION_VIEW, appUrl);
-            this.startActivity(rateApp);
+        if(BuildConfig.FLAVOR.equalsIgnoreCase("pro")){
+            proCard.setVisibility(View.INVISIBLE);
         }
 
 
-
     }
 
-    @Override
-    public void onProductPurchased(@NonNull String productId, @Nullable TransactionDetails details) {
-        Toast.makeText(this,"Purchased",Toast.LENGTH_SHORT).show();
-        sp.edit().putInt("cb", 1).apply();
-    }
 
-    @Override
-    public void onPurchaseHistoryRestored() {
-
-    }
-
-    @Override
-    public void onBillingError(int errorCode, @Nullable Throwable error) {
-
-    }
-
-    @Override
-    public void onBillingInitialized() {
-
-    }
 }

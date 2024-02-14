@@ -18,9 +18,6 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
-
-import com.anjlab.android.iab.v3.BillingProcessor;
-import com.anjlab.android.iab.v3.TransactionDetails;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.data.model.Word;
 import com.google.firebase.storage.FirebaseStorage;
@@ -372,8 +369,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
         }
     }
 
-    public class ImageViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener,BillingProcessor.IBillingHandler{
-        final BillingProcessor bp;
+    public class ImageViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener{
         final ImageView image;
         final ImageView imageState;
         final ImageView imageQualitySetting;
@@ -391,7 +387,6 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
         public ImageViewHolder(View itemView) {
             super(itemView);
 
-            bp = new BillingProcessor(ctx, "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA98YWVJsUyEuoQ0K1WBTH0V6LEzJBUGN7tHWmxjjt13Ds69rSMWTV3PUFTAhICPE5ASr2ytCraYvb/9u9VlmFbEcs1IKlqLRI09bz1vo3wjOHsqLIKDURFm3wZt5zfkuWZ7rCScPnZwkDw4/GgkNeCEO/BCBZ71EkxEYidp7O4rVYF2pHqB4+txCtcfz+Oj/sY9zVzj/S/hBNBUQ7vX7oyTHx1rm7fW7zEWAu4qWNPv31vU3kpZLW4iaL5bSNDUFUtJTmUU5aLESRmgZVv4/SxQCwLc9IdsoIQESg2aAmMe5n35WQi1HHagFmg0uFCvWUqMcxwV0hA2iIQRR1HW7ReQIDAQAB", this);
 
             image = itemView.findViewById(R.id.server_image);
             imageQualitySetting = itemView.findViewById(R.id.image_quality);
@@ -462,7 +457,6 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
                 if( allowPhotoLimit >= ADVANCE_MODE_LIMIT){
 
                     Activity activity = (Activity) ctx;
-                    bp.purchase(activity,"com.fortitude.shamsulkarim.toefl.adremove");
 
                 }else {
                     advance_mode_enabled_text.setVisibility(View.VISIBLE);
@@ -485,33 +479,8 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
         }
 
-        @Override
-        public void onProductPurchased(@NonNull String productId, @Nullable TransactionDetails details) {
-            Toast.makeText(ctx,"Purchased",Toast.LENGTH_SHORT).show();
-            sp.edit().putBoolean("advanceModePurchased",true).apply();
-            advance_mode_enabled_text.setVisibility(View.VISIBLE);
-            advance_mode_enabled_subtext.setVisibility(View.VISIBLE);
-            advance_mode_enabled_image.setVisibility(View.VISIBLE);
 
-            aip_title.setVisibility(View.INVISIBLE);
-            aip_sustitle.setVisibility(View.INVISIBLE);
-            enableAdvanceMode.setVisibility(View.INVISIBLE);
-        }
 
-        @Override
-        public void onPurchaseHistoryRestored() {
-
-        }
-
-        @Override
-        public void onBillingError(int errorCode, @Nullable Throwable error) {
-
-        }
-
-        @Override
-        public void onBillingInitialized() {
-
-        }
     }
 
     private class BannerAdLayout extends  RecyclerView.ViewHolder{
@@ -520,9 +489,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
         public BannerAdLayout(View itemView) {
             super(itemView);
 
-            if( cb != 1){
 
-            }
 
         }
 

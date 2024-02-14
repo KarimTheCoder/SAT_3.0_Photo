@@ -212,27 +212,6 @@ public class Word {
         this.extra = extra;
     }
 
-    public void initializeAudioPronunciation(){
-
-        audioPronunciation = new LinkedHashMap<>();
-
-        audioPronunciation.put("abjure", R.raw.abjure);
-        audioPronunciation.put("abrogate", R.raw.abrogate);
-        audioPronunciation.put("adjudicate", R.raw.adjudicate);
-        audioPronunciation.put("afford", R.raw.afford);
-        audioPronunciation.put("anachronism", R.raw.anachronism);
-        audioPronunciation.put("antic", R.raw.anemic);
-
-
-
-    }
-
-    public int getAudioPronunciation(String wordName){
-        initializeAudioPronunciation();
-
-
-        return audioPronunciation.get(wordName);
-    }
 
 
 
