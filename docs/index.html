@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Legal documents and support links for the SAT Vocabulary Android app by Fortitude.">
+  <title>SAT Vocabulary — Legal &amp; Support</title>
+  <style>
+    :root {
+      --primary: #7680f7;
+      --primary-dark: #3d54c3;
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --text: #1e2433;
+      --muted: #555f61;
+      --border: #e3e6f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #ffffff;
+      padding: 48px 20px 60px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 4vw, 2.4rem);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 1.02rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: -30px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 6px 24px rgba(24, 34, 68, 0.06);
+      padding: 24px;
+    }
+
+    .link-list {
+      display: grid;
+      gap: 14px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .link-item a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--text);
+      background: #fafbff;
+      transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .link-item a:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(61, 84, 195, 0.1);
+    }
+
+    .link-title {
+      display: block;
+      font-weight: 700;
+      color: var(--primary-dark);
+      font-size: 1.04rem;
+    }
+
+    .link-desc {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .arrow {
+      font-size: 1.2rem;
+      color: var(--primary-dark);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .footer {
+      max-width: 720px;
+      margin: 24px auto 40px;
+      padding: 0 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>SAT Vocabulary</h1>
+      <p class="subtitle">Official legal documentation &amp; support resources by Fortitude (Samsul Karim)</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-label="Legal and Support Links">
+      <ul class="link-list">
+        <li class="link-item">
+          <a href="./terms-of-service.html">
+            <span>
+              <span class="link-title">Terms of Service</span>
+              <span class="link-desc">Usage terms, optional Google Sign-In sync, account deletion, and trademark notice.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        <li class="link-item">
+          <a href="https://banglish1.wixsite.com/fortitude" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="link-title">Privacy Policy</span>
+              <span class="link-desc">Details on data collection, Firebase services, and user privacy practices.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        <li class="link-item">
+          <a href="https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.sat" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="link-title">SAT Vocabulary on Google Play</span>
+              <span class="link-desc">View the official app listing on the Google Play Store.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        <li class="link-item">
+          <a href="mailto:fortitudedevs@gmail.com">
+            <span>
+              <span class="link-title">Contact Support</span>
+              <span class="link-desc">Email fortitudedevs@gmail.com for questions, bug reports, or account assistance.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Fortitude (Samsul Karim). SAT&reg; is a registered trademark of the College Board, which is not affiliated with and does not endorse this app.</p>
+  </footer>
+</body>
+</html>

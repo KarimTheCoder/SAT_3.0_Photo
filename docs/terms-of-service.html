@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms of Service for SAT Vocabulary Android application (Free and Pro editions) by Fortitude.">
+  <title>Terms of Service — SAT Vocabulary</title>
+  <style>
+    :root {
+      --primary: #7680f7;
+      --primary-dark: #3d54c3;
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --text: #1e2433;
+      --muted: #555f61;
+      --border: #e3e6f0;
+      --accent-soft: #eef0fe;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #ffffff;
+      padding: 44px 20px 56px;
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .breadcrumb {
+      display: inline-block;
+      color: rgba(255, 255, 255, 0.9);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .breadcrumb:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.92);
+      margin-top: 10px;
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: -28px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 6px 24px rgba(24, 34, 68, 0.06);
+      padding: 28px 30px;
+    }
+
+    .toc {
+      background: var(--accent-soft);
+      border: 1px solid #d9defc;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 28px;
+    }
+
+    .toc-title {
+      margin: 0 0 10px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 20px;
+      columns: 2;
+      column-gap: 28px;
+      font-size: 0.94rem;
+    }
+
+    .toc li {
+      margin-bottom: 6px;
+      break-inside: avoid;
+    }
+
+    .toc a {
+      color: var(--primary-dark);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding-top: 8px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 8px;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.22rem;
+      color: var(--primary-dark);
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--primary-dark);
+    }
+
+    code {
+      background: #f0f2f8;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .callout {
+      background: #fafbff;
+      border-left: 4px solid var(--primary);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 12px 0;
+      font-size: 0.96rem;
+    }
+
+    .footer {
+      max-width: 860px;
+      margin: 20px auto 40px;
+      padding: 0 16px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer a {
+      color: var(--primary-dark);
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 680px) {
+      .card {
+        padding: 22px 18px;
+      }
+      .toc ol {
+        columns: 1;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .hero {
+        background: #ffffff;
+        color: #000000;
+        padding: 0 0 12px;
+        border-bottom: 2px solid #000000;
+      }
+      .badge, .breadcrumb {
+        color: #000000;
+        border-color: #999999;
+      }
+      .container {
+        margin: 16px 0 0;
+        padding: 0;
+      }
+      .card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+      .toc {
+        display: none;
+      }
+      a {
+        color: #000000;
+        text-decoration: underline;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <a class="breadcrumb" href="./">&larr; SAT Vocabulary Legal &amp; Support</a>
+      <h1>SAT Vocabulary — Terms of Service</h1>
+      <div class="meta">
+        <span><strong>Last Updated:</strong> December 16, 2026</span>
+        <span><strong>Developer:</strong> Fortitude (Samsul Karim)</span>
+        <span class="badge">com.fortitude.shamsulkarim.sat</span>
+        <span class="badge">com.fortitude.apps.satpro</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <nav class="toc" aria-label="Table of Contents">
+        <p class="toc-title">Table of Contents</p>
+        <ol>
+          <li><a href="#acceptance">Acceptance of Terms</a></li>
+          <li><a href="#description">Description of the App</a></li>
+          <li><a href="#eligibility">Eligibility</a></li>
+          <li><a href="#accounts-sync">Accounts, Google Sign-In &amp; Cloud Sync</a></li>
+          <li><a href="#account-deletion">Account &amp; Data Deletion</a></li>
+          <li><a href="#free-pro">Free &amp; Pro Editions and Google Play</a></li>
+          <li><a href="#acceptable-use">Acceptable Use</a></li>
+          <li><a href="#ip-trademark">Intellectual Property &amp; Trademark Disclaimer</a></li>
+          <li><a href="#third-party-privacy">Third-Party Services &amp; Privacy</a></li>
+          <li><a href="#educational-disclaimer">Educational Disclaimer</a></li>
+          <li><a href="#availability">Availability, Updates &amp; Termination</a></li>
+          <li><a href="#liability">Disclaimer of Warranties &amp; Limitation of Liability</a></li>
+          <li><a href="#changes">Changes to These Terms</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ol>
+      </nav>
+
+      <section id="acceptance">
+        <h2>1. Acceptance of Terms</h2>
+        <p>
+          These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the
+          <strong>SAT Vocabulary</strong> Android mobile application, including both the Free edition
+          (<code>com.fortitude.shamsulkarim.sat</code>) and the Pro edition
+          (<code>com.fortitude.apps.satpro</code>), provided by Fortitude (Samsul Karim)
+          (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;).
+        </p>
+        <p>
+          By downloading, installing, accessing, or using SAT Vocabulary, you agree to be bound by
+          these Terms. If you do not agree to these Terms, do not download or use the app.
+        </p>
+      </section>
+
+      <section id="description">
+        <h2>2. Description of the App</h2>
+        <p>
+          SAT Vocabulary is an educational study application designed to help users learn and review
+          English vocabulary for SAT preparation. Features of the app include:
+        </p>
+        <ul>
+          <li>Curated vocabulary lists organized across Beginner, Intermediate, and Advanced difficulty levels.</li>
+          <li>Interactive training and practice quizzes to test word recognition and recall.</li>
+          <li>Favorite word lists and learned-word progress tracking stored locally on your device.</li>
+          <li>Optional secondary-language translations and configurable word images loaded over the internet.</li>
+          <li>Optional cloud progress synchronization when you choose to sign in with Google.</li>
+        </ul>
+      </section>
+
+      <section id="eligibility">
+        <h2>3. Eligibility</h2>
+        <p>
+          You must be legally capable of entering into a binding agreement under the laws of your
+          jurisdiction to use SAT Vocabulary. If you are under the age of majority in your region
+          (or under the minimum age required to consent to data processing and online services), you
+          may use the app only with the review and consent of a parent or legal guardian, who agrees
+          to be bound by these Terms on your behalf.
+        </p>
+      </section>
+
+      <section id="accounts-sync">
+        <h2>4. Accounts, Google Sign-In &amp; Cloud Sync</h2>
+        <p>
+          You can use SAT Vocabulary on your device without creating an account. The app also offers
+          optional <strong>Google Sign-In</strong> powered by Firebase Authentication so you can back up
+          and sync your learning progress (including learned word counts, favorite words, and your
+          display name) across sessions via Firebase Realtime Database.
+        </p>
+        <ul>
+          <li>You are responsible for maintaining the security of your Google account and device.</li>
+          <li>An active internet connection is required to sign in, sync cloud progress, and load word images.</li>
+          <li>You may sign out at any time from the Settings screen inside the app.</li>
+        </ul>
+      </section>
+
+      <section id="account-deletion">
+        <h2>5. Account &amp; Data Deletion</h2>
+        <p>
+          If you have signed in with Google and wish to delete your account and synced cloud data,
+          you can do so directly inside the app:
+        </p>
+        <div class="callout">
+          Open <strong>SAT Vocabulary</strong> &rarr; go to <strong>Profile</strong> &rarr; tap
+          <strong>Settings</strong> &rarr; select <strong>Delete account</strong> and confirm.
+        </div>
+        <p>
+          Deleting your account permanently removes your Firebase Authentication account record and
+          the progress data synced with it in Firebase Realtime Database. For security reasons, if
+          your login session is old, you may be prompted to sign in again before deletion completes.
+        </p>
+        <p>
+          Vocabulary favorites and learning progress stored locally on your device remain on your
+          device until you clear the app&rsquo;s storage or uninstall the app. If you need assistance
+          with account or data deletion, contact us at
+          <a href="mailto:fortitudedevs@gmail.com">fortitudedevs@gmail.com</a>.
+        </p>
+      </section>
+
+      <section id="free-pro">
+        <h2>6. Free &amp; Pro Editions and Google Play</h2>
+        <p>
+          SAT Vocabulary is distributed through Google Play in Free and Pro editions. Any paid
+          purchases, pricing, billing, taxes, and refund requests for the Pro edition or other
+          Google Play offerings are processed by Google Play and are governed by the
+          <a href="https://play.google.com/intl/en_us/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>
+          and Google Play&rsquo;s refund policies. We do not directly collect or process your payment
+          card information.
+        </p>
+      </section>
+
+      <section id="acceptable-use">
+        <h2>7. Acceptable Use</h2>
+        <p>
+          We grant you a limited, non-exclusive, non-transferable, revocable license to use SAT
+          Vocabulary for personal, non-commercial educational purposes in accordance with these Terms.
+          You agree not to:
+        </p>
+        <ul>
+          <li>Reverse engineer, decompile, disassemble, or attempt to extract the source code of the app, except where permitted by applicable law.</li>
+          <li>Scrape, copy, republish, sell, or commercially redistribute the app&rsquo;s word lists, definitions, translations, or images.</li>
+          <li>Interfere with, disrupt, or attempt unauthorized access to the app&rsquo;s backend infrastructure, Firebase databases, or storage services.</li>
+          <li>Use the app for any unlawful, fraudulent, or abusive purpose.</li>
+        </ul>
+      </section>
+
+      <section id="ip-trademark">
+        <h2>8. Intellectual Property &amp; Trademark Disclaimer</h2>
+        <p>
+          All rights, title, and interest in and to SAT Vocabulary&mdash;including its software,
+          user interface design, graphics, branding, and curated educational materials&mdash;are
+          owned by Fortitude (Samsul Karim) or its licensors and are protected by applicable
+          intellectual property laws.
+        </p>
+        <div class="callout">
+          <strong>Trademark Disclaimer:</strong> SAT&reg; is a registered trademark of the College
+          Board, which was not involved in the production of, and does not endorse, this app.
+        </div>
+      </section>
+
+      <section id="third-party-privacy">
+        <h2>9. Third-Party Services &amp; Privacy</h2>
+        <p>
+          Your use of SAT Vocabulary is also subject to our
+          <a href="https://banglish1.wixsite.com/fortitude" target="_blank" rel="noopener noreferrer">Privacy Policy</a>,
+          which explains how information is handled when you use the app.
+        </p>
+        <p>
+          SAT Vocabulary relies on third-party infrastructure and libraries, including Google Play
+          Services, Google Sign-In, Firebase Authentication, Firebase Realtime Database, Firebase
+          Storage (for word images), Firebase Analytics, and Firebase Crashlytics (for stability and
+          crash reporting). The app removes the Google Advertising ID (<code>AD_ID</code>) permission
+          and does not use an advertising ID for ad tracking. Use of Google and Firebase services is
+          also subject to Google&rsquo;s applicable terms and privacy policies.
+        </p>
+      </section>
+
+      <section id="educational-disclaimer">
+        <h2>10. Educational Disclaimer</h2>
+        <p>
+          SAT Vocabulary is provided solely as a supplementary study and practice tool. While we aim
+          to provide helpful definitions, example sentences, images, and translations, we do not
+          guarantee that all content is completely error-free or current, nor do we guarantee any
+          specific SAT score, academic result, or admission outcome.
+        </p>
+      </section>
+
+      <section id="availability">
+        <h2>11. Availability, Updates &amp; Termination</h2>
+        <p>
+          We may update, modify, improve, or discontinue any part of SAT Vocabulary&mdash;including
+          study features, reminders, cloud sync, or device compatibility&mdash;at any time without
+          prior notice. Certain features may also be temporarily unavailable from time to time.
+        </p>
+        <p>
+          We reserve the right to suspend or terminate your access to the app or its cloud sync
+          services if you violate these Terms or misuse our services. You may stop using the app at
+          any time by uninstalling it from your device.
+        </p>
+      </section>
+
+      <section id="liability">
+        <h2>12. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+        <p>
+          TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, SAT VOCABULARY IS PROVIDED ON AN
+          &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE&rdquo; BASIS WITHOUT WARRANTIES OF ANY KIND,
+          WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY,
+          FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+        </p>
+        <p>
+          TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, FORTITUDE (SAMSUL KARIM) SHALL NOT BE
+          LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY
+          LOSS OF DATA, PROGRESS, PROFITS, OR GOODWILL ARISING OUT OF OR RELATED TO YOUR USE OF OR
+          INABILITY TO USE THE APP, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME
+          JURISDICTIONS DO NOT ALLOW CERTAIN WARRANTY DISCLAIMERS OR LIABILITY LIMITATIONS, SO SOME
+          OF THE ABOVE LIMITATIONS MAY NOT APPLY TO YOU.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>13. Changes to These Terms</h2>
+        <p>
+          We may revise these Terms from time to time to reflect app updates, legal requirements, or
+          operational changes. When we update these Terms, we will post the revised version on this
+          page and update the &ldquo;Last Updated&rdquo; date at the top. Your continued use of SAT
+          Vocabulary after changes become effective constitutes your acceptance of the updated Terms.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>14. Contact Us</h2>
+        <p>
+          If you have any questions, feedback, or requests regarding these Terms of Service or SAT
+          Vocabulary, please contact us:
+        </p>
+        <ul>
+          <li><strong>Developer:</strong> Fortitude (Samsul Karim)</li>
+          <li><strong>Email:</strong> <a href="mailto:fortitudedevs@gmail.com">fortitudedevs@gmail.com</a></li>
+          <li><strong>Privacy Policy:</strong> <a href="https://banglish1.wixsite.com/fortitude" target="_blank" rel="noopener noreferrer">https://banglish1.wixsite.com/fortitude</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Fortitude (Samsul Karim). All rights reserved.</p>
+    <p>
+      <a href="./">Legal &amp; Support Home</a>
+      &middot;
+      <a href="./terms-of-service.html">Terms of Service</a>
+      &middot;
+      <a href="https://banglish1.wixsite.com/fortitude" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+    </p>
+  </footer>
+</body>
+</html>
