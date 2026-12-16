@@ -11,7 +11,6 @@ import android.os.Bundle;
 import androidx.cardview.widget.CardView;
 
 import android.view.View;
-import android.view.Window;
 import android.view.WindowManager;
 
 import com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity;
@@ -43,7 +42,6 @@ public class PracticeFinished extends AppCompatActivity implements View.OnClickL
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        requestWindowFeature(Window.FEATURE_NO_TITLE);
         setRequestedOrientation (ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);

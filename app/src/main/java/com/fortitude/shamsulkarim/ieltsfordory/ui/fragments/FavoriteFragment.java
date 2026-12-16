@@ -30,7 +30,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.ui.practice.Practice;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.data.model.Word;
 import com.github.clans.fab.FloatingActionButton;
-import com.muddzdev.styleabletoastlibrary.StyleableToast;
+import io.github.muddz.styleabletoast.StyleableToast;
 
 import java.util.ArrayList;
 import java.util.List;

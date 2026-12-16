@@ -1,18 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    package="com.fortitude.shamsulkarim.ieltsfordory">
+    xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.READ_PHONE_STATE" tools:node="remove" />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove" />
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
-
-    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove"/>
-
 
     <application
-        android:allowBackup="true"
+        android:name=".SatApp"
+        android:allowBackup="false"
+        tools:replace="android:allowBackup"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:supportsRtl="true"
@@ -35,7 +33,6 @@
         <activity android:name=".ui.practice.PracticeFinished" />
         <activity android:name=".ui.NewSettingActivity" />
         <activity android:name=".ui.initial.ChooseLanguageActivity" />
-
 
         <meta-data
             android:name="preloaded_fonts"

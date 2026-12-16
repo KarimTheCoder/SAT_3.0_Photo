@@ -23,6 +23,14 @@
           }
         },
         {
+          "client_id": "462262579837-mp873p4e6ia4n6f40g0oqhojf93n49b9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.apps.satpro",
+            "certificate_hash": "629c225d7516e8462f037e868ef6a517ee410927"
+          }
+        },
+        {
           "client_id": "462262579837-pea7t3cv7vcb9kaldntj9aklkru9eg4h.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
@@ -81,6 +89,14 @@
           "android_info": {
             "package_name": "com.fortitude.shamsulkarim.sat",
             "certificate_hash": "629c225d7516e8462f037e868ef6a517ee410927"
+          }
+        },
+        {
+          "client_id": "462262579837-ks334hu5do2ksi1p3umaq8e6a1ous5er.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.sat",
+            "certificate_hash": "ca83299db58a0961cf96d183eceb79005b00eaf2"
           }
         },
         {
